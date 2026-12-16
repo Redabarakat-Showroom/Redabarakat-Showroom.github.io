@@ -181,6 +181,12 @@ html[dir=ltr] .marq .track{animation-direction:reverse}
 html[lang=en] [data-l=ar]{display:none}
 html[lang=en] [data-l=en]{display:revert}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* contrast + capture-safety */
+.hero #fx{opacity:.38}
+.hero h1{text-shadow:0 2px 12px rgba(6,18,30,.55)}
+.hero p.lead{color:#eaf1f6;opacity:1;text-shadow:0 1px 6px rgba(6,18,30,.65)}
+.hero .tag{background:rgba(10,26,41,.35)}
 </style>
 </head>
 <body><script>(function(){try{if(!("IntersectionObserver" in window))return;if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;document.documentElement.classList.add("js");setTimeout(function(){document.querySelectorAll(".rv").forEach(function(e){e.classList.add("on")})},2500);}catch(e){}})();</script>

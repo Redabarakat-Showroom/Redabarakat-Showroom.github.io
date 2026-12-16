@@ -142,8 +142,8 @@ nav ul a:hover:after,nav ul a.act:after{transform:scaleX(1)}
 .btn:after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,#fff7,transparent);transform:skewX(-20deg);transition:left .6s}
 .btn:hover:after{left:130%}
 .stats{margin-top:-60px}
-.rv.zoom{transform:scale(.85) translateY(20px)}
-.rv.up{transform:translateY(40px) rotate(-1deg)}
+.js .rv.zoom{transform:scale(.85) translateY(20px)}
+.js .rv.up{transform:translateY(40px) rotate(-1deg)}
 .rv.zoom.on,.rv.up.on{transform:none}
 .cat.tilt{transform-style:preserve-3d;will-change:transform}
 .cat .ph:after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,#fff5,transparent);transform:skewX(-20deg);transition:left .7s}
@@ -174,15 +174,16 @@ html[dir=ltr] .marq .track{animation-direction:reverse}
 .contact table td{transition:color .2s}.contact tr:hover td{color:var(--gold)}
 @media(max-width:760px){.wave{height:40px}.cat.tilt{transform:none!important}}
 /* reveal */
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
-.rv.on{opacity:1;transform:none}
+.rv{transition:opacity .7s,transform .7s}
+.js .rv{opacity:0;transform:translateY(26px)}
+.rv.on,.js .rv.on{opacity:1;transform:none}
 [data-l=en]{display:none}
 html[lang=en] [data-l=ar]{display:none}
 html[lang=en] [data-l=en]{display:revert}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
-<body>
+<body><script>(function(){try{if(!("IntersectionObserver" in window))return;if(window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;document.documentElement.classList.add("js");setTimeout(function(){document.querySelectorAll(".rv").forEach(function(e){e.classList.add("on")})},2500);}catch(e){}})();</script>
 <div id="bar"></div><nav id="nav"><div class="wrap">
 <a class="brand" href="#top"><img src="logo-emblem-white.png" alt="شعار معرض محمد رضا بركات" width="360" height="360" loading="lazy" decoding="async"><span data-l="ar">معرض محمد رضا بركات</span><span data-l="en">Reda Barakat Showroom</span></a>
 <ul>

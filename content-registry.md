@@ -1,58 +1,129 @@
 # سجل المحتوى — content registry
 
-هذا الملف هو سجل كل ما نُشر على الموقع، حتى لا يتكرر موضوع ولا سؤال.
+سجل كل ما نُشر على الموقع، حتى لا يتكرر موضوع ولا سؤال. **اقرأ هذا الملف قبل كتابة أي مقال أو سؤال جديد.**
 
-آخر تحديث: 2026-12-20 — 20 مقالاً و12 صفحة قسم.
+آخر تحديث: 2026-12-20 — 34 مقالاً فريداً، 15 صفحة قسم، 43 إدخال مقال داخل الأقسام.
 
 
-## المقالات المنشورة (مرتبة حسب القسم)
+## المقالات المنشورة (فريدة)
 
-| القسم | العنوان | الرابط | الكلمة المفتاحية | تاريخ النشر |
+| العنوان | الرابط | الكلمة المفتاحية | القسم | تاريخ النشر |
 | --- | --- | --- | --- | --- |
-| أدوات صحية | كيف تختار كرسي التواليت؟ | /articles/ikhtiyar-kursi-tawalit.html |  | 2026-12-16 |
-| أدوات صحية | كيف تختار مغسلة الحمام؟ | /articles/ikhtiyar-maghsala.html |  | 2026-12-16 |
-| أدوات صحية | مقاسات الأدوات الصحية: الارتفاع والمسافات قبل الشراء | /articles/maqasat-adawat-sihhiya.html | مقاسات الأدوات الصحية | 2026-12-20 |
-| أدوات صحية | تأسيس الصرف والتغذية في الحمام: المقاسات والميول | /articles/tasis-alsarf-waltaghziya.html | تأسيس الصرف والتغذية | 2026-12-20 |
-| الأفران والبوتوغاز | اختيار شفاط المطبخ: قوة السحب وماسورة القناة | /articles/ikhtiyar-shaffat-almatbakh.html | شفاط مطبخ | 2026-12-20 |
-| أحواض المطابخ | كيف تقيس حمامك قبل الشراء؟ | /articles/kayfa-taqees-alhammam.html |  | 2026-12-16 |
-| أحواض المطابخ | ستانلس أم سيلس غرانيت؟ اختيار حوض المطبخ | /articles/ikhtiyar-hawd-almatbakh.html | حوض مطبخ | 2026-12-20 |
-| البيكادوش | كيف تقيس حمامك قبل الشراء؟ | /articles/kayfa-taqees-alhammam.html |  | 2026-12-16 |
-| البيكادوش | مقاسات البيكادوش وتركيبه: من القياس إلى الميل | /articles/maqasat-albikadush-wa-tarkib.html | مقاسات البيكادوش | 2026-12-20 |
-| الإكسسوارات | كيف تقيس حمامك قبل الشراء؟ | /articles/kayfa-taqees-alhammam.html |  | 2026-12-16 |
-| الإكسسوارات | إكسسوارات الحمام: التثبيت والمواد والمواقع | /articles/iksaswarat-alhammam-tarkib-wa-mawad.html | إكسسوارات حمام | 2026-12-20 |
-| الخلاطات المخفية | الخلاط المخفي: الأشكال والتشطيبات | /articles/khallat-makhfi-ashkal.html |  | 2026-12-16 |
-| الخلاطات المخفية | الخلاط المخفي قبل أن يُبنى الجدار | /articles/khallat-makhfi.html |  | 2026-12-16 |
-| الخلاطات المخفية | تركيب الخلاط المخفي: ما يجب أن يكون جاهزاً في الجدار | /articles/tarkib-khallat-makhfi.html | تركيب خلاط مخفي | 2026-12-20 |
-| الخلاطات وسيبات الدش | كيف أختار خلاط ما يقطّر؟ | /articles/sual-khallat.html |  | 2026-12-16 |
-| الخلاطات وسيبات الدش | كيف تقيس حمامك قبل الشراء؟ | /articles/kayfa-taqees-alhammam.html |  | 2026-12-16 |
-| الخلاطات وسيبات الدش | لماذا يقطّر الخلاط؟ الضغط والتدفق وقطع الغيار | /articles/khallat-taqattur-wa-daght.html | خلاط يقطر | 2026-12-20 |
-| خزن ومغاسل الحمام | كيف تختار مغسلة الحمام؟ | /articles/ikhtiyar-maghsala.html |  | 2026-12-16 |
-| خزن ومغاسل الحمام | كيف تقيس حمامك قبل الشراء؟ | /articles/kayfa-taqees-alhammam.html |  | 2026-12-16 |
-| خزن ومغاسل الحمام | خزائن الحمام ومقاومة الرطوبة: ما تختار | /articles/khazanat-alhammam-muqawamat-alrutuba.html | خزائن حمام | 2026-12-20 |
-| لواصق وروبات | شو أفضل لاصق لبلاط كبير الحجم؟ | /articles/sual-lasiq-kabir.html |  | 2026-12-16 |
-| لواصق وروبات | أخطاء شائعة في تركيب السيراميك | /articles/akhta-al-tarkib.html |  | 2026-12-16 |
-| لواصق وروبات | كيف تحسب كمية السيراميك؟ | /articles/hisab-kammiyat-alsiramik.html |  | 2026-12-16 |
-| لواصق وروبات | الروبة: أنواعها وعرض الفاصل ووقت التنظيف | /articles/anwa-al-robat-wa-ard-alfasil.html | روبة البلاط | 2026-12-20 |
-| مغاسل الطب | كيف تختار مغسلة الحمام؟ | /articles/ikhtiyar-maghsala.html |  | 2026-12-16 |
-| مغاسل الطب | تركيب المغسلة فوق الخزانة: الفتحات والتصريف والتثبيت | /articles/tarkib-maghsala-fawq-khazana.html | تركيب مغسلة | 2026-12-20 |
-| المرايا | كيف تقيس حمامك قبل الشراء؟ | /articles/kayfa-taqees-alhammam.html |  | 2026-12-16 |
-| المرايا | مرايا LED: الكهرباء ومقاومة البخار والارتفاع | /articles/maraya-led-kahraba-wa-bukhar.html | مرايا LED | 2026-12-20 |
-| السيراميك والغرانيت | كيف أجهّز بيتي في سوريا وأنا في الغربة؟ | /articles/sual-tajhiz-min-alkhurba.html |  | 2026-12-16 |
-| السيراميك والغرانيت | كيف تختار سيراميك الحمام؟ | /articles/kayfa-takhtar-siramik-alhammam.html |  | 2026-12-16 |
-| السيراميك والغرانيت | السيراميك أم البورسلان؟ | /articles/siramik-aw-porsalan.html |  | 2026-12-16 |
-| السيراميك والغرانيت | كيف تحسب كمية السيراميك؟ | /articles/hisab-kammiyat-alsiramik.html |  | 2026-12-16 |
-| السيراميك والغرانيت | أخطاء شائعة في تركيب السيراميك | /articles/akhta-al-tarkib.html |  | 2026-12-16 |
-| السيراميك والغرانيت | العناية بالغرانيت | /articles/al-inaya-bil-ghranit.html |  | 2026-12-16 |
-| السيراميك والغرانيت | كيف تقيس حمامك قبل الشراء؟ | /articles/kayfa-taqees-alhammam.html |  | 2026-12-16 |
-| السيراميك والغرانيت | مقاسات السيراميك وسماكته: دليل عملي قبل الشراء | /articles/maqasat-wa-samakat-alsiramik.html | مقاسات السيراميك | 2026-12-20 |
-| السيراميك والغرانيت | بلاط التراس والحديقة: مقاومة الانزلاق والصقيع | /articles/balat-alteras-walhadiqa.html | بلاط التراس والحديقة | 2026-12-20 |
-| السيراميك والغرانيت | ألواح البورسلان الكبيرة: المقاسات والسماكة والتركيب | /articles/alwah-alporsalan-alkabira.html | ألواح البورسلان الكبيرة | 2026-12-20 |
+| الخلاط المخفي: ما يجب أن تعرفه قبل أن يُبنى الجدار | /articles/khallat-makhfi.html |  |  | 2026-12-16 |
+| أخطاء شائعة في تركيب السيراميك وكيف تتجنبها | /articles/akhta-al-tarkib.html |  |  | 2026-12-20 |
+| العناية بالغرانيت: كيف يبقى لامعاً سنوات | /articles/al-inaya-bil-ghranit.html |  |  | 2026-12-20 |
+| كيف تحسب كمية السيراميك التي تحتاجها؟ | /articles/hisab-kammiyat-alsiramik.html |  |  | 2026-12-20 |
+| كيف تختار كرسي التواليت؟ المسافة والتصريف والشكل | /articles/ikhtiyar-kursi-tawalit.html |  |  | 2026-12-20 |
+| كيف تختار مغسلة الحمام؟ المقاس والمساحة والتنظيف | /articles/ikhtiyar-maghsala.html |  |  | 2026-12-20 |
+| كيف تختار سيراميك الحمام؟ دليل عملي قبل الشراء | /articles/kayfa-takhtar-siramik-alhammam.html |  |  | 2026-12-20 |
+| كيف تقيس حمامك قبل الشراء؟ خطوات لا تُنسى | /articles/kayfa-taqees-alhammam.html |  |  | 2026-12-20 |
+| خلاط الجدار الظاهر: الأشكال والتشطيبات — ماذا تكسب وماذا تخسر | /articles/khallat-jidar-ashkal-wa-tashtibat.html |  |  | 2026-12-20 |
+| الخلاط المخفي: الأشكال والتشطيبات — ماذا تكسب وماذا تخسر | /articles/khallat-makhfi-ashkal.html |  |  | 2026-12-20 |
+| السيراميك أم البورسلان؟ الفرق الحقيقي وأيهما تختار | /articles/siramik-aw-porsalan.html |  |  | 2026-12-20 |
+| كيف أختار خلاط ما يقطّر؟ | /articles/sual-khallat.html |  |  | 2026-12-20 |
+| شو أفضل لاصق لبلاط كبير الحجم؟ | /articles/sual-lasiq-kabir.html |  |  | 2026-12-20 |
+| كيف أجهّز بيتي في سوريا وأنا في الغربة؟ | /articles/sual-tajhiz-min-alkhurba.html |  |  | 2026-12-20 |
+| ستانلس أم سيلس غرانيت؟ اختيار حوض المطبخ | /articles/ikhtiyar-hawd-almatbakh.html | حوض مطبخ | أحواض المطابخ | 2026-12-20 |
+| مقاسات الأدوات الصحية قبل الشراء | /articles/maqasat-adawat-sihhiya.html | مقاسات الأدوات الصحية | أدوات صحية | 2026-12-20 |
+| تأسيس الصرف والتغذية في الحمام: المقاسات والميول | /articles/tasis-alsarf-waltaghziya.html | تأسيس الصرف والتغذية | أدوات صحية | 2026-12-20 |
+| اختيار شفاط المطبخ: قوة السحب وماسورة القناة | /articles/ikhtiyar-shaffat-almatbakh.html | شفاط مطبخ | الأفران والبوتوغاز | 2026-12-20 |
+| إكسسوارات الحمام: التثبيت والمواد والمواقع | /articles/iksaswarat-alhammam-tarkib-wa-mawad.html | إكسسوارات حمام | الإكسسوارات | 2026-12-20 |
+| مقاسات البيكادوش وتركيبه: من القياس إلى الميل | /articles/maqasat-albikadush-wa-tarkib.html | مقاسات البيكادوش | البيكادوش | 2026-12-20 |
+| تركيب الخلاط المخفي: ما يجب تجهيزه في الجدار | /articles/tarkib-khallat-makhfi.html | تركيب خلاط مخفي | الخلاطات المخفية | 2026-12-20 |
+| لماذا يقطّر الخلاط؟ الضغط والتدفق وقطع الغيار | /articles/khallat-taqattur-wa-daght.html | خلاط يقطر | الخلاطات وسيبات الدش | 2026-12-20 |
+| ألواح البورسلان الكبيرة: المقاسات والسماكة والتركيب | /articles/alwah-alporsalan-alkabira.html | ألواح البورسلان الكبيرة | السيراميك والغرانيت | 2026-12-20 |
+| بلاط التراس والحديقة: مقاومة الانزلاق والصقيع | /articles/balat-alteras-walhadiqa.html | بلاط التراس والحديقة | السيراميك والغرانيت | 2026-12-20 |
+| مقاسات السيراميك وسماكته: دليل عملي قبل الشراء | /articles/maqasat-wa-samakat-alsiramik.html | مقاسات السيراميك | السيراميك والغرانيت | 2026-12-20 |
+| العزل المائي للحمام: الطبقات والارتفاعات قبل البلاط | /articles/azl-almai-lilhammam.html | العزل المائي للحمام | العوازل | 2026-12-20 |
+| عزل السطح والعوازل: الترتيب والمواد والأخطاء | /articles/azl-alsath-wa-awazil-almabani.html | عزل السطح | العوازل | 2026-12-20 |
+| الغرانيت أم الكوارتز لسطح المطبخ؟ | /articles/ghranit-am-kwartz.html | الغرانيت أم الكوارتز | الغرانيت والمجالي | 2026-12-20 |
+| الغرانيت للمطابخ: الأنواع والسماكة والتشطيب | /articles/ghranit-lilmatabikh.html | غرانيت المطابخ | الغرانيت والمجالي | 2026-12-20 |
+| مرايا LED: الكهرباء ومقاومة البخار والارتفاع | /articles/maraya-led-kahraba-wa-bukhar.html | مرايا LED | المرايا | 2026-12-20 |
+| صيانة المسبح: الفيترة والغسيل العكسي | /articles/siyanat-almasbih-wa-filtra.html | صيانة المسبح | المسابح | 2026-12-20 |
+| خزائن الحمام ومقاومة الرطوبة: ما تختار | /articles/khazanat-alhammam-muqawamat-alrutuba.html | خزائن حمام | خزن ومغاسل الحمام | 2026-12-20 |
+| الروبة: أنواعها وعرض الفاصل ووقت التنظيف | /articles/anwa-al-robat-wa-ard-alfasil.html | روبة البلاط | لواصق وروبات | 2026-12-20 |
+| تركيب المغسلة فوق الخزانة: الفتحات والتصريف | /articles/tarkib-maghsala-fawq-khazana.html | تركيب مغسلة | مغاسل الطب | 2026-12-20 |
 
-## صفحات الأقسام والأسئلة المنشورة عليها
+## المقالات حسب القسم
+
+### مقالات الأدوات الصحية — /articles/hub-adawat-sihhiya.html
+- ikhtiyar-kursi-tawalit.html — /articles/ikhtiyar-kursi-tawalit.html.html
+- ikhtiyar-maghsala.html — /articles/ikhtiyar-maghsala.html.html
+- maqasat-adawat-sihhiya.html — /articles/maqasat-adawat-sihhiya.html.html
+- tasis-alsarf-waltaghziya.html — /articles/tasis-alsarf-waltaghziya.html.html
+
+### مقالات الأفران والبوتوغاز والشفاطات — /articles/hub-afran-wa-butughaz-wa-filtar.html
+- ikhtiyar-shaffat-almatbakh.html — /articles/ikhtiyar-shaffat-almatbakh.html.html
+
+### مقالات أحواض المطابخ — /articles/hub-ahwad-almatabikh.html
+- ikhtiyar-hawd-almatbakh.html — /articles/ikhtiyar-hawd-almatbakh.html.html
+- kayfa-taqees-alhammam.html — /articles/kayfa-taqees-alhammam.html.html
+
+### مقالات العوازل — /articles/hub-awazil.html
+- azl-almai-lilhammam.html — /articles/azl-almai-lilhammam.html.html
+- azl-alsath-wa-awazil-almabani.html — /articles/azl-alsath-wa-awazil-almabani.html.html
+
+### مقالات البيكادوش والدش — /articles/hub-bikadush.html
+- kayfa-taqees-alhammam.html — /articles/kayfa-taqees-alhammam.html.html
+- maqasat-albikadush-wa-tarkib.html — /articles/maqasat-albikadush-wa-tarkib.html.html
+
+### مقالات الغرانيت والمجالي — /articles/hub-ghranit.html
+- ghranit-am-kwartz.html — /articles/ghranit-am-kwartz.html.html
+- ghranit-lilmatabikh.html — /articles/ghranit-lilmatabikh.html.html
+
+### مقالات الإكسسوارات — /articles/hub-iksaswarat.html
+- iksaswarat-alhammam-tarkib-wa-mawad.html — /articles/iksaswarat-alhammam-tarkib-wa-mawad.html.html
+- kayfa-taqees-alhammam.html — /articles/kayfa-taqees-alhammam.html.html
+
+### مقالات الخلاطات المخفية — /articles/hub-khallatat-makhfiya.html
+- khallat-makhfi-ashkal.html — /articles/khallat-makhfi-ashkal.html.html
+- khallat-makhfi.html — /articles/khallat-makhfi.html.html
+- tarkib-khallat-makhfi.html — /articles/tarkib-khallat-makhfi.html.html
+
+### مقالات الخلاطات وسيبات الدش — /articles/hub-khallatat-wa-saybat-dush.html
+- kayfa-taqees-alhammam.html — /articles/kayfa-taqees-alhammam.html.html
+- khallat-taqattur-wa-daght.html — /articles/khallat-taqattur-wa-daght.html.html
+- sual-khallat.html — /articles/sual-khallat.html.html
+
+### مقالات خزن ومغاسل الحمام — /articles/hub-khazan-wa-maghasil-alhammam.html
+- ikhtiyar-maghsala.html — /articles/ikhtiyar-maghsala.html.html
+- kayfa-taqees-alhammam.html — /articles/kayfa-taqees-alhammam.html.html
+- khazanat-alhammam-muqawamat-alrutuba.html — /articles/khazanat-alhammam-muqawamat-alrutuba.html.html
+
+### مقالات لواصق البلاط والروبات — /articles/hub-lawasiq-wa-robat.html
+- akhta-al-tarkib.html — /articles/akhta-al-tarkib.html.html
+- anwa-al-robat-wa-ard-alfasil.html — /articles/anwa-al-robat-wa-ard-alfasil.html.html
+- hisab-kammiyat-alsiramik.html — /articles/hisab-kammiyat-alsiramik.html.html
+- sual-lasiq-kabir.html — /articles/sual-lasiq-kabir.html.html
+
+### مقالات مغاسل الطب — /articles/hub-maghasil-alteb.html
+- ikhtiyar-maghsala.html — /articles/ikhtiyar-maghsala.html.html
+- tarkib-maghsala-fawq-khazana.html — /articles/tarkib-maghsala-fawq-khazana.html.html
+
+### مقالات المرايا — /articles/hub-maraya.html
+- kayfa-taqees-alhammam.html — /articles/kayfa-taqees-alhammam.html.html
+- maraya-led-kahraba-wa-bukhar.html — /articles/maraya-led-kahraba-wa-bukhar.html.html
+
+### مقالات المسابح — /articles/hub-masabih.html
+- siyanat-almasbih-wa-filtra.html — /articles/siyanat-almasbih-wa-filtra.html.html
+
+### مقالات السيراميك والغرانيت والبورسلان — /articles/hub-siramik-wa-ghranit.html
+- akhta-al-tarkib.html — /articles/akhta-al-tarkib.html.html
+- al-inaya-bil-ghranit.html — /articles/al-inaya-bil-ghranit.html.html
+- alwah-alporsalan-alkabira.html — /articles/alwah-alporsalan-alkabira.html.html
+- balat-alteras-walhadiqa.html — /articles/balat-alteras-walhadiqa.html.html
+- hisab-kammiyat-alsiramik.html — /articles/hisab-kammiyat-alsiramik.html.html
+- kayfa-takhtar-siramik-alhammam.html — /articles/kayfa-takhtar-siramik-alhammam.html.html
+- kayfa-taqees-alhammam.html — /articles/kayfa-taqees-alhammam.html.html
+- maqasat-wa-samakat-alsiramik.html — /articles/maqasat-wa-samakat-alsiramik.html.html
+- siramik-aw-porsalan.html — /articles/siramik-aw-porsalan.html.html
+- sual-tajhiz-min-alkhurba.html — /articles/sual-tajhiz-min-alkhurba.html.html
 
 
-### أدوات صحية — /adawat-sihhiya.html
-15 سؤال منشور:
+## الأسئلة المنشورة على صفحات الأقسام
+
+
+### adawat-sihhiya — /adawat-sihhiya.html (15 سؤالاً)
 - التواليت المعلق بدّه تاسيس من الأول؟
 - شو مسافة التصريف وكيف أقيسها؟
 - بيديه ولا شطاف؟
@@ -69,8 +140,7 @@
 - الكرسي بيسيل من القاعدة أو بيطلع ريحة — من وين؟
 - التصريف المخفي (skirted) أحسن؟
 
-### الأفران والبوتوغاز — /afran-wa-butughaz-wa-filtar.html
-10 سؤال منشور:
+### afran-wa-butughaz-wa-filtar — /afran-wa-butughaz-wa-filtar.html (10 سؤالاً)
 - الشفاط للسحب للخارج ولا للفلترة (إعادة تدوير)؟
 - شو قطر ماسورة الشفاط المطلوب؟
 - قوة الشفاط كيف تنحسب بالنسبة لحجم المطبخ؟
@@ -82,8 +152,7 @@
 - الفلتر الكربوني لازم يتغيّر؟ وكل قديش؟
 - قديش لازم تكون قوة سحب الشفاط، وشو قطر ماسورة الهوا؟
 
-### أحواض المطابخ — /ahwad-almatabikh.html
-11 سؤال منشور:
+### ahwad-almatabikh — /ahwad-almatabikh.html (11 سؤالاً)
 - المجلى تحت السطح (undermount) ولا فوقه (top-mount)؟
 - حوض واحد ولا حوضين؟
 - شو الفرق بين الستانلس وسيلس غرانيت والسيراميك؟
@@ -96,11 +165,24 @@
 - مقاس التصريف والصفاية — في مقاسات مختلفة؟
 - الحوض المفرد ولا المزدوج؟ وكيف أحسب من عرض الخزانة؟
 
-### دليل المنتجات — /aleppo-ceramic-sanitary-ware.html
-0 سؤال منشور:
+### articles — /articles.html (15 سؤالاً)
+- السيراميك والغرانيت
+- الغرانيت والمجالي
+- أدوات صحية
+- الخلاطات وسيبات الدش
+- الخلاطات المخفية
+- البيكادوش
+- أحواض المطابخ
+- خزن ومغاسل الحمام
+- مغاسل الطب
+- المرايا
+- الإكسسوارات
+- الأفران والبوتوغاز
+- لواصق وروبات
+- المسابح
+- العوازل
 
-### العوازل — /awazil.html
-14 سؤال منشور:
+### awazil — /awazil.html (14 سؤالاً)
 - شو الفرق بين العزل المائي والعزل الحراري؟
 - العزل الإسمنتي ولا الغشاء السائل للحمام؟
 - أغشية لحام حراري ولا ذاتية اللصق للسطح؟
@@ -116,8 +198,7 @@
 - عندكم مواد عزل ولوازمها؟
 - العزل الحراري للجدار: من برّا ولا من جوّا؟
 
-### البيكادوش — /bikadush.html
-9 سؤال منشور:
+### bikadush — /bikadush.html (9 سؤالاً)
 - كيف بيتحدد مقاس البيكادوش؟
 - البيكادوش بينركّب على الأرض مباشرة ولا بدّه ميول ومونة؟
 - البيكادوش الأكريليك ولا الحجر المركّب (ستون ريزن) ولا السيراميك؟
@@ -128,8 +209,7 @@
 - في مقاسات خاصة أو تفصيل على القياس؟
 - زجاج 8 ولا 10 ملم؟ وهل كل زجاج سيكوريت؟
 
-### الغرانيت والمجالي — /ghranit.html
-16 سؤال منشور:
+### ghranit — /ghranit.html (16 سؤالاً)
 - الغرانيت بيتأثر بالحرارة؟
 - بيتبقع؟
 - سمك 2 سم ولا 3 سم للمجلى؟
@@ -147,8 +227,7 @@
 - الغرانيت المصقول ولا المطفي (honed)؟
 - وصلات الغرانيت: وين بتنحط وكيف بتنختفي؟
 
-### الإكسسوارات — /iksaswarat.html
-7 سؤال منشور:
+### iksaswarat — /iksaswarat.html (7 سؤالاً)
 - الإكسسوارات الكروم بتصدأ بعد فترة — ليش؟
 - الحمّالة أو الرف بينركّب بلا حفر بالبلاط؟
 - مادة الإكسسوار بتفرق؟ ستانلس ولا نحاس مطلي ولا ألمنيوم؟
@@ -157,8 +236,20 @@
 - في إكسسوارات للحمامات الصغيرة بلا حفر؟
 - ليش الإكسسوار الرخيص بيصدأ؟ شو الفرق بين 201 و304؟
 
-### الخلاطات المخفية — /khallatat-makhfiya.html
-11 سؤال منشور:
+### index — /index.html (11 سؤالاً)
+- سيراميك وبورسلان وغرانيتCeramic, porcelain and granite
+- مواد لاصقة وعازلةAdhesives and waterproofing
+- كراسي التواليتToilets
+- المغاسل وخزن الحمامWashbasins and vanities
+- الدوش والجاكوزيShowers and jacuzzis
+- خلاطات المياهWater mixers
+- أحواض المطبخKitchen sinks
+- كل شيء في مكان واحدAll in one place
+- خيارات وألوان متنوعةMany styles and colours
+- ماركات معروفةKnown brands
+- تواصل مباشرDirect contact
+
+### khallatat-makhfiya — /khallatat-makhfiya.html (11 سؤالاً)
 - شو لازم يكون جاهز بالجدار قبل ما ينبلّط الحمام للخلاط المخفي؟
 - عزل الفتحات حول الخلاط المخفي ضروري؟
 - الترموستاتي ولا الخلاط العادي للدش؟
@@ -171,8 +262,7 @@
 - الشغلات اللي لازم تنسى تنشرا مع الخلاط المخفي؟
 - إذا بدي أبدّل الماركة بعد سنين، بينفع أستعمل نفس الجسم المدفون؟
 
-### الخلاطات وسيبات الدش — /khallatat-wa-saybat-dush.html
-19 سؤال منشور:
+### khallatat-wa-saybat-dush — /khallatat-wa-saybat-dush.html (19 سؤالاً)
 - شو الفرق بين خلاط الحمام وخلاط المطبخ؟
 - ليش الخلاط بيقطّر؟
 - كيف أعرف الخلاط الجيد قبل ما أشتري؟
@@ -193,8 +283,7 @@
 - شو الفرق بين الخلاط الظاهر والخلاط المخفي من ناحية الصيانة؟
 - في فرق بين تركيب الخلاط على مغسلة وتركيبه على مجلى مطبخ؟
 
-### خزن ومغاسل الحمام — /khazan-wa-maghasil-alhammam.html
-7 سؤال منشور:
+### khazan-wa-maghasil-alhammam — /khazan-wa-maghasil-alhammam.html (7 سؤالاً)
 - خزانة الحمام بدها مادة مقاومة للرطوبة — شو أختار؟
 - الخزانة المعلقة (wall-hung) ولا الواقفة على الأرض؟
 - كيف أختار مقاس الخزانة والمغسلة بالنسبة لمساحة الحمام؟
@@ -203,8 +292,7 @@
 - الخزانة لازم تكون بعمق معيّن حتى ينزل التصريف؟
 - شو الفرق بين المغسلة السيراميك والبورسلان من ناحية الاستعمال؟
 
-### لواصق وروبات — /lawasiq-wa-robat.html
-12 سؤال منشور:
+### lawasiq-wa-robat — /lawasiq-wa-robat.html (12 سؤالاً)
 - اللاصق السمنتي (البودرة) ولا اللاصق الجاهز (المعجون)؟
 - شو يعني لاصق C2 أو C2E؟ وليش مكتوب على الكيس؟
 - البورسلان بدّه لاصق خاص؟
@@ -218,8 +306,7 @@
 - كيف أشيل زايد الروبة الإيبوكسي عن وجه البلاط إذا نشّف؟
 - في عوازل مائية تحت البلاط؟ شو تنصح؟
 
-### مغاسل الطب — /maghasil-alteb.html
-7 سؤال منشور:
+### maghasil-alteb — /maghasil-alteb.html (7 سؤالاً)
 - اللون بيخف أو بيغيّر مع الوقت؟
 - شو فايدة فتحة التصريف الزائد (Overflow)؟
 - فتحة خلاط وحدة ولا ثلاث فتحات؟
@@ -228,8 +315,7 @@
 - بينفع أركّب خلاط على مغسلة بلا فتحة خلاط؟
 - مغسلة الطب (الوضوء) شو بتختلف عن مغسلة الحمام العادية؟
 
-### المرايا — /maraya.html
-9 سؤال منشور:
+### maraya — /maraya.html (9 سؤالاً)
 - المرآة المضاءة بتحتاج كهرباء — شو لازم أجهّز؟
 - المرآة المضاءة آمنة بالحمام والبخار؟
 - شو يعني «مانع غباش» وكيف بيشتغل؟
@@ -240,8 +326,7 @@
 - المرآة العادية (بلا إضاءة) شو الفرق؟
 - إذا خربت إضاءة المرآة، شو بينعمل؟ وهل في صيانة؟
 
-### المسابح — /masabih.html
-13 سؤال منشور:
+### masabih — /masabih.html (13 سؤالاً)
 - الفيتر شغّال على ضغط عالي والماء اللي راجع للمسبح قلّ — شو السبب؟
 - كيف أعمل الغسيل العكسي (backwash) صح؟
 - شو وظايف صمام المولتيبورت؟
@@ -256,8 +341,7 @@
 - عندكم كيماويات ولوازم صيانة؟
 - كم ساعة لازم تشتغل مضخة المسبح باليوم؟
 
-### السيراميك والغرانيت — /siramik-wa-ghranit.html
-15 سؤال منشور:
+### siramik-wa-ghranit — /siramik-wa-ghranit.html (15 سؤالاً)
 - كم كرتونة سيراميك بدي لغرفة 4 في 4؟
 - شو الفرق بين السيراميك والبورسلان والبلاط؟
 - اللامع ولا المطفي؟
@@ -274,9 +358,9 @@
 - متى ينشال زايد الروبة عن البلاط؟
 - شو الفرق بين البلاط المصنفر (rectified) والعادي؟
 
-## ملاحظات
+## قواعد ثابتة
 
 - لا أسعار على أي صفحة. الاسم الرسمي «معرض محمد رضا بركات» والهاتف 0951 473 569 في كل صفحة.
-- الصور: صور المعرض أو صور مولّدة بعنوان «صورة توضيحية». لا تُنسخ صور الشركات المصنّعة.
-- كل مقال: 900 كلمة أو أكثر، Article + FAQPage + Breadcrumb، وصور باسم يحمل الكلمة المفتاحية.
-- لتجنب التكرار: قبل كتابة مقال جديد، ابحث في هذا الملف عن الموضوع؛ وقبل إضافة سؤال، ابحث في قائمة أسئلة القسم.
+- الصور: صور المعرض أو صور مولّدة بعنوان «صورة توضيحية»، أو صور موردين بلا شعارات. لا تُنسخ صور مواقع الشركات المصنّعة.
+- كل مقال: 900 كلمة أو أكثر، Article + FAQPage + Breadcrumb، صور بأسماء إنجليزية تحمل الكلمة المفتاحية و alt عربي حقيقي، روابط داخلية للقسم ولمقالين شقيقين، وإدخال في sitemap.xml وsitemap-all.xml.
+- الحقيقة قبل الجمال: الأرقام تُنقل من موقع الشركة المصنّعة أو المواصفة، وتُذكر المصادر في خانة note أسفل المقال.

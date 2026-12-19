@@ -18,3 +18,14 @@ Quota: Google allows a limited number of "Request indexing" actions per day per 
 ## Sitemaps
 Both sitemap.xml and sitemap-all.xml resubmitted 2026-12-20 01:12. Status at 01:17: "Couldn't fetch", 0 discovered pages.
 The file itself is valid: 200 with content-type application/xml to a Googlebot user agent, well-formed XML, 67 URLs, no BOM.
+
+## 2026-12-20 01:45 — minimal sitemap test
+Published sitemap-sections.xml (homepage + the 15 section pages, 16 URLs, live and 200) and submitted it in Search Console at 01:47.
+Reason: both full sitemaps had read "Couldn't fetch" with no "Last read" since the 13-14 Dec submissions.
+Outcome to record on the next check.
+
+## Directory links — state at 01:52
+- SyriaDir: saved login rejected ("Wrong username or password"); the public listing URL is 404. Needs a password reset through the account's email, or a new account.
+- Dalelo: signed in as mo3taaaz6, two active duplicate listings (204226 and 204227). The edit form has NO website field — only price, description, phone, area, map, images, YouTube. A URL in the description would be text, not a link.
+- Iksaa: vendor profile already carries the official name «معرض محمد رضا بركات» and the website https://redabarakat-showroom.github.io/ — a real second link once Google crawls it.
+- KaufKauf: mentions the site in the listing text; Google does not count it as a link.

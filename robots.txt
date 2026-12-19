@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://redabarakat-showroom.github.io/sitemap.xml
+Sitemap: https://redabarakat-showroom.github.io/sitemap-all.xml

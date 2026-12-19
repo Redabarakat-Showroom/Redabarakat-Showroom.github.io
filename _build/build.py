@@ -231,17 +231,28 @@ def render_articles_page():
             '<h2 class="sec">المقالات داخل أقسامها</h2>%s</div></main>' % (''.join(cards), ''.join(lists)))
     open('articles.html', 'w', encoding='utf-8').write(head + NAV + hero + main + FOOT + '</body></html>')
 
+SKIP_SITEMAP = {'404.html'}
+
+def _lastmod(path):
+    try:
+        import subprocess
+        out = subprocess.run(['git', 'log', '-1', '--format=%cs', '--', path],
+                             capture_output=True, text=True).stdout.strip()
+        return out or TODAY
+    except Exception:
+        return TODAY
+
 def render_sitemaps():
     urls = []
     for f in sorted(os.listdir('.')):
-        if f.endswith('.html'):
+        if f.endswith('.html') and f not in SKIP_SITEMAP and not f.startswith('google'):
             urls.append((f, '0.9' if f != 'index.html' else '1.0', 'weekly'))
     for f in sorted(os.listdir('articles')):
         if f.endswith('.html'):
             urls.append(('articles/' + f, '0.8', 'monthly'))
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for u, p, c in urls:
-        xml += f'<url><loc>{BASE}/{u}</loc><lastmod>{TODAY}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>\n'
+        xml += f'<url><loc>{BASE}/{u}</loc><lastmod>{_lastmod(u)}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>\n'
     xml += '</urlset>\n'
     for name in ('sitemap.xml', 'sitemap-all.xml'):
         open(name, 'w', encoding='utf-8').write(xml)

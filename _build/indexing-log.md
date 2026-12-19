@@ -29,3 +29,9 @@ Outcome to record on the next check.
 - Dalelo: signed in as mo3taaaz6, two active duplicate listings (204226 and 204227). The edit form has NO website field — only price, description, phone, area, map, images, YouTube. A URL in the description would be text, not a link.
 - Iksaa: vendor profile already carries the official name «معرض محمد رضا بركات» and the website https://redabarakat-showroom.github.io/ — a real second link once Google crawls it.
 - KaufKauf: mentions the site in the listing text; Google does not count it as a link.
+
+## 2026-12-20 02:38 — quota reached
+Search Console answered "We had a problem submitting your indexing request. Please try again later."
+for /khazan-wa-maghasil-alhammam.html and /maraya.html, after nine requests tonight (01:18-01:21).
+Treat that message as the daily quota being spent: do not retry today, resume on the next day.
+Status 02:38: s.xml, sitemap-sections.xml, sitemap-all.xml and sitemap.xml all still "Couldn't fetch", no "Last read".

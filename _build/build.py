@@ -255,7 +255,8 @@ def render_sitemaps():
             urls.append(('articles/' + f, '0.8', 'monthly'))
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for u, p, c in urls:
-        xml += f'<url><loc>{BASE}/{u}</loc><lastmod>{_lastmod(u)}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>\n'
+        loc = BASE + '/' if u == 'index.html' else f'{BASE}/{u}'
+        xml += f'<url><loc>{loc}</loc><lastmod>{_lastmod(u)}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>\n'
     xml += '</urlset>\n'
     for name in ('sitemap.xml', 'sitemap-all.xml'):
         open(name, 'w', encoding='utf-8').write(xml)

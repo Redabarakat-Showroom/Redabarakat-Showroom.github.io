@@ -53,3 +53,16 @@ coverage stays unmeasured.
 ## 2026-12-20 09:30 — decision from Moataz (via main)
 No Microsoft account and no Bing Webmaster Tools. Stay on the free route: keep submitting through IndexNow, and put
 the effort into Google and the directories. Do not raise Bing again unless something changes.
+
+## 2026-12-20 09:34 — SyriaDir: the listing is alive, the account is not
+The listing that "404s" was only the old slug. The live listing is:
+https://syriadir.com/listing/معرض-محمد-رضا-بركات-لمواد-البناء/ (percent-encoded slug) — returns 200.
+It shows the official name, phone 0951473569, Aleppo, and the website https://redabarakat-showroom.github.io/ inside the
+description text (plain text, not a hyperlink). Two content faults: category "مقاولات وإنشاءات" instead of ceramics/building
+materials, and hours "9:00 صباحاً حتى 8:30 مساءً" instead of 9:00-21:00.
+
+Account: the Dec 2 approval email gives Username user_1796213396356 for mo3taaaz6@gmail.com. Login is refused
+("Wrong username or password") with that username and with the email, before and after a password reset.
+The reset flow does send mail ("Your new password" with a generated password), but the site then rejects that password too.
+Three attempts made, then stopped to avoid looking like brute force. The vault password was updated to the emailed one;
+it does not work. Next step is support@syriadir.com, or a fresh account (his call).

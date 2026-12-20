@@ -82,3 +82,10 @@ Conclusion: the free Syrian directories mostly do not emit links. Real link sour
   «Editing your links is only available on mobile» — the Website field is disabled. Only the Instagram app can set the bio link.
 - LinkedIn: the vault login is rejected («Wrong email or password»). Google sign-in for mo3taaaz6 shows "To create your account",
   meaning no LinkedIn account exists for that address; cancelled rather than creating one. Needs his decision.
+
+## 2026-12-20 14:04 — afternoon check
+Sitemaps: all four still "Couldn't fetch", no "Last read" (five hours after the one-URL /s.xml was submitted). Unchanged.
+Pages report: still frozen at "Last update 12/14/26", Indexed 2, Not indexed 6. Unchanged.
+Indexing quota: "Quota Exceeded — you've exceeded your daily quota" at 14:04 for /khazan-wa-maghasil-alhammam.html and /maraya.html.
+So today's four confirmed requests (iksaswarat, afran, lawasiq, masabih) are the day's limit. Tomorrow: khazan-wa-maghasil-alhammam, maraya, then articles.html (still unconfirmed from the morning).
+Note: /aleppo-ceramic-sanitary-ware.html reports "URL is on Google" — so at least three pages are indexed now, not two.

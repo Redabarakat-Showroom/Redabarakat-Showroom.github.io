@@ -31,8 +31,8 @@ NEW_HUBS = {
  'hub-ghranit': dict(
    title='مقالات الغرانيت والمجالي | معرض محمد رضا بركات',
    desc='الغرانيت للمطابخ والأدراج والأرضيات في حلب: الأنواع والسماكة والتشطيب والعناية، وأسئلة يجيب عنها المعرض.',
-   hero_webp='/polished-granite-slab-kitchen-countertop.webp',
-   hero_jpg='/polished-granite-slab-kitchen-countertop.jpg',
+   hero_webp='/granite-surface.webp',
+   hero_jpg='/granite-surface.jpg',
    hero_alt='لوح غرانيت مصقول على قاعدة مطبخ في معرض محمد رضا بركات',
    lead='الغرانيت حجر طبيعي يُقصّ على القياس: هنا ما يسأل عنه الزبون قبل اختيار اللوح.',
    section_page='/ghranit.html', section_label='الغرانيت والمجالي', articles=[]),

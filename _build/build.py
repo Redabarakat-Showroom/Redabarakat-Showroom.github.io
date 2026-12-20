@@ -5,7 +5,7 @@ TODAY = '2026-12-20'
 DATA = json.load(open('_build/data.json', encoding='utf-8'))
 HUBS = DATA['hubs']
 NEW = json.load(open('_build/new.json', encoding='utf-8')) if os.path.exists('_build/new.json') else []
-for extra in ('_build/new2.json', '_build/new3.json', '_build/new4.json'):
+for extra in ('_build/new2.json', '_build/new3.json', '_build/new4.json', '_build/new5.json'):
     if os.path.exists(extra):
         NEW = NEW + json.load(open(extra, encoding='utf-8'))
 

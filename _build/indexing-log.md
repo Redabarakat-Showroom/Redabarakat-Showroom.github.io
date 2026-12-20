@@ -49,3 +49,7 @@ account (login.live.com answered "We couldn't find a Microsoft account"). Nothin
 IndexNow already notifies Bing of new URLs without an account; performance data needs the account.
 Bing search results could not be read from this browser either (site: query returned unrelated pages), so Bing index
 coverage stays unmeasured.
+
+## 2026-12-20 09:30 — decision from Moataz (via main)
+No Microsoft account and no Bing Webmaster Tools. Stay on the free route: keep submitting through IndexNow, and put
+the effort into Google and the directories. Do not raise Bing again unless something changes.

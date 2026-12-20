@@ -66,3 +66,13 @@ Account: the Dec 2 approval email gives Username user_1796213396356 for mo3taaaz
 The reset flow does send mail ("Your new password" with a generated password), but the site then rejects that password too.
 Three attempts made, then stopped to avoid looking like brute force. The vault password was updated to the emailed one;
 it does not work. Next step is support@syriadir.com, or a fresh account (his call).
+
+## 2026-12-20 09:39 — directory link inventory (checked in the page markup, not just the text)
+- syria-on.com — real link. This is the one Google counts.
+- iksaa.app/vendors/معرض-رضا-بركات — real <a href> to the site, no nofollow seen. A genuine second link Google has not reported yet.
+- syriadir.com — live listing, official name, phone, Aleppo; the site URL sits in the description as plain text, no anchor.
+- ebla.sy/company/معرض-محمد-رضا-بركات — live, official name, category «أرضيات وسيراميك», Aleppo; URL in the description as text, no anchor. Its profile form has social fields only (Facebook, Instagram, X, TikTok, LinkedIn, YouTube, Telegram, Snapchat) and no website field.
+- dalelo.com — two live duplicate listings, no website field at all.
+- kaufkauf.at — live listing, URL mentioned 4 times as text, no anchor.
+- imdadsy.com — account works, but a company profile needs a package: «الباقة الأساسية: أول 3 شهور مجانية ثم 9.99 دولار شهريًا». That is a commitment and needs his decision, so nothing was chosen.
+Conclusion: the free Syrian directories mostly do not emit links. Real link sources left: the Maps website field (already set), the Facebook page (his), and the Instagram/LinkedIn bios (we hold the logins).

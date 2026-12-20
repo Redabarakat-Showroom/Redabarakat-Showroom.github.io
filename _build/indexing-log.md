@@ -35,3 +35,10 @@ Search Console answered "We had a problem submitting your indexing request. Plea
 for /khazan-wa-maghasil-alhammam.html and /maraya.html, after nine requests tonight (01:18-01:21).
 Treat that message as the daily quota being spent: do not retry today, resume on the next day.
 Status 02:38: s.xml, sitemap-sections.xml, sitemap-all.xml and sitemap.xml all still "Couldn't fetch", no "Last read".
+
+## 2026-12-20 08:38 — second pass (quota reset)
+Confirmed "Indexing requested": /iksaswarat.html, /afran-wa-butughaz-wa-filtar.html, /lawasiq-wa-robat.html, /masabih.html.
+/articles.html clicked but the confirmation was not captured — check before re-requesting.
+Sitemaps at 08:37: all four still "Couldn't fetch" with no "Last read" — including /s.xml, a one-URL sitemap submitted 02:26.
+That is the decisive test: Google cannot fetch any sitemap from this host while robots.txt fetches fine, so the sitemap content is not the cause and no further sitemap edits will help. Re-check daily; meanwhile indexing requests and real links are the only working levers.
+Pages report: still frozen at "Last update 12/14/26", Indexed 2, Not indexed 6.

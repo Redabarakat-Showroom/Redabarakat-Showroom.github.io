@@ -42,3 +42,10 @@ Confirmed "Indexing requested": /iksaswarat.html, /afran-wa-butughaz-wa-filtar.h
 Sitemaps at 08:37: all four still "Couldn't fetch" with no "Last read" — including /s.xml, a one-URL sitemap submitted 02:26.
 That is the decisive test: Google cannot fetch any sitemap from this host while robots.txt fetches fine, so the sitemap content is not the cause and no further sitemap edits will help. Re-check daily; meanwhile indexing requests and real links are the only working levers.
 Pages report: still frozen at "Last update 12/14/26", Indexed 2, Not indexed 6.
+
+## 2026-12-20 08:44 — Bing Webmaster blocked
+Bing Webmaster Tools needs a Microsoft account. The vault item «Microsoft Redabarakat Showroom» is not a Microsoft
+account (login.live.com answered "We couldn't find a Microsoft account"). Nothing created, nothing signed up.
+IndexNow already notifies Bing of new URLs without an account; performance data needs the account.
+Bing search results could not be read from this browser either (site: query returned unrelated pages), so Bing index
+coverage stays unmeasured.

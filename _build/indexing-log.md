@@ -76,3 +76,9 @@ it does not work. Next step is support@syriadir.com, or a fresh account (his cal
 - kaufkauf.at — live listing, URL mentioned 4 times as text, no anchor.
 - imdadsy.com — account works, but a company profile needs a package: «الباقة الأساسية: أول 3 شهور مجانية ثم 9.99 دولار شهريًا». That is a commitment and needs his decision, so nothing was chosen.
 Conclusion: the free Syrian directories mostly do not emit links. Real link sources left: the Maps website field (already set), the Facebook page (his), and the Instagram/LinkedIn bios (we hold the logins).
+
+## 2026-12-20 09:41 — Instagram and LinkedIn bios
+- Instagram: the browser profile is signed in as sarhil.motaz (his personal account), not the showroom. Instagram web refuses website edits:
+  «Editing your links is only available on mobile» — the Website field is disabled. Only the Instagram app can set the bio link.
+- LinkedIn: the vault login is rejected («Wrong email or password»). Google sign-in for mo3taaaz6 shows "To create your account",
+  meaning no LinkedIn account exists for that address; cancelled rather than creating one. Needs his decision.

@@ -6,7 +6,7 @@ TOPIC = {
  'تراس': 'terrace|outdoor|patio|deck|paving|paver',
  'بلاط': 'tile|siramik|ceramic|porcelain|balat',
  'بورسلان': 'porcelain|porsalan|slab',
- 'غرانيت': 'granite|ghranit|marble|quartz|kwartz|stone',
+ 'جرانيت': 'granite|ghranit|marble|quartz|kwartz|stone',
  'خلاط': 'mixer|faucet|khallat|tap|cartridge|aerator',
  'دش': 'shower|dush|rain|head|tray|bikadush|glass',
  'مغسلة': 'basin|washbasin|maghsala|vanity',

@@ -94,3 +94,6 @@ footer a{color:var(--gold)}
 
 .ill{display:block;font-size:12px;color:#8a97a3;margin:6px 0 0;padding:0 2px}
 picture{display:contents}
+
+/* The phone number must never break across lines inside RTL text (rule 9). */
+[style*="unicode-bidi:isolate"], a[href^="tel:"]{white-space:nowrap}

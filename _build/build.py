@@ -105,7 +105,10 @@ def render_article(a):
     hub = hub_meta(a['hub'])
     h1 = a['title']
     desc = a['desc']
-    hero_jpg = a['hero'][0]; hero_alt = a['hero'][1]; hero_cap = a['hero'][2]
+    hero_jpg = a['hero'][0]
+    if not hero_jpg.startswith('/'):
+        hero_jpg = '/' + hero_jpg
+    hero_alt = a['hero'][1]; hero_cap = a['hero'][2]
     webp = hero_jpg.rsplit('.', 1)[0] + '.webp'
     faq_html = '<h2 class="rv">أسئلة شائعة</h2>' + ''.join(
         '<h3>%s</h3><p>%s</p>' % (H.escape(q['q']), H.escape(q['a'])) for q in faqs)
@@ -291,7 +294,38 @@ def render_sitemaps():
         open(name, 'w', encoding='utf-8').write(xml)
     return len(urls)
 
+def validate():
+    """Fail loudly if any article points at an image that is not a real file."""
+    import os as _os, re as _re
+    errs = []
+    for a in NEW:
+        slug = a['slug']
+        h = a['hero'][0]
+        hp = h if h.startswith('/') else '/' + h
+        if not _os.path.exists(hp[1:]):
+            errs.append((slug, 'hero-missing', hp))
+        wp = hp.rsplit('.', 1)[0] + '.webp'
+        if not _os.path.exists(wp[1:]):
+            errs.append((slug, 'hero-webp-missing', wp))
+        bf = '_build/bodies/%s.html' % slug
+        if not _os.path.exists(bf):
+            errs.append((slug, 'body-missing', bf))
+        else:
+            body = open(bf, encoding='utf-8').read()
+            for m in _re.findall(r'src="/?([^"]+\.(?:jpg|jpeg|webp|png))"', body):
+                if not _os.path.exists(m):
+                    errs.append((slug, 'body-image-missing', '/' + m))
+        if not _os.path.exists('_build/faqs/%s.json' % slug):
+            errs.append((slug, 'faq-missing', slug))
+    if errs:
+        print('VALIDATION FAILED — %d problem(s):' % len(errs))
+        for e in errs[:60]:
+            print('   ', e[0], e[1], e[2])
+        raise SystemExit(1)
+    print('validation ok:', len(NEW), 'articles, all hero and body images resolve')
+
 if __name__ == '__main__':
+    validate()
     for a in NEW:
         render_article(a)
     for key, _ in SECTIONS:

@@ -90,6 +90,8 @@ def render_article(a):
     faq_html = '<h2 class="rv">أسئلة شائعة</h2>' + ''.join(
         '<h3>%s</h3><p>%s</p>' % (H.escape(q['q']), H.escape(q['a'])) for q in faqs)
     rel = ''.join('<a href="/articles/%s.html">%s<span class="k">%s</span></a>' % (r[0], r[1], r[2]) for r in a['related'])
+    if a.get('guide'):
+        rel += '<a href="/%s.html">%s<span class="k">صفحة الشراء</span></a>' % (a['guide'][0], a['guide'][1])
     sec_block = ('<div class="cta"><strong>هذا المقال يخدم قسم «%s» في المعرض.</strong><br>'
                  'صفحة القسم فيها المنتجات والماركات المتوفرة اليوم: '
                  '<a href="%s">%s</a></div>' % (hub['section_label'], hub['section_page'], hub['section_label']))

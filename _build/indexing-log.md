@@ -89,3 +89,14 @@ Pages report: still frozen at "Last update 12/14/26", Indexed 2, Not indexed 6. 
 Indexing quota: "Quota Exceeded — you've exceeded your daily quota" at 14:04 for /khazan-wa-maghasil-alhammam.html and /maraya.html.
 So today's four confirmed requests (iksaswarat, afran, lawasiq, masabih) are the day's limit. Tomorrow: khazan-wa-maghasil-alhammam, maraya, then articles.html (still unconfirmed from the morning).
 Note: /aleppo-ceramic-sanitary-ware.html reports "URL is on Google" — so at least three pages are indexed now, not two.
+
+## 2026-12-21 09:18 — first real movement
+Pages report refreshed (last update now 12/18/26): Indexed 8, Not indexed 2. It was Indexed 2 / Not indexed 6.
+Indexed so far: homepage, /aleppo-ceramic-sanitary-ware.html, and six ceramics articles
+(akhta-al-tarkib, al-inaya-bil-ghranit, hisab-kammiyat-alsiramik, kayfa-takhtar-siramik-alhammam, kayfa-taqees-alhammam, siramik-aw-porsalan).
+Sitemaps: still "Couldn't fetch" on all four — indexing is happening through internal links and the indexing requests, not the sitemap.
+Requests today (all confirmed "Indexing requested"): /siramik-wa-ghranit.html, /adawat-sihhiya.html, /ghranit.html,
+/khazan-wa-maghasil-alhammam.html, /maraya.html. /khallatat-wa-saybat-dush.html is already on Google.
+IndexNow: all 72 URLs submitted (HTTP 200).
+Technical: 72 URLs, all 200, no duplicate titles or descriptions, all canonicals, 38 articles all linking to their section pages, no orphans.
+Maps: name, phone, website, hours unchanged and correct; category still "Building materials store".

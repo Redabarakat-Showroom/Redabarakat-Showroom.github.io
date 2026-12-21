@@ -23,7 +23,6 @@ SECTIONS = [
  ('hub-iksaswarat', 'iksaswarat'),
  ('hub-afran-wa-butughaz-wa-filtar', 'afran'),
  ('hub-lawasiq-wa-robat', 'lawasiq'),
- ('hub-masabih', 'masabih'),
  ('hub-awazil', 'awazil'),
 ]
 
@@ -36,14 +35,7 @@ NEW_HUBS = {
    hero_alt='لوح غرانيت مصقول على قاعدة مطبخ في معرض محمد رضا بركات',
    lead='الغرانيت حجر طبيعي يُقصّ على القياس: هنا ما يسأل عنه الزبون قبل اختيار اللوح.',
    section_page='/ghranit.html', section_label='الغرانيت والمجالي', articles=[]),
- 'hub-masabih': dict(
-   title='مقالات المسابح | معرض محمد رضا بركات',
-   desc='بناء المسبح وبلاطه وعزله والفيترة وكيمياء الماء: مقالات عملية لمسابح المنازل في حلب.',
-   hero_webp='/pool-tiles-mosaic-waterline.webp',
-   hero_jpg='/pool-tiles-mosaic-waterline.jpg',
-   hero_alt='موزاييك مسبح وخط الماء بتدرّج أزرق',
-   lead='المسبح يُبنى بترتيب لا يقبل الاختصار: هنا ما يهم قبل الحفر وبعد أول صيف.',
-   section_page='/masabih.html', section_label='المسابح', articles=[]),
+
  'hub-awazil': dict(
    title='مقالات العوازل | معرض محمد رضا بركات',
    desc='العزل المائي والحراري للحمامات والأسطح: الأغشية والإسمنتي وXPS وEPS والصوف الصخري، بخطوات وأرقام.',

@@ -28,7 +28,7 @@ SECTIONS = [
 
 NEW_HUBS = {
  'hub-ghranit': dict(
-   title='مقالات الغرانيت والمجالي | معرض محمد رضا بركات',
+   title='مقالات الغرانيت والمجالي',
    desc='الغرانيت للمطابخ والأدراج والأرضيات في حلب: الأنواع والسماكة والتشطيب والعناية، وأسئلة يجيب عنها المعرض.',
    hero_webp='/granite-surface.webp',
    hero_jpg='/granite-surface.jpg',
@@ -37,7 +37,7 @@ NEW_HUBS = {
    section_page='/ghranit.html', section_label='الغرانيت والمجالي', articles=[]),
 
  'hub-awazil': dict(
-   title='مقالات العوازل | معرض محمد رضا بركات',
+   title='مقالات العوازل',
    desc='العزل المائي والحراري للحمامات والأسطح: الأغشية والإسمنتي وXPS وEPS والصوف الصخري، بخطوات وأرقام.',
    hero_webp='/xps-insulation-boards.webp',
    hero_jpg='/xps-insulation-boards.jpg',
@@ -137,7 +137,7 @@ def render_article(a):
     }]
     head = ('<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width, initial-scale=1">'
-            f'<title>{h1} | معرض محمد رضا بركات</title>'
+            f'<title>{h1}</title>' if len(h1) + 22 > 60 else f'<title>{h1}</title>'
             f'<meta name="description" content="{desc}">'
             f'<link rel="canonical" href="{url}">'
             '<meta name="robots" content="index, follow, max-image-preview:large">'
@@ -239,7 +239,7 @@ def render_articles_page():
     schema = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'مقالات ونصائح - معرض محمد رضا بركات',
                'inLanguage': 'ar', 'url': url, 'isPartOf': {'@id': BASE + '/#business'}}]
     head = ('<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-            '<title>مقالات ونصائح عن السيراميك والأدوات الصحية | معرض محمد رضا بركات</title>'
+            '<title>مقالات السيراميك والأدوات الصحية في حلب</title>'
             f'<meta name="description" content="{desc}">'
             f'<link rel="canonical" href="{url}"><meta name="robots" content="index, follow, max-image-preview:large">'
             '<meta property="og:type" content="website"><meta property="og:locale" content="ar_AR">'

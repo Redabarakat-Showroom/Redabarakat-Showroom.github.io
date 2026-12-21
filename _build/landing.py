@@ -26,7 +26,7 @@ TAIL = '''<div class="cta">زورونا في المعرض — باب أنطاك�
 {related}
 <div class="secnav"><h2 class="rv">أقسام أخرى في المعرض</h2>{secnav}</div>
 </div></main>
-<footer><div class="wrap">{name} — سيراميك وبورسلان وجرانيت وأدوات صحية — باب أنطاكية، حلب<br>هاتف وواتساب <a href="https://wa.me/963951473569">{phone_raw}</a> · <a href="https://maps.app.goo.gl/6Z2VJ7e5rSLnW3YTA">موقعنا على خرائط جوجل</a> · <a href="/articles.html">المقالات</a></div></footer>
+<footer><div class="wrap">{name} — سيراميك وبورسلان وجرانيت وأدوات صحية — باب أنطاكية، حلب<br>هاتف وواتساب <a href="https://wa.me/963951473569"><span dir="ltr" style="unicode-bidi:isolate">{phone}</span></a> · <a href="https://maps.app.goo.gl/6Z2VJ7e5rSLnW3YTA">موقعنا على خرائط جوجل</a> · <a href="/articles.html">المقالات</a></div></footer>
 <div class="mbar" id="mbar"><a class="wa" href="https://wa.me/963951473569">واتساب</a><a class="mp" href="https://maps.app.goo.gl/6Z2VJ7e5rSLnW3YTA">الموقع</a></div><script src="/site.js" defer></script></body></html>
 '''
 

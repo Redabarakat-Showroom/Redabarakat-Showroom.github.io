@@ -100,3 +100,15 @@ Requests today (all confirmed "Indexing requested"): /siramik-wa-ghranit.html, /
 IndexNow: all 72 URLs submitted (HTTP 200).
 Technical: 72 URLs, all 200, no duplicate titles or descriptions, all canonicals, 38 articles all linking to their section pages, no orphans.
 Maps: name, phone, website, hours unchanged and correct; category still "Building materials store".
+
+## 2026-12-21 11:07 — hours audit (card is the truth: Sat-Thu 09:00-21:00, Friday closed)
+Site: nothing to fix. Home page block «من 9 صباحاً حتى 9 مساءً» + «9 AM to 9 PM», JSON-LD "Sa-Th 09:00-21:00" with a Sat-Thu
+09:00-21:00 specification and no Friday entry; /aleppo-ceramic-sanitary-ware.html says the same; no page anywhere carries
+8:30, 20:30 or an earlier closing time, and only those two pages mention Friday, both as closed.
+External listings:
+- kaufkauf.at — description corrected to 9:00 مساءً, verified live. Done.
+- iksaa.app — vendor bio corrected to 9:00 مساءً, verified live. Done.
+- ebla.sy — description corrected and live, but its separate per-day hours table still reads 9:00 ص - 8:30 م for six days.
+  Those segmented time inputs would not accept a value through the browser tools; the attempt was abandoned without saving,
+  so the table is unchanged. Needs another pass or a manual edit in the Ebla dashboard.
+- syriadir.com — still 8:30 in the description; untouched until support replies.

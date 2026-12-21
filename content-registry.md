@@ -424,4 +424,5 @@
 | ٢١ كانون الأول، ٣:٣٣ م | Daily social posts FB and IG (agent-01MAC8FT4MQDK0NKY1DGCCR6YW) | a7fa0e5 | صورة مشاركة الصفحة الرئيسية — **حذف بالخطأ ٤ مقالات السيراميك وnew5.json لأنه دفع من نسخة قديمة** |
 | ٢١ كانون الأول، ٣:٣٥ م | Daily site content (agent-01MA85PAT9SH6T2QWE49T2ZWZY) | 070f70b | استرجاع مقالات السيراميك وnew5.json وبلوك الدليل من شجرة 870ceb9 |
 | ٢١ كانون الأول، ٣:٣٦ م | Daily site content (agent-01MA85PAT9SH6T2QWE49T2ZWZY) | 15db108 | ٤ مقالات دليل الجرانيت + بلوك الدليل + بناء يقرأ new6 |
+| ٢١ كانون الأول، ٣:٤٠ م | Daily site content (agent-01MA85PAT9SH6T2QWE49T2ZWZY) | (هذا الـcommit) | ٣ مقالات دليل البورسلان + بلوك الدليل على maared-bursalan-halab |
 

@@ -108,7 +108,10 @@ Site: nothing to fix. Home page block «من 9 صباحاً حتى 9 مساءً�
 External listings:
 - kaufkauf.at — description corrected to 9:00 مساءً, verified live. Done.
 - iksaa.app — vendor bio corrected to 9:00 مساءً, verified live. Done.
-- ebla.sy — description corrected and live, but its separate per-day hours table still reads 9:00 ص - 8:30 م for six days.
-  Those segmented time inputs would not accept a value through the browser tools; the attempt was abandoned without saving,
-  so the table is unchanged. Needs another pass or a manual edit in the Ebla dashboard.
+- iksaa.app — vendor bio reads «من 9:00 صباحاً حتى 9:00 مساءً» on the public page. The only 8:30 left on that page is a
+  created_at timestamp (2026-12-02T08:30:34Z). Earlier reads were a stale cached render.
+- ebla.sy — description corrected, and its per-day hours table was then corrected too: all six open days now read
+  9:00 ص - 9:00 م, Friday closed, saved through the dashboard (site confirmed «تم حفظ التعديلات.»). Public page verified.
+  Method note: the segmented time pickers ignore click/keyboard input through the browser tools; setting the field values
+  in the page's own form and then saving with the normal save button works.
 - syriadir.com — still 8:30 in the description; untouched until support replies.

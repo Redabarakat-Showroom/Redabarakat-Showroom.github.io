@@ -236,7 +236,7 @@ def render_articles_page():
         lists.append('<h3 class="rv"><a href="/articles/%s.html">%s</a></h3><ul>%s</ul>' % (
             key, hub['section_label'],
             ''.join('<li><a href="%s">%s</a></li>' % (x['href'], x['title']) for x in arts)))
-    desc = ('%d مقالاً عربياً عملياً عن السيراميك والبورسلان والجرانيت والأدوات الصحية والخلاطات والدش والعوازل، '
+    desc = ('%d مقالاً عربياً عملياً عن السيراميك والبورسلان والجرانيت والأدوات الصحية والخلاطات والدش والمسابح والعوازل، '
             'من معرض محمد رضا بركات في باب أنطاكية، حلب.' % total)
     url = BASE + '/articles.html'
     schema = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'مقالات ونصائح - معرض محمد رضا بركات',

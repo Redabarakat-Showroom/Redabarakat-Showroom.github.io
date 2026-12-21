@@ -48,7 +48,7 @@ NEW_HUBS = {
 
 NAV = '<header class="hdr" id="hdr"><div class="wrap bar"><a class="brand" href="/"><span class="dot"></span> معرض محمد رضا بركات</a><nav><a href="/">الرئيسية</a><a href="/#aqsam">الأقسام</a><a href="/articles.html">مقالات ونصائح</a><a href="/aleppo-ceramic-sanitary-ware.html">دليل المنتجات</a></nav></div></header>'
 FOOT = ('<footer><div class="wrap">معرض محمد رضا بركات — سيراميك وبورسلان وغرانيت وأدوات صحية — باب أنطاكية، حلب<br>'
-        'هاتف وواتساب <a href="https://wa.me/963951473569">0951473569</a> · '
+        'هاتف وواتساب <a href="https://wa.me/963951473569"><span dir="ltr" style="unicode-bidi:isolate">0951 473 569</span></a> · '
         '<a href="https://maps.app.goo.gl/6Z2VJ7e5rSLnW3YTA">موقعنا على خرائط جوجل</a> · '
         '<a href="/articles.html">المقالات</a></div></footer>'
         '<div class="mbar" id="mbar"><a class="wa" href="https://wa.me/963951473569">واتساب</a>'
@@ -56,7 +56,7 @@ FOOT = ('<footer><div class="wrap">معرض محمد رضا بركات — سي�
         '<script src="/site.js" defer></script>')
 CTA = ('<div class="cta"><strong>تحب تشوف العينات على الطبيعة؟</strong><br>معرض محمد رضا بركات في باب أنطاكية، حلب. '
        'الدوام من السبت إلى الخميس 9:00 صباحاً حتى 9:00 مساءً. واتساب: '
-       '<a href="https://wa.me/963951473569">0951473569</a> — '
+       '<a href="https://wa.me/963951473569"><span dir="ltr" style="unicode-bidi:isolate">0951 473 569</span></a> — '
        '<a href="https://maps.app.goo.gl/6Z2VJ7e5rSLnW3YTA">الموقع على الخريطة</a></div>')
 
 def ld(obj):
@@ -70,7 +70,8 @@ def og_variant(src):
         return OG_DEFAULT
     p = '/' + src.lstrip('/')
     stem = os.path.splitext(os.path.basename(p))[0]
-    cand = '/' + stem + '-og.jpg'
+    base = re.sub(r'(-og)+$', '', stem) or stem
+    cand = '/' + base + '-og.jpg'
     if os.path.exists('.' + cand):
         return cand
     return p
@@ -215,9 +216,11 @@ def render_hub(key):
             f'<meta name="twitter:title" content="{hub["title"]}">'
             f'<meta name="twitter:description" content="{hub["desc"]}">'
             + '<link rel="stylesheet" href="/site.css">' + ''.join(ld(s) for s in schema) + '</head><body>')
+    hb = '_build/hubbodies/%s.html' % key
+    hubbody = open(hb, encoding='utf-8').read().strip() if os.path.exists(hb) else ''
     body = ('<main><div class="wrap"><a class="hubb" href="%s">صفحة القسم: %s ←</a>'
             '<div class="rel rv">%s</div>' % (hub['section_page'], hub['section_label'], rel)
-            + CTA + secnav + '</div></main>')
+            + hubbody + CTA + secnav + '</div></main>')
     open('articles/%s.html' % key, 'w', encoding='utf-8').write(head + NAV + hero + body + FOOT + '</body></html>')
 
 def render_articles_page():
@@ -233,7 +236,7 @@ def render_articles_page():
         lists.append('<h3 class="rv"><a href="/articles/%s.html">%s</a></h3><ul>%s</ul>' % (
             key, hub['section_label'],
             ''.join('<li><a href="%s">%s</a></li>' % (x['href'], x['title']) for x in arts)))
-    desc = ('%d مقالاً عربياً عملياً عن السيراميك والبورسلان والغرانيت والأدوات الصحية والخلاطات والدش والمسابح والعوازل، '
+    desc = ('%d مقالاً عربياً عملياً عن السيراميك والبورسلان والغرانيت والأدوات الصحية والخلاطات والدش والعوازل، '
             'من معرض محمد رضا بركات في باب أنطاكية، حلب.' % total)
     url = BASE + '/articles.html'
     schema = [{'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'مقالات ونصائح - معرض محمد رضا بركات',
@@ -258,7 +261,7 @@ def render_articles_page():
             '<h2 class="sec">المقالات داخل أقسامها</h2>%s</div></main>' % (''.join(cards), ''.join(lists)))
     open('articles.html', 'w', encoding='utf-8').write(head + NAV + hero + main + FOOT + '</body></html>')
 
-SKIP_SITEMAP = {'404.html', 'articles/roba-fugha-akhta-warsha.html', 'articles/khallat-makhfi.html', 'articles/khallat-makhfi-ashkal.html', 'articles/khallat-makhfi-aw-zahir.html', 'articles/tarkib-khallat-makhfi.html'}
+SKIP_SITEMAP = {'404.html', 'articles/sual-khallat.html', 'articles/roba-fugha-akhta-warsha.html', 'articles/khallat-makhfi.html', 'articles/khallat-makhfi-ashkal.html', 'articles/khallat-makhfi-aw-zahir.html', 'articles/tarkib-khallat-makhfi.html'}
 
 def _lastmod(path):
     try:

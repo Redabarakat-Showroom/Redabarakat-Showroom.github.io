@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- |
 | الخلاط المخفي: ما يجب أن تعرفه قبل أن يُبنى الجدار | /articles/khallat-makhfi.html |  |  | 2026-12-16 |
 | أخطاء شائعة في تركيب السيراميك وكيف تتجنبها | /articles/akhta-al-tarkib.html |  |  | 2026-12-20 |
-| العناية بالغرانيت: كيف يبقى لامعاً سنوات | /articles/al-inaya-bil-ghranit.html |  |  | 2026-12-20 |
+| العناية بالجرانيت: كيف يبقى لامعاً سنوات | /articles/al-inaya-bil-ghranit.html |  |  | 2026-12-20 |
 | كيف تحسب كمية السيراميك التي تحتاجها؟ | /articles/hisab-kammiyat-alsiramik.html |  |  | 2026-12-20 |
 | كيف تختار كرسي التواليت؟ المسافة والتصريف والشكل | /articles/ikhtiyar-kursi-tawalit.html |  |  | 2026-12-20 |
 | كيف تختار مغسلة الحمام؟ المقاس والمساحة والتنظيف | /articles/ikhtiyar-maghsala.html |  |  | 2026-12-20 |
@@ -20,10 +20,10 @@
 | خلاط الجدار الظاهر: الأشكال والتشطيبات — ماذا تكسب وماذا تخسر | /articles/khallat-jidar-ashkal-wa-tashtibat.html |  |  | 2026-12-20 |
 | الخلاط المخفي: الأشكال والتشطيبات — ماذا تكسب وماذا تخسر | /articles/khallat-makhfi-ashkal.html |  |  | 2026-12-20 |
 | السيراميك أم البورسلان؟ الفرق الحقيقي وأيهما تختار | /articles/siramik-aw-porsalan.html |  |  | 2026-12-20 |
-| كيف أختار خلاط ما يقطّر؟ | /articles/sual-khallat.html |  |  | 2026-12-20 |
+| كيف أختار خلاط ما يقطّر؟ | /articles/khallat-taqattur-wa-daght.html |  |  | 2026-12-20 |
 | شو أفضل لاصق لبلاط كبير الحجم؟ | /articles/sual-lasiq-kabir.html |  |  | 2026-12-20 |
 | كيف أجهّز بيتي في سوريا وأنا في الغربة؟ | /articles/sual-tajhiz-min-alkhurba.html |  |  | 2026-12-20 |
-| ستانلس أم سيلس غرانيت؟ اختيار حوض المطبخ | /articles/ikhtiyar-hawd-almatbakh.html | حوض مطبخ | أحواض المطابخ | 2026-12-20 |
+| ستانلس أم سيلس جرانيت؟ اختيار حوض المطبخ | /articles/ikhtiyar-hawd-almatbakh.html | حوض مطبخ | أحواض المطابخ | 2026-12-20 |
 | مقاسات الأدوات الصحية قبل الشراء | /articles/maqasat-adawat-sihhiya.html | مقاسات الأدوات الصحية | أدوات صحية | 2026-12-20 |
 | تأسيس الصرف والتغذية في الحمام: المقاسات والميول | /articles/tasis-alsarf-waltaghziya.html | تأسيس الصرف والتغذية | أدوات صحية | 2026-12-20 |
 | اختيار شفاط المطبخ: قوة السحب وماسورة القناة | /articles/ikhtiyar-shaffat-almatbakh.html | شفاط مطبخ | الأفران والبوتوغاز | 2026-12-20 |
@@ -33,15 +33,15 @@
 | تركيب الخلاط المخفي: ما يجب تجهيزه في الجدار | /articles/tarkib-khallat-makhfi.html | تركيب خلاط مخفي | الخلاطات المخفية | 2026-12-20 |
 | الدش المطري: ما تحتاجه قبل الشراء — الضغط والارتفاع والتصريف | /articles/dush-matari-ikhtiyar.html | الدش المطري | الخلاطات وسيبات الدش | 2026-12-20 |
 | لماذا يقطّر الخلاط؟ الضغط والتدفق وقطع الغيار | /articles/khallat-taqattur-wa-daght.html | خلاط يقطر | الخلاطات وسيبات الدش | 2026-12-20 |
-| ألواح البورسلان الكبيرة: المقاسات والسماكة والتركيب | /articles/alwah-alporsalan-alkabira.html | ألواح البورسلان الكبيرة | السيراميك والغرانيت | 2026-12-20 |
-| بلاط التراس والحديقة: مقاومة الانزلاق والصقيع | /articles/balat-alteras-walhadiqa.html | بلاط التراس والحديقة | السيراميك والغرانيت | 2026-12-20 |
-| مقاسات السيراميك وسماكته: دليل عملي قبل الشراء | /articles/maqasat-wa-samakat-alsiramik.html | مقاسات السيراميك | السيراميك والغرانيت | 2026-12-20 |
-| بورسلان بشكل باركيه أم باركيه خشب؟ | /articles/porsalan-barkieh-aw-khashab.html | بورسلان بشكل باركيه | السيراميك والغرانيت | 2026-12-20 |
-| قصّ الزوايا ٤٥° للبورسلان والگرانيت: دليل للفنّي | /articles/qass-zawaya-45-porsalan.html | قص الزوايا 45 درجة | السيراميك والغرانيت | 2026-12-20 |
+| ألواح البورسلان الكبيرة: المقاسات والسماكة والتركيب | /articles/alwah-alporsalan-alkabira.html | ألواح البورسلان الكبيرة | السيراميك والجرانيت | 2026-12-20 |
+| بلاط التراس والحديقة: مقاومة الانزلاق والصقيع | /articles/balat-alteras-walhadiqa.html | بلاط التراس والحديقة | السيراميك والجرانيت | 2026-12-20 |
+| مقاسات السيراميك وسماكته: دليل عملي قبل الشراء | /articles/maqasat-wa-samakat-alsiramik.html | مقاسات السيراميك | السيراميك والجرانيت | 2026-12-20 |
+| بورسلان بشكل باركيه أم باركيه خشب؟ | /articles/porsalan-barkieh-aw-khashab.html | بورسلان بشكل باركيه | السيراميك والجرانيت | 2026-12-20 |
+| قصّ الزوايا ٤٥° للبورسلان والگرانيت: دليل للفنّي | /articles/qass-zawaya-45-porsalan.html | قص الزوايا 45 درجة | السيراميك والجرانيت | 2026-12-20 |
 | العزل المائي للحمام: الطبقات والارتفاعات قبل البلاط | /articles/azl-almai-lilhammam.html | العزل المائي للحمام | العوازل | 2026-12-20 |
 | عزل السطح والعوازل: الترتيب والمواد والأخطاء | /articles/azl-alsath-wa-awazil-almabani.html | عزل السطح | العوازل | 2026-12-20 |
-| الغرانيت أم الكوارتز لسطح المطبخ؟ | /articles/ghranit-am-kwartz.html | الغرانيت أم الكوارتز | الغرانيت والمجالي | 2026-12-20 |
-| الغرانيت للمطابخ: الأنواع والسماكة والتشطيب | /articles/ghranit-lilmatabikh.html | غرانيت المطابخ | الغرانيت والمجالي | 2026-12-20 |
+| الجرانيت أم الكوارتز لسطح المطبخ؟ | /articles/ghranit-am-kwartz.html | الجرانيت أم الكوارتز | الجرانيت والمجالي | 2026-12-20 |
+| الجرانيت للمطابخ: الأنواع والسماكة والتشطيب | /articles/ghranit-lilmatabikh.html | جرانيت المطابخ | الجرانيت والمجالي | 2026-12-20 |
 | مرايا LED: الكهرباء ومقاومة البخار والارتفاع | /articles/maraya-led-kahraba-wa-bukhar.html | مرايا LED | المرايا | 2026-12-20 |
 | الأمان حول المسبح والحمام: الانزلاق والمصارف والحواف | /articles/aman-hawl-almasbih-walhammam.html | الأمان حول المسبح | المسابح | 2026-12-20 |
 | صيانة المسبح: الفيترة والغسيل العكسي | /articles/siyanat-almasbih-wa-filtra.html | صيانة المسبح | المسابح | 2026-12-20 |
@@ -77,7 +77,7 @@
 - kayfa-taqees-alhammam.html — /articles/kayfa-taqees-alhammam.html.html
 - maqasat-albikadush-wa-tarkib.html — /articles/maqasat-albikadush-wa-tarkib.html.html
 
-### مقالات الغرانيت والمجالي — /articles/hub-ghranit.html
+### مقالات الجرانيت والمجالي — /articles/hub-ghranit.html
 - ghranit-am-kwartz.html — /articles/ghranit-am-kwartz.html.html
 - ghranit-lilmatabikh.html — /articles/ghranit-lilmatabikh.html.html
 
@@ -95,7 +95,7 @@
 - dush-matari-ikhtiyar.html — /articles/dush-matari-ikhtiyar.html.html
 - kayfa-taqees-alhammam.html — /articles/kayfa-taqees-alhammam.html.html
 - khallat-taqattur-wa-daght.html — /articles/khallat-taqattur-wa-daght.html.html
-- sual-khallat.html — /articles/sual-khallat.html.html
+- sual-khallat.html — /articles/khallat-taqattur-wa-daght.html.html
 
 ### مقالات خزن ومغاسل الحمام — /articles/hub-khazan-wa-maghasil-alhammam.html
 - ikhtiyar-maghsala.html — /articles/ikhtiyar-maghsala.html.html
@@ -120,7 +120,7 @@
 - aman-hawl-almasbih-walhammam.html — /articles/aman-hawl-almasbih-walhammam.html.html
 - siyanat-almasbih-wa-filtra.html — /articles/siyanat-almasbih-wa-filtra.html.html
 
-### مقالات السيراميك والغرانيت والبورسلان — /articles/hub-siramik-wa-ghranit.html
+### مقالات السيراميك والجرانيت والبورسلان — /articles/hub-siramik-wa-ghranit.html
 - akhta-al-tarkib.html — /articles/akhta-al-tarkib.html.html
 - al-inaya-bil-ghranit.html — /articles/al-inaya-bil-ghranit.html.html
 - alwah-alporsalan-alkabira.html — /articles/alwah-alporsalan-alkabira.html.html
@@ -171,7 +171,7 @@
 ### ahwad-almatabikh — /ahwad-almatabikh.html (12 سؤالاً)
 - المجلى تحت السطح (undermount) ولا فوقه (top-mount)؟
 - حوض واحد ولا حوضين؟
-- شو الفرق بين الستانلس وسيلس غرانيت والسيراميك؟
+- شو الفرق بين الستانلس وسيلس جرانيت والسيراميك؟
 - سماكة الستانلس بتفرق؟ شو يعني 18/10؟
 - المجلى بيرنّ وبيطلع صوت لما ينزل عليه شي — طبيعي؟
 - كم لازم يكون عرض الخزانة بالنسبة لمقاس المجلى؟
@@ -183,8 +183,8 @@
 - خلاط المطبخ بسحب مرن — بيستاهل؟
 
 ### articles — /articles.html (15 سؤالاً)
-- السيراميك والغرانيت
-- الغرانيت والمجالي
+- السيراميك والجرانيت
+- الجرانيت والمجالي
 - أدوات صحية
 - الخلاطات وسيبات الدش
 - الخلاطات المخفية
@@ -228,22 +228,22 @@
 - البيكادوش على قاعدة ولا على الأرض مباشرة؟
 
 ### ghranit — /ghranit.html (16 سؤالاً)
-- الغرانيت بيتأثر بالحرارة؟
+- الجرانيت بيتأثر بالحرارة؟
 - بيتبقع؟
 - سمك 2 سم ولا 3 سم للمجلى؟
 - القياس بيصير قبل تركيب الخزائن ولا بعدها؟
-- شو الفرق بين الغرانيت والرخام؟
-- الغرانيت للدرج والأرضيات؟
+- شو الفرق بين الجرانيت والرخام؟
+- الجرانيت للدرج والأرضيات؟
 - مدة التنفيذ؟
 - في شقوق طبيعية ظاهرة بالبلاطة — يعني رح تنكسر؟
-- الغرانيت بيتشرب السوائل ويتبقّع؟
+- الجرانيت بيتشرب السوائل ويتبقّع؟
 - بيتأثر بالطنجرة السخنة أو بتحرق؟
-- شو الفرق بين الغرانيت والكوارتز (المواد الهندسية)؟
-- في غرانيت بيشبه الرخام؟
-- سمعت إن الغرانيت بيشع إشعاع — الموضوع صحيح؟
-- من وين بيجي الغرانيت اللي عندكم؟
-- الغرانيت المصقول ولا المطفي (honed)؟
-- وصلات الغرانيت: وين بتنحط وكيف بتنختفي؟
+- شو الفرق بين الجرانيت والكوارتز (المواد الهندسية)؟
+- في جرانيت بيشبه الرخام؟
+- سمعت إن الجرانيت بيشع إشعاع — الموضوع صحيح؟
+- من وين بيجي الجرانيت اللي عندكم؟
+- الجرانيت المصقول ولا المطفي (honed)؟
+- وصلات الجرانيت: وين بتنحط وكيف بتنختفي؟
 
 ### iksaswarat — /iksaswarat.html (8 سؤالاً)
 - الإكسسوارات الكروم بتصدأ بعد فترة — ليش؟
@@ -256,7 +256,7 @@
 - الإكسسوار بلاصق بلا ثقب — بينفع؟
 
 ### index — /index.html (11 سؤالاً)
-- سيراميك وبورسلان وغرانيتCeramic, porcelain and granite
+- سيراميك وبورسلان وجرانيتCeramic, porcelain and granite
 - مواد لاصقة وعازلةAdhesives and waterproofing
 - كراسي التواليتToilets
 - المغاسل وخزن الحمامWashbasins and vanities

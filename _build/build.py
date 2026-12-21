@@ -28,7 +28,7 @@ SECTIONS = [
 
 NEW_HUBS = {
  'hub-ghranit': dict(
-   title='مقالات الجرانيت والمجالي',
+   title='مقالات الجرانيت والمجالي: غرانيت وكرانيت',
    desc='الجرانيت للمطابخ والأدراج والأرضيات في حلب: الأنواع والسماكة والتشطيب والعناية، وأسئلة يجيب عنها المعرض.',
    hero_webp='/granite-surface.webp',
    hero_jpg='/granite-surface.jpg',
@@ -58,6 +58,59 @@ CTA = ('<div class="cta"><strong>تحب تشوف العينات على الطب�
        'الدوام من السبت إلى الخميس 9:00 صباحاً حتى 9:00 مساءً. واتساب: '
        '<a href="https://wa.me/963951473569"><span dir="ltr" style="unicode-bidi:isolate">0951 473 569</span></a> — '
        '<a href="https://maps.app.goo.gl/6Z2VJ7e5rSLnW3YTA">الموقع على الخريطة</a></div>')
+
+# --- spelling variants: the owner wants every common spelling searchable (21 Dec 2026).
+# Primary form stays in body copy; each page that discusses a term also carries its other
+# spellings once, in the description, the hero alt or one plain line, never sprinkled.
+VARIANTS = {
+    'جرانيت': ['غرانيت', 'كرانيت'],
+    'بورسلان': ['بورسلين'],
+    'سيراميك': ['سراميك'],
+    'موزاييك': ['موزيك'],
+    'كوبينغ': ['كوبنج'],
+    'جبس': ['جبص'],
+}
+
+def _plain(h):
+    h = re.sub(r'<script.*?</script>', ' ', h, flags=re.S)
+    h = re.sub(r'<footer.*?</footer>', ' ', h, flags=re.S)
+    h = re.sub(r'<header.*?</header>', ' ', h, flags=re.S)
+    h = re.sub(r'<nav.*?</nav>', ' ', h, flags=re.S)
+    return re.sub(r'<[^>]+>', ' ', h)
+
+def alias_line(items):
+    """items: list of (primary, variants) -> one short paragraph, not one per term."""
+    parts = []
+    for primary, vs in items:
+        forms = ' و'.join('«%s»' % v for v in vs)
+        parts.append('%s (%s)' % (forms, primary))
+    return ('<p class="aliases">يُكتب ويُلفظ أيضاً: ' + '، '.join(parts) +
+            '. الصيغ كلها تعني الشيء نفسه، ونكتب هنا بالصيغة الأشيع.</p>')
+
+def add_aliases(body):
+    text = _plain(body)
+    items = [(primary, vs) for primary, vs in VARIANTS.items()
+             if primary in text and not any(v in text for v in vs)]
+    if not items:
+        return body
+    block = alias_line(items)
+    if '<div class="note">' in body:
+        return body.replace('<div class="note">', block + '<div class="note">', 1)
+    return body.rstrip() + block
+
+def desc_variants(desc, scope):
+    for primary, vs in VARIANTS.items():
+        if primary in scope and not any(v in desc for v in vs):
+            suffix = ' يُكتب أيضاً ' + ' و'.join(vs) + '.'
+            if len(desc) + len(suffix) <= 160:
+                desc += suffix
+    return desc
+
+def alt_variant(alt):
+    for primary, vs in VARIANTS.items():
+        if primary in alt and not any(v in alt for v in vs):
+            return alt.replace(primary, '%s (%s)' % (primary, vs[0]), 1)
+    return alt
 
 def ld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + '</script>'
@@ -94,14 +147,15 @@ def hub_meta(key):
 def render_article(a):
     slug = a['slug']; url = article_url(slug)
     body = open('_build/bodies/%s.html' % slug, encoding='utf-8').read().strip()
+    body = body
     faqs = json.load(open('_build/faqs/%s.json' % slug, encoding='utf-8'))
     hub = hub_meta(a['hub'])
     h1 = a['title']
-    desc = a['desc']
+    desc = desc_variants(a['desc'], a['desc'] + ' ' + a['title'] + ' ' + a['lead'] + ' ' + body)
     hero_jpg = a['hero'][0]
     if not hero_jpg.startswith('/'):
         hero_jpg = '/' + hero_jpg
-    hero_alt = a['hero'][1]; hero_cap = a['hero'][2]
+    hero_alt = alt_variant(a['hero'][1]); hero_cap = a['hero'][2]
     webp = hero_jpg.rsplit('.', 1)[0] + '.webp'
     faq_html = '<h2 class="rv">أسئلة شائعة</h2>' + ''.join(
         '<h3>%s</h3><p>%s</p>' % (H.escape(q['q']), H.escape(q['a'])) for q in faqs)
@@ -177,6 +231,10 @@ def render_hub(key):
     hub = hub_meta(key)
     arts = section_articles(key)
     url = f'{BASE}/articles/{key}.html'
+    _hb = '_build/hubbodies/%s.html' % key
+    _hbtext = _plain(open(_hb, encoding='utf-8').read()) if os.path.exists(_hb) else ''
+    hub = dict(hub)
+    hub['desc'] = desc_variants(hub['desc'], hub['desc'] + ' ' + hub['title'] + ' ' + hub['lead'] + ' ' + _hbtext)
     rel = ''.join('<a href="%s">%s<span class="k">%s</span></a>' % (x['href'], x['title'], x['sub']) for x in arts)
     others = [k for k, _ in SECTIONS if k != key]
     secnav = '<div class="secnav"><h2 class="rv">مقالات أقسام أخرى</h2>' + ''.join(
@@ -218,6 +276,7 @@ def render_hub(key):
             + '<link rel="stylesheet" href="/site.css">' + ''.join(ld(s) for s in schema) + '</head><body>')
     hb = '_build/hubbodies/%s.html' % key
     hubbody = open(hb, encoding='utf-8').read().strip() if os.path.exists(hb) else ''
+    hubbody = hubbody
     body = ('<main><div class="wrap"><a class="hubb" href="%s">صفحة القسم: %s ←</a>'
             '<div class="rel rv">%s</div>' % (hub['section_page'], hub['section_label'], rel)
             + hubbody + CTA + secnav + '</div></main>')
@@ -289,6 +348,37 @@ def render_sitemaps():
         open(name, 'w', encoding='utf-8').write(xml)
     return len(urls)
 
+def apply_aliases_all():
+    """Every page that discusses a term carries its other spellings once."""
+    import glob as _g
+    n = 0
+    for f in sorted(_g.glob('*.html')) + sorted(_g.glob('articles/*.html')):
+        if f == '404.html' or f.startswith('google'):
+            continue
+        h = open(f, encoding='utf-8').read()
+        if 'http-equiv="refresh"' in h:
+            continue
+        h = re.sub(r'(?:<p class="aliases">.*?</p>\s*)+', '', h, flags=re.S)
+        text = _plain(h)
+        head = ' '.join(re.findall(r'<title>[^<]*</title>|<h1[^>]*>.*?</h1>', h, flags=re.S))
+        items = []
+        for primary, vs in VARIANTS.items():
+            subject = primary in head
+            if primary in text and (subject or not any(v in h for v in vs)):
+                items.append((primary, vs))
+        if not items:
+            continue
+        block = alias_line(items)
+        if '</main>' in h:
+            h = h.replace('</main>', block + '</main>', 1)
+        elif '<footer' in h:
+            i = h.find('<footer'); h = h[:i] + block + h[i:]
+        else:
+            h = h.rstrip() + block
+        open(f, 'w', encoding='utf-8').write(h)
+        n += 1
+    return n
+
 def validate():
     """Fail loudly if any article points at an image that is not a real file."""
     import os as _os, re as _re
@@ -327,4 +417,5 @@ if __name__ == '__main__':
         render_hub(key)
     render_articles_page()
     n = render_sitemaps()
+    print('alias lines added on:', apply_aliases_all(), 'pages')
     print('articles:', len(NEW), 'hubs:', len(SECTIONS), 'sitemap urls:', n)

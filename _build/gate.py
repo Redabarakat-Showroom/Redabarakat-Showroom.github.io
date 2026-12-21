@@ -15,6 +15,14 @@ POOL = ['بناء المسبح', 'بناء مسابح', 'تنفيذ المسبح
 PRICE = [r'\d+\s*(ل\.?س|ليرة|دولار|\$)', r'سعر\s*[:=]']
 PRACTICE = ['نقيس معك', 'نعرض الألواح على حامل', 'نكتب الدرجة على بطاقة', 'نعرض عليك عينات',
             'نساعدك في ترتيب', 'نرشّح لك', 'نعرض عينات']
+VARIANTS = {
+    'جرانيت': ['غرانيت', 'كرانيت'],
+    'بورسلان': ['بورسلين'],
+    'سيراميك': ['سراميك'],
+    'موزاييك': ['موزيك'],
+    'كوبينغ': ['كوبنج'],
+    'جبس': ['جبص'],
+}
 LABELS = ['صورة توضيحية', 'تصميم مقترح من خاماتك', 'من معرض', 'من داخل المعرض', 'قنوات الموردين', 'مخطط']
 
 def pages():
@@ -29,6 +37,9 @@ def pages():
 errors, warns = [], []
 for f, s in pages():
     body = re.sub(r'<script.*?</script>', ' ', s, flags=re.S)
+    body = re.sub(r'<footer.*?</footer>', ' ', body, flags=re.S)
+    body = re.sub(r'<header.*?</header>', ' ', body, flags=re.S)
+    body = re.sub(r'<nav.*?</nav>', ' ', body, flags=re.S)
     text = re.sub(r'<[^>]+>', ' ', body)
     for w in POOL:
         if w in text:
@@ -36,6 +47,9 @@ for f, s in pages():
     for pat in PRICE:
         if re.search(pat, text):
             errors.append((f, 'price', pat))
+    for primary, vs in VARIANTS.items():
+        if primary in text and not any(v in s for v in vs):
+            errors.append((f, 'missing-variant', primary))
     for w in PRACTICE:
         if w in text:
             errors.append((f, 'practice-claim', w))

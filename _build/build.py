@@ -258,7 +258,7 @@ def render_articles_page():
             '<h2 class="sec">المقالات داخل أقسامها</h2>%s</div></main>' % (''.join(cards), ''.join(lists)))
     open('articles.html', 'w', encoding='utf-8').write(head + NAV + hero + main + FOOT + '</body></html>')
 
-SKIP_SITEMAP = {'404.html'}
+SKIP_SITEMAP = {'404.html', 'articles/roba-fugha-akhta-warsha.html', 'articles/khallat-makhfi.html', 'articles/khallat-makhfi-ashkal.html', 'articles/khallat-makhfi-aw-zahir.html', 'articles/tarkib-khallat-makhfi.html'}
 
 def _lastmod(path):
     try:
@@ -272,10 +272,10 @@ def _lastmod(path):
 def render_sitemaps():
     urls = []
     for f in sorted(os.listdir('.')):
-        if f.endswith('.html') and f not in SKIP_SITEMAP and not f.startswith('google'):
+        if f.endswith('.html') and f not in SKIP_SITEMAP and ('articles/'+f) not in SKIP_SITEMAP and not f.startswith('google'):
             urls.append((f, '0.9' if f != 'index.html' else '1.0', 'weekly'))
     for f in sorted(os.listdir('articles')):
-        if f.endswith('.html'):
+        if f.endswith('.html') and ('articles/' + f) not in SKIP_SITEMAP:
             urls.append(('articles/' + f, '0.8', 'monthly'))
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for u, p, c in urls:

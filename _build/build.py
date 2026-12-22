@@ -190,9 +190,10 @@ def render_article(a):
         'mainEntity': [{'@type': 'Question', 'name': q['q'],
                         'acceptedAnswer': {'@type': 'Answer', 'text': q['a']}} for q in faqs]
     }]
+    ttl = h1 if len(h1) + 22 > 60 else h1 + ' | معرض محمد رضا بركات'
     head = ('<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width, initial-scale=1">'
-            f'<title>{h1}</title>' if len(h1) + 22 > 60 else f'<title>{h1}</title>'
+            f'<title>{ttl}</title>'
             f'<meta name="description" content="{desc}">'
             f'<link rel="canonical" href="{url}">'
             '<meta name="robots" content="index, follow, max-image-preview:large">'

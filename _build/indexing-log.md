@@ -136,3 +136,15 @@ SyriaDir: support replied with a new password on 21 Dec 18:31; it works, so the 
 is in the vault. The listing description was replaced with the approved text (hours 9:00 صباحاً - 9:00 مساءً, الجمعة
 عطلة, no "المدير العام", website and WhatsApp kept) and saved from the account's own edit page; the public page is
 still serving the cached old text at 08:14 and needs a re-check.
+
+## 2026-12-22 11:40 — SyriaDir: the listing is now pending review, not live
+Settled against the public page rather than the edit screen. What a visitor gets right now still reads
+«... المدير العام: معتز سرحيل. الدوام من السبت إلى الخميس 9:00 صباحاً حتى 8:30 مساءً، والجمعة عطلة ...» — the cached copy.
+The page is served from WP-Optimize: wpo-cache-status: cached, last-modified Mon, 21 Dec 2026 08:55:04 GMT.
+The account is a WordPress subscriber, so wp-admin refuses the listing screen, but the front-end editor
+(/my-listings/?listing_id=2825&action=edit) does work and the corrected description is now stored.
+The catch: the listing's status changed from «منشور» to «بإنتظار المراجعة» (pending review), so the slug URL now 404s
+even for the logged-in owner, and the public only sees the stale cached page. Until support approves the pending edit,
+the listing is one cache purge away from going dark.
+Next step is theirs, not ours: an email from his Gmail asking support to approve listing 2825 and refresh the cache.
+Do not edit the listing again from the account — every save keeps it in the review queue.

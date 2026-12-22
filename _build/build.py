@@ -211,10 +211,10 @@ def render_article(a):
             '<a href="%s">%s</a></div><h1>%s</h1><p class="lead">%s</p></div></div>'
             % (webp, hero_jpg, hero_alt, hub['section_page'], hub['section_label'], h1, a['lead']))
     main = ('<main><div class="wrap"><a class="hubb" href="%s">صفحة القسم: %s ←</a>%s'
-            '<div class="note">%s</div>%s'
+            '<div class="note">%s</div>%s%s'
             '<h2 class="rv">مقالات ذات صلة</h2><div class="rel rv">%s</div>%s'
             '<p><a href="/articles.html">&larr; كل المقالات والنصائح</a> · <a href="%s">%s</a></p>'
-            '</div></main>' % (hub['section_page'], hub['section_label'], body, a['note'], CTA, rel, sec_block,
+            '</div></main>' % (hub['section_page'], hub['section_label'], body, a['note'], CTA, faq_html, rel, sec_block,
                                hub['section_page'], hub['section_label']))
     out = head + NAV + hero + main + FOOT + '</body></html>'
     open('articles/%s.html' % slug, 'w', encoding='utf-8').write(out)

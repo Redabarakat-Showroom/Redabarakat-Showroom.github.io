@@ -161,3 +161,17 @@ Sitemaps: five submitted, all "Couldn't fetch", 0 discovered, no last read — u
 Directories opened today: Ebla live+correct · Iksaa live+link · Dalelo live, two listings, no website field · arabnet.de live, ad 28, link ·
 taswiiq live, no link · shofey indexed but 403 to direct fetch · SyriaDir now 404 (pending review, cache expired) · KaufKauf ad gone ·
 Syria On, Imdad, Sahibha, Bazar Halab, Aielanat: not found.
+
+## 2026-12-22 13:13 — sitemaps consolidated to one, resubmitted
+Checked all five before touching them: each returned 200 with application/xml, valid XML, correct sitemap namespace, absolute https URLs,
+no duplicate locs, valid lastmod, no redirect, and the same 200 when fetched with a Googlebot user agent. robots.txt returned 200 text/plain.
+No technical fault found on our side, so the "Couldn't fetch" is not a malformed file or a redirect chain.
+Retired (commit c28f568): deleted sitemap-all.xml (a byte-identical duplicate of sitemap.xml), sitemap-sections.xml (an 18-URL subset),
+and s.xml (the one-URL test). robots.txt now carries a single Sitemap line, and _build/build.py writes only sitemap.xml, so a rebuild
+cannot bring the duplicates back. Live check: /sitemap.xml 200 with 106 URLs, /sitemap-all.xml 404, robots.txt one line.
+Search Console: sitemap.xml resubmitted — "Sitemap submitted successfully"; the row now reads Submitted Dec 22, 2026,
+Status still "Couldn't fetch", 0 discovered, because Google has not retried yet.
+The four other rows cannot be deleted in this Search Console version: the row menu offers only "See page indexing" and
+"See video page indexing". Their files are 404 now, so they will keep failing in that list; harmless, but they cannot be pruned from here.
+URL inspection on /sitemap.xml itself: "URL is unknown to Google", never crawled — Google has never fetched that URL as a page either.
+Re-check on 23 and 25 Dec; if it still reads Couldn't fetch with a clean 200/valid XML after 72 hours, the next route is Search Console feedback/support.

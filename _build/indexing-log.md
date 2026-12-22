@@ -148,3 +148,16 @@ even for the logged-in owner, and the public only sees the stale cached page. Un
 the listing is one cache purge away from going dark.
 Next step is theirs, not ours: an email from his Gmail asking support to approve listing 2825 and refresh the cache.
 Do not edit the listing again from the account — every save keeps it in the review queue.
+
+## 2026-12-22 13:09 — dated measurement for the ranking question
+Search Console Pages: Indexed 8, Not indexed 2, its own last update 12/18/26.
+Live Google site: queries (Arabic UI, Syria country, cloud browser) show more than the report: home + adawat-sihhiya, awazil,
+bikadush, ghranit, hanafiyat, iksaswarat, maraya, masabih, articles.html. Exact total not obtainable (no result count, lagging report).
+site:.../articles/ → 7 results only: articles.html and the six ceramics articles. No newer article is indexed; sitemap carries 106 URLs.
+Rank, Google ar/SY from the cloud browser (not Aleppo), 7–9 organic results per query:
+سيراميك حلب #6 /mahallat-siramik-halab.html · أدوات صحية حلب #6 /adawat-sihhiya.html · خلاطات حلب #2 /khallatat-wa-saybat-dush.html
+بورسلان حلب #2 home · جرانيت حلب #3 /ghranit.html · معرض محمد رضا بركات #8 /ghranit.html (taswiiq, SyriaDir x2, dalelo, iksaa, shofey, Facebook above us).
+Sitemaps: five submitted, all "Couldn't fetch", 0 discovered, no last read — unchanged since 13 Dec. No crawl errors.
+Directories opened today: Ebla live+correct · Iksaa live+link · Dalelo live, two listings, no website field · arabnet.de live, ad 28, link ·
+taswiiq live, no link · shofey indexed but 403 to direct fetch · SyriaDir now 404 (pending review, cache expired) · KaufKauf ad gone ·
+Syria On, Imdad, Sahibha, Bazar Halab, Aielanat: not found.

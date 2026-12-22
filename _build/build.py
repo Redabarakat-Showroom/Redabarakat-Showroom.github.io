@@ -47,7 +47,7 @@ NEW_HUBS = {
 }
 
 NAV = '<header class="hdr" id="hdr"><div class="wrap bar"><a class="brand" href="/"><span class="dot"></span> معرض محمد رضا بركات</a><nav><a href="/">الرئيسية</a><a href="/#aqsam">الأقسام</a><a href="/articles.html">مقالات ونصائح</a><a href="/aleppo-ceramic-sanitary-ware.html">دليل المنتجات</a></nav></div></header>'
-FOOT = ('<footer><div class="wrap">معرض محمد رضا بركات — سيراميك وبورسلان وجرانيت وأدوات صحية — باب أنطاكية، حلب<br>'
+FOOT = ('<footer><div class="wrap"><a href="/maarad-muhammad-rida-barakat.html">معرض محمد رضا بركات</a> — سيراميك وبورسلان وجرانيت وأدوات صحية — باب أنطاكية، حلب<br>'
         'هاتف وواتساب <a href="https://wa.me/963951473569"><span dir="ltr" style="unicode-bidi:isolate">0951 473 569</span></a> · '
         '<a href="https://maps.app.goo.gl/6Z2VJ7e5rSLnW3YTA">موقعنا على خرائط جوجل</a> · '
         '<a href="/articles.html">المقالات</a></div></footer>'

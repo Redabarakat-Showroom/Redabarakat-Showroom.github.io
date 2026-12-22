@@ -115,3 +115,24 @@ External listings:
   Method note: the segmented time pickers ignore click/keyboard input through the browser tools; setting the field values
   in the page's own form and then saving with the normal save button works.
 - syriadir.com — still 8:30 in the description; untouched until support replies.
+
+## 2026-12-22 08:10 — daily check, plus a live breakage found and repaired
+BROKEN AND FIXED: a commit from yesterday left a Python conditional wrapping the whole <head> in _build/build.py's
+render_article, so every article whose title ran past 38 characters was published with no description, canonical,
+og tags, structured data or stylesheet — 47 pages live. Repaired in 41596f1 (title built separately, brand suffix
+applied only when it still fits in 60 characters), rebuilt, pushed, verified live on three of the affected pages:
+description, canonical, og:image, 3 JSON-LD blocks and site.css all present again.
+Technical after the fix: 108 pages in the repo, 101 sitemap URLs, all 101 answer 200, no broken internal links, no
+duplicate descriptions, canonicals self-referencing on every page except 404. Six noindex stubs (the four consolidated
+khallat-makhfi pages, sual-khallat, roba-fugha) correctly stay out of the sitemap and point their canonical at the
+consolidated page. One hub fewer than yesterday because the three pool articles and the pool page were deleted.
+Search Console: Pages 8 indexed / 2 not indexed, last update still 12/18/26 — unchanged. Sitemaps: all five still
+"Couldn't fetch", no last read, 0 discovered — unchanged, so no sitemap rewriting.
+Indexing requests today (all confirmed "Indexing requested"): /articles.html, /mahallat-siramik-halab.html,
+/hanafiyat.html, /mahallat-jaranit-halab.html, /maared-bursalan-halab.html. Then "Quota Exceeded" — five is today's
+allowance, stop. /bikadush.html turned out to be on Google already.
+IndexNow: all 101 URLs submitted, HTTP 200.
+SyriaDir: support replied with a new password on 21 Dec 18:31; it works, so the account is reachable again. The password
+is in the vault. The listing description was replaced with the approved text (hours 9:00 صباحاً - 9:00 مساءً, الجمعة
+عطلة, no "المدير العام", website and WhatsApp kept) and saved from the account's own edit page; the public page is
+still serving the cached old text at 08:14 and needs a re-check.

@@ -175,3 +175,11 @@ The four other rows cannot be deleted in this Search Console version: the row me
 "See video page indexing". Their files are 404 now, so they will keep failing in that list; harmless, but they cannot be pruned from here.
 URL inspection on /sitemap.xml itself: "URL is unknown to Google", never crawled — Google has never fetched that URL as a page either.
 Re-check on 23 and 25 Dec; if it still reads Couldn't fetch with a clean 200/valid XML after 72 hours, the next route is Search Console feedback/support.
+
+## 2026-12-22 13:24 — brand page published
+/maarad-muhammad-rida-barakat.html is live: exact name in title and H1, NAP identical to the Maps card (55W2+RFG, +963 951 473 569,
+Sat-Thu 09:00-21:00, Friday closed), Store/LocalBusiness with sameAs to the Maps card and Facebook, BreadcrumbList, no prices.
+Footer brand link on all 106 existing pages and in the generator now points at it. sitemap.xml is 107 URLs; IndexNow submitted all 107.
+Gaps left as HTML comments for what only the owner can supply: real showroom photos, the story, confirmation of the brands list,
+delivery area, the Instagram profile address (absent from the site, so sameAs carries Maps + Facebook only), and whether he wants a
+street address rather than the plus code.

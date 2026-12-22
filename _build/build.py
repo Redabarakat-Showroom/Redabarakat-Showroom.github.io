@@ -345,8 +345,7 @@ def render_sitemaps():
         loc = BASE + '/' if u == 'index.html' else f'{BASE}/{u}'
         xml += f'<url><loc>{loc}</loc><lastmod>{_lastmod(u)}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>\n'
     xml += '</urlset>\n'
-    for name in ('sitemap.xml', 'sitemap-all.xml'):
-        open(name, 'w', encoding='utf-8').write(xml)
+    open('sitemap.xml', 'w', encoding='utf-8').write(xml)
     return len(urls)
 
 def apply_aliases_all():

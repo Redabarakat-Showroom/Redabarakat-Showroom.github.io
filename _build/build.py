@@ -348,6 +348,56 @@ def render_sitemaps():
     open('sitemap.xml', 'w', encoding='utf-8').write(xml)
     return len(urls)
 
+PHONE_TEXT = re.compile(r'(?:\+?963[\s-]?|00963[\s-]?)?0?9\d{2}[\s-]?\d{3}[\s-]?\d{3}')
+PHONE_ISO_SPAN = '<span dir="ltr" style="unicode-bidi:isolate">%s</span>'
+
+
+def isolate_phones(html):
+    """Wrap every phone number that appears as text in an LTR isolate span.
+
+    The rule is the owner's: the number must never reverse or break inside Arabic text.
+    Doing it here, not by hand, means a hand-written page cannot reintroduce the defect.
+    Attributes (href, tel:, wa.me) and script/style/title content are left alone.
+    """
+    tokens = re.split(r'(<[^>]*>)', html)
+    out = []
+    skip = 0          # inside script / style / title
+    iso = 0           # inside an already isolated span
+    for tok in tokens:
+        if tok.startswith('<'):
+            low = tok.lower()
+            if re.match(r'<(script|style|title)\b', low):
+                skip += 1
+            elif re.match(r'</(script|style|title)>', low):
+                skip = max(0, skip - 1)
+            elif low.startswith('<span') and 'unicode-bidi:isolate' in tok:
+                iso += 1
+            elif low.startswith('</span'):
+                iso = max(0, iso - 1)
+            out.append(tok)
+            continue
+        if skip or iso or '<' in tok or '>' in tok:
+            out.append(tok)
+            continue
+        out.append(PHONE_TEXT.sub(lambda m: PHONE_ISO_SPAN % m.group(0), tok))
+    return ''.join(out)
+
+
+def isolate_phones_all():
+    import glob as _g
+    n = 0
+    for f in sorted(_g.glob('*.html')) + sorted(_g.glob('articles/*.html')):
+        if f == '404.html' or f.startswith('google'):
+            continue
+        h = open(f, encoding='utf-8').read()
+        if 'http-equiv="refresh"' in h:
+            continue
+        new = isolate_phones(h)
+        if new != h:
+            open(f, 'w', encoding='utf-8').write(new)
+            n += 1
+    return n
+
 def apply_aliases_all():
     """Every page that discusses a term carries its other spellings once."""
     import glob as _g
@@ -418,4 +468,5 @@ if __name__ == '__main__':
     render_articles_page()
     n = render_sitemaps()
     print('alias lines added on:', apply_aliases_all(), 'pages')
+    print('phone numbers isolated on:', isolate_phones_all(), 'pages')
     print('articles:', len(NEW), 'hubs:', len(SECTIONS), 'sitemap urls:', n)

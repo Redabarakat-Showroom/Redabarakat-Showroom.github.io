@@ -215,3 +215,11 @@ and /maared-bursalan-halab.html. The 08:10 IndexNow push of 107 URLs also predat
 - /articles/iboksi-masbih-fasil-wa-haraka.html
 IndexNow: the five submitted 13:21, HTTP 200; key file 200 at the same time.
 Action: submit these five first when the quota resets. They are the only live pages with no indexing request at all.
+
+## 2026-12-23 17:19 — snapshot baseline (daily 10:00 snapshot starts 24 Dec)
+Site 114 pages, sitemap 107. Search Console: 8 indexed / 2 not, report last update 12/18/26. site: first page returns 10 results.
+Rank, Google ar/SY from outside Syria: brand #9 (/ghranit.html) · سيراميك حلب #4 (/mahallat-siramik-halab.html) ·
+أدوات صحية حلب #7 (/adawat-sihhiya.html) · خلاطات حلب #1 (/khallatat-wa-saybat-dush.html) · بورسلان حلب #2 (home) · جرانيت حلب #2 (/ghranit.html).
+Previous reading 22 Dec: brand #8, سيراميك #6, أدوات صحية #6, خلاطات #2, بورسلان #2, جرانيت #3.
+Technical: all 107 sitemap URLs 200, no broken internal links, no duplicate titles or descriptions, canonicals intact; one transient 503 on an article this morning.
+Not indexed yet: every article newer than the six old ceramics pieces, and the brand page /maarad-muhammad-rida-barakat.html.

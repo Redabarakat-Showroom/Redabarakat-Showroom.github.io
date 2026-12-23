@@ -196,3 +196,9 @@ Technical: 114 pages, 107 sitemap URLs, all 200 (one transient 503 on /articles/
 no broken internal links, one duplicate title and five orphans — all the noindex khallat-makhfi stubs, as expected.
 Maps card (read only, never edited): 5.0 with (22) and "22 reviews" at 09:54 — it read (33) and "33 reviews" at 13:11 on 22 Dec. Category Tile store,
 Open · Closes 9 PM. An eleven-review drop in 21 hours needs his eye on the Business Profile.
+
+## 2026-12-23 — rules he set today (apply from now on)
+1. Reviews: read the Maps card's review count and rating in every daily check and record them here. Report to him ONLY when the count moves by
+3 or more, or when the rating itself changes. Never repeat an unchanged number day after day.
+2. Sitemap: do not touch it. It is submitted, robots.txt points at it, and the live test on 23 Dec proved Google can fetch it.
+Track indexing only; no rewriting, renaming or resubmitting.

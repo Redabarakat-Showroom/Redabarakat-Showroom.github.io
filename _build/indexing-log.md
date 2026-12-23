@@ -200,5 +200,6 @@ Open · Closes 9 PM. An eleven-review drop in 21 hours needs his eye on the Busi
 ## 2026-12-23 — rules he set today (apply from now on)
 1. Reviews: read the Maps card's review count and rating in every daily check and record them here. Report to him ONLY when the count moves by
 3 or more, or when the rating itself changes. Never repeat an unchanged number day after day.
-2. Sitemap: do not touch it. It is submitted, robots.txt points at it, and the live test on 23 Dec proved Google can fetch it.
-Track indexing only; no rewriting, renaming or resubmitting.
+2. Sitemap: clarified by him at 11:01 the same day — the build must keep adding new article URLs to sitemap.xml every day, that is required.
+What is forbidden is renaming it, changing its structure, or resubmitting it in Search Console by hand. Report if the indexed page count stalls
+or drops.

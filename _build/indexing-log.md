@@ -183,3 +183,16 @@ Footer brand link on all 106 existing pages and in the generator now points at i
 Gaps left as HTML comments for what only the owner can supply: real showroom photos, the story, confirmation of the brands list,
 delivery area, the Instagram profile address (absent from the site, so sameAs carries Maps + Facebook only), and whether he wants a
 street address rather than the plus code.
+
+## 2026-12-23 09:50 — daily check
+Sitemaps: /sitemap.xml still "Couldn't fetch", 0 discovered, 20 hours after the resubmission. Decisive test this morning: URL Inspection → TEST LIVE URL
+on /sitemap.xml itself returns "URL is available to Google — Page can be indexed" (tested 9:50 AM). So Google can fetch the file right now;
+the Sitemaps report is not retrying, and the failure is not on our side. Keep it submitted, stop rewriting, and rely on internal links + indexing requests.
+Pages report: Indexed 8, Not indexed 2, last update still 12/18/26 — unchanged for the fifth day.
+Indexing requests confirmed today (5): /maarad-muhammad-rida-barakat.html, /marakat-siramik-wa-adawat-sihhiya-halab.html,
+/tawrid-balat-lilmuhandisin-walmuqawilin.html, /maared-khallatat.html, /iksaswarat-hammamat.html.
+IndexNow: all 107 URLs, HTTP 200.
+Technical: 114 pages, 107 sitemap URLs, all 200 (one transient 503 on /articles/kls-alhanafiyat.html at 09:49, 200 on three retries),
+no broken internal links, one duplicate title and five orphans — all the noindex khallat-makhfi stubs, as expected.
+Maps card (read only, never edited): 5.0 with (22) and "22 reviews" at 09:54 — it read (33) and "33 reviews" at 13:11 on 22 Dec. Category Tile store,
+Open · Closes 9 PM. An eleven-review drop in 21 hours needs his eye on the Business Profile.

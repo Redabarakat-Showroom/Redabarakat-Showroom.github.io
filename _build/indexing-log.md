@@ -203,3 +203,15 @@ Open · Closes 9 PM. An eleven-review drop in 21 hours needs his eye on the Busi
 2. Sitemap: clarified by him at 11:01 the same day — the build must keep adding new article URLs to sitemap.xml every day, that is required.
 What is forbidden is renaming it, changing its structure, or resubmitting it in Search Console by hand. Report if the indexed page count stalls
 or drops.
+
+## 2026-12-23 13:22 — batch 5 published, five URLs waiting for a Search Console request
+Five articles went live at 10:59 (commit e9bce1f, sitemap 107 -> 112). No Search Console indexing request has been made for them:
+today's quota was spent at 08:10 on /articles.html, /mahallat-siramik-halab.html, /hanafiyat.html, /mahallat-jaranit-halab.html
+and /maared-bursalan-halab.html. The 08:10 IndexNow push of 107 URLs also predates these five.
+- /articles/shaffat-hammam-tarkib-wa-quna.html
+- /articles/balat-20mm-ala-karasi-teras.html
+- /articles/tarkib-maraya-kabira-ala-jidar.html
+- /articles/hawd-taht-alsath-qass-wa-tathbit.html
+- /articles/iboksi-masbih-fasil-wa-haraka.html
+IndexNow: the five submitted 13:21, HTTP 200; key file 200 at the same time.
+Action: submit these five first when the quota resets. They are the only live pages with no indexing request at all.

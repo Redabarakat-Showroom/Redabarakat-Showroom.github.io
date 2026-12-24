@@ -232,3 +232,14 @@ Rank, Google ar/SY from outside Syria, 10:18: brand #1 (home) · سيراميك 
 23 Dec 17:20 reading: brand #9, سيراميك #4, أدوات صحية #7, خلاطات #4, بورسلان #6, جرانيت #2.
 Volatility is high: the same queries moved 3-4 places between two reads minutes apart on 23 Dec. Re-measure before acting on any single reading.
 Technical: 112/112 sitemap URLs 200, no broken internal links, no duplicate descriptions, canonicals intact.
+
+## 2026-12-24 10:48 — batch 6 published, five URLs
+Five articles live at 10:46 (commit e1dd3c5, sitemap 112 -> 117). Content batch, not the search lane:
+no Search Console request made from here, and the day's quota is unknown from this side.
+- /articles/ifsal-tamaddud-muhiti-ala-jidar.html
+- /articles/balat-jidar-hammam-awwal-saff.html
+- /articles/taswiya-ardiya-qabl-albalat.html
+- /articles/idaa-hammam-tawzie-wa-daraja.html
+- /articles/siyanat-kursi-mualaq-dakhil-aljidar.html
+IndexNow: the five submitted 10:48, HTTP 200.
+Action for the search lane: add these five to today's Search Console requests if quota remains.

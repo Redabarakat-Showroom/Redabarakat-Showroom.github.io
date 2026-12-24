@@ -223,3 +223,12 @@ Rank, Google ar/SY from outside Syria: brand #9 (/ghranit.html) · سيرامي�
 Previous reading 22 Dec: brand #8, سيراميك #6, أدوات صحية #6, خلاطات #2, بورسلان #2, جرانيت #3.
 Technical: all 107 sitemap URLs 200, no broken internal links, no duplicate titles or descriptions, canonicals intact; one transient 503 on an article this morning.
 Not indexed yet: every article newer than the six old ceramics pieces, and the brand page /maarad-muhammad-rida-barakat.html.
+
+## 2026-12-24 10:18 — daily snapshot
+Site 119 pages, sitemap 112. Search Console: 26 indexed / 0 not indexed, report update 12/21/26 (jump from 8 on 23 Dec).
+site: first page returns 10 results. Not indexed yet: the batch-5 and batch-6 articles.
+Rank, Google ar/SY from outside Syria, 10:18: brand #1 (home) · سيراميك حلب #4 (home) · أدوات صحية حلب not in results ·
+خلاطات حلب not in results · بورسلان حلب #1 (/aleppo-ceramic-sanitary-ware.html) and #5 (/maared-bursalan-halab.html) · جرانيت حلب #3 (/ghranit.html).
+23 Dec 17:20 reading: brand #9, سيراميك #4, أدوات صحية #7, خلاطات #4, بورسلان #6, جرانيت #2.
+Volatility is high: the same queries moved 3-4 places between two reads minutes apart on 23 Dec. Re-measure before acting on any single reading.
+Technical: 112/112 sitemap URLs 200, no broken internal links, no duplicate descriptions, canonicals intact.

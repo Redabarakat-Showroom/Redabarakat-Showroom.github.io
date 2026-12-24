@@ -243,3 +243,10 @@ no Search Console request made from here, and the day's quota is unknown from th
 - /articles/siyanat-kursi-mualaq-dakhil-aljidar.html
 IndexNow: the five submitted 10:48, HTTP 200.
 Action for the search lane: add these five to today's Search Console requests if quota remains.
+
+## 2026-12-24 11:38 — re-measure of the two phrases that dropped out at 10:18
+«أدوات صحية حلب»: not on page 1, appears at position 11 (/adawat-sihhiya.html). Was 7 on 23 Dec.
+«خلاطات حلب»: not on page 1 or page 2 (beyond 19). Was 4 at 10:18 and 1 at 17:19 on 23 Dec.
+Both pages checked at source: unique title carrying the phrase, H1 phrase-led, canonical correct, robots index/follow, 2,325 and 2,573 words,
+11 and 13 internal links. Nothing wrong with either page — this is SERP volatility, not a page fault. No change made.
+Lesson for the snapshots: single readings swing by 3-7 places; quote a reading as a reading, never as "our position".

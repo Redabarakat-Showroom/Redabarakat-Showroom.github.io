@@ -250,3 +250,12 @@ Action for the search lane: add these five to today's Search Console requests if
 Both pages checked at source: unique title carrying the phrase, H1 phrase-led, canonical correct, robots index/follow, 2,325 and 2,573 words,
 11 and 13 internal links. Nothing wrong with either page — this is SERP volatility, not a page fault. No change made.
 Lesson for the snapshots: single readings swing by 3-7 places; quote a reading as a reading, never as "our position".
+
+## 2026-12-24 11:49 — SyriaDir: the listing is back and the corrected text is what it serves
+Fetched the public listing URL with a cache-busting query (the plain URL still returns the WP-Optimize cached copy, last
+built 21 Dec): the post itself answers 200 with the approved text — hours «من السبت إلى الخميس 9:00 صباحاً حتى 9:00 مساءً،
+والجمعة عطلة», no «المدير العام», WhatsApp and website kept, name/phone/city unchanged. So the pending edit was approved
+and the listing is published again; it is no longer 404. Only the stale page cache still shows the old closing time
+(8:30 مساءً) to some visitors, and that clears on its own. No reply arrived from support (checked Gmail to 24 Dec 11:48).
+Lesson repeated: the plain URL can serve a stale cached page for days; a cache-busted fetch is the only way to read what
+the post actually holds.

@@ -42,6 +42,14 @@ SECTIONS = {
     'maarad-muhammad-rida-barakat.html': 'المعرض وبيانات التواصل',
 }
 
+# Only real product sections get the section-named enquiry; guide pages do not.
+SECTION_PAGES = {k: SECTIONS[k] for k in (
+    'siramik-wa-ghranit.html', 'ghranit.html', 'adawat-sihhiya.html',
+    'khallatat-wa-saybat-dush.html', 'khallatat-makhfiya.html', 'bikadush.html',
+    'ahwad-almatabikh.html', 'khazan-wa-maghasil-alhammam.html', 'maghasil-alteb.html',
+    'maraya.html', 'iksaswarat.html', 'afran-wa-butughaz-wa-filtar.html',
+    'lawasiq-wa-robat.html', 'awazil.html', 'marakat-siramik-wa-adawat-sihhiya-halab.html')}
+
 changed = []
 
 
@@ -280,8 +288,9 @@ def phase_e():
     if h != orig:
         wr(p, h); note(p)
 
-    # a section-named WhatsApp prefill on each section page's CTA
-    for f, name in SECTIONS.items():
+    # a section-named WhatsApp prefill on each product-section page's CTA
+    # (guide, comparison and "about the showroom" pages keep the plain link)
+    for f, name in SECTION_PAGES.items():
         if not os.path.exists(f):
             continue
         h = rd(f); orig = h

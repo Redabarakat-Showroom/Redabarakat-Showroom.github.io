@@ -97,3 +97,6 @@ picture{display:contents}
 
 /* The phone number must never break across lines inside RTL text (rule 9). */
 [style*="unicode-bidi:isolate"], a[href^="tel:"]{white-space:nowrap}
+
+/* visible focus for keyboard users on light and dark surfaces */
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #c9a24a;outline-offset:3px;box-shadow:0 0 0 6px rgba(14,36,56,.55);border-radius:6px}

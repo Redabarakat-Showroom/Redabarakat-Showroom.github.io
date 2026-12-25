@@ -300,3 +300,8 @@ Prepared, NOT published: a second small sitemap with the 20 newest URLs (sitemap
 locally at /tmp/sitemap-recent.xml. It stays unpublished because his rule of 23 Dec forbids changing the sitemap's
 structure and resubmitting it by hand; a second sitemap on another path is a structure change and needs either a robots
 line or a manual submission to be seen. Ask him first.
+
+## 2026-12-25 09:47 — Maps card (read only)
+Rating 4.9 from 15 reviews (24 Dec 08:13: 4.9 from 17 — two fewer, under the report threshold of three, rating unchanged,
+so nothing was sent). Name, address «55W2+RFG، باب أنطاكية، حلب», website redabarakat-showroom.github.io and the hours line
+«Closed · Opens 9 AM Sat» all read correctly: Friday closed, opening 9:00 Saturday. Card untouched.

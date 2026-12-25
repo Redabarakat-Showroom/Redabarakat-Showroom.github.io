@@ -287,3 +287,16 @@ Google». Pages report unchanged: 26 indexed, 2 crawled-not-indexed, last update
 been counted as discovered since. Conclusion: nothing left on our side to fix. The remaining route is Search Console
 feedback / the Google Search Central help community — that is the user's call, not an edit we can make. Stop re-checking
 the row daily; it is Google's queue.
+
+## 2026-12-25 09:18 — support note drafted; a second small sitemap prepared but not published
+Fresh live test of /sitemap.xml at 09:16: «URL is available to Google», «Page can be indexed». URL inspection on the
+sitemap itself shows Last crawl N/A / Page fetch N/A, which is normal for a sitemap (it is fetched by the sitemap system,
+not crawled as a page), and «No referring sitemaps detected» is expected for the file itself.
+Drafted a five-line English note for the Search Central help community: URL, 200 + valid XML + no redirect, robots line,
+submitted Dec 24, Status «Couldn't fetch», Last read empty, 0 discovered, and a request to re-queue the fetch.
+Posting needs a Google account and would publish as him from mo3taaaz6@gmail.com, so it waits for his word (the in-product
+Submit feedback button is the lower-exposure alternative).
+Prepared, NOT published: a second small sitemap with the 20 newest URLs (sitemap-recent.xml, 3 KB, valid XML) generated
+locally at /tmp/sitemap-recent.xml. It stays unpublished because his rule of 23 Dec forbids changing the sitemap's
+structure and resubmitting it by hand; a second sitemap on another path is a structure change and needs either a robots
+line or a manual submission to be seen. Ask him first.

@@ -259,3 +259,22 @@ and the listing is published again; it is no longer 404. Only the stale page cac
 (8:30 مساءً) to some visitors, and that clears on its own. No reply arrived from support (checked Gmail to 24 Dec 11:48).
 Lesson repeated: the plain URL can serve a stale cached page for days; a cache-busted fetch is the only way to read what
 the post actually holds.
+
+## 2026-12-25 08:10 — daily check (25 Dec)
+Search Console Pages: Indexed 26, the summary tile says Not indexed 0 while its own table lists 2 under «Crawled -
+currently not indexed»; report last update still 12/21/26, so this is Google's last count, not a fresh one. No page left
+the index. Sitemaps: /sitemap.xml still «Couldn't fetch», submitted Dec 24, 0 discovered — unchanged, so no action.
+Site: 124 pages in the repo, sitemap 117 URLs (batch 6's five articles were published overnight by the content lane), all
+117 answer 200, no broken internal links, no duplicate descriptions, canonicals self-referencing except the known noindex
+stubs (four consolidated khallat-makhfi pages, sual-khallat, roba-fugha) which correctly stay out of the sitemap.
+IndexNow: all 117 URLs submitted, HTTP 200.
+URL inspection (Search Console): /maarad-muhammad-rida-barakat.html «Page is indexed». Five section hubs inspected:
+hub-adawat-sihhiya, hub-khallatat-wa-saybat-dush, hub-siramik-wa-ghranit, hub-bikadush all report «Page is indexed» on
+re-check; hub-maraya reports «URL is unknown to Google» and an indexing request was submitted (dialog «Indexing requested»).
+Caveat worth keeping: a site: query for hub-maraya and hub-adawat returned no results, so the site: operator is not a
+reliable per-URL index test here — read the URL inspection panel instead.
+Rank, Google ar/SY from the cloud browser (not Aleppo), 08:10, ~8 organic results per query:
+اسم المعرض #1 home (also #7 /maghasil-alteb.html) · سيراميك حلب #3 home · بورسلان حلب #2 home · جرانيت حلب #2
+/mahallat-jaranit-halab.html · أدوات صحية حلب #3 /adawat-sihhiya.html · خلاطات حلب #2 /khallatat-wa-saybat-dush.html.
+Against 24 Dec: أدوات صحية and خلاطات came back onto page 1 (they were off it, أدوات at #11 on page 2), everything else
+moved one place at most. Same volatility as before; nothing to fix.

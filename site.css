@@ -110,3 +110,18 @@ picture{display:contents}
 
 /* visible focus for keyboard users on light and dark surfaces */
 a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #c9a24a;outline-offset:3px;box-shadow:0 0 0 6px rgba(14,36,56,.55);border-radius:6px}
+
+/* ---------- mobile overflow hardening (2026-12-25) ----------
+   Root causes seen on phones: printed URLs and model codes with no break
+   opportunity, and 5-column comparison tables wider than the screen.
+   Long strings wrap; wide tables scroll inside their own box; the page
+   itself never scrolls sideways. Layout only, no content changes. */
+a{overflow-wrap:anywhere}
+p,li,td,th,h1,h2,h3,h4,figcaption,blockquote,.lead,.crumb,.brands,.cta,.hubnote,.ill{overflow-wrap:break-word}
+img,svg,video,iframe{max-width:100%}
+@media(max-width:760px){
+ table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:14px}
+ th,td{padding:8px 9px}
+}
+/* last resort: no sideways page scroll on any phone width */
+html,body{overflow-x:hidden;overflow-x:clip}

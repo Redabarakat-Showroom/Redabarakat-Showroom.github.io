@@ -217,9 +217,9 @@ html[lang=en] [data-l=en]{display:revert}
 </div></header>
 
 <div class="stats"><div class="wrap">
-<div class="stat rv zoom"><b dir="ltr"><i class="cnt" data-to="14">0</i>+</b><span data-l="ar" lang="ar">فئة منتجات</span><span data-l="en" lang="en">product lines</span></div>
-<div class="stat rv zoom"><b dir="ltr"><i class="cnt" data-to="5">0</i></b><span data-l="ar" lang="ar">ماركات خلاطات</span><span data-l="en" lang="en">mixer brands</span></div>
-<div class="stat rv zoom"><b dir="ltr"><i class="cnt" data-to="6">0</i>/7</b><span data-l="ar" lang="ar">أيام الدوام (السبت إلى الخميس)</span><span data-l="en" lang="en">days open (Sat to Thu)</span></div>
+<div class="stat rv zoom"><b dir="ltr"><i class="cnt" data-to="14">14</i>+</b><span data-l="ar" lang="ar">فئة منتجات</span><span data-l="en" lang="en">product lines</span></div>
+<div class="stat rv zoom"><b dir="ltr"><i class="cnt" data-to="5">5</i></b><span data-l="ar" lang="ar">ماركات خلاطات</span><span data-l="en" lang="en">mixer brands</span></div>
+<div class="stat rv zoom"><b dir="ltr"><i class="cnt" data-to="6">6</i>/7</b><span data-l="ar" lang="ar">أيام الدوام (السبت إلى الخميس)</span><span data-l="en" lang="en">days open (Sat to Thu)</span></div>
 <div class="stat rv zoom"><b dir="ltr">9-9</b><span data-l="ar" lang="ar">من 9 صباحاً حتى 9 مساءً</span><span data-l="en" lang="en">9 AM to 9 PM</span></div>
 </div></div>
 
@@ -262,7 +262,7 @@ html[lang=en] [data-l=en]{display:revert}
 <section class="alt" id="brands"><div class="wrap">
 <h2 class="t rv"><span data-l="ar" lang="ar">ماركات الخلاطات</span><span data-l="en" lang="en">Mixer brands</span></h2>
 <p class="sub rv"><span data-l="ar" lang="ar">ماركات مهمة نوفرها في المعرض</span><span data-l="en" lang="en">Brands we stock</span></p>
-<div class="marq rv"><div class="track"><span>Grohe | جروهي</span><span>Apollo | أبولو</span><span>Samteco | سامتيكو</span><span>Gromix | جرومكس</span><span>Sophia | صوفيا</span><span>Grohe | جروهي</span><span>Apollo | أبولو</span><span>Samteco | سامتيكو</span><span>Gromix | جرومكس</span><span>Sophia | صوفيا</span></div></div>
+<div class="marq rv"><div class="track"><span><span lang="en" dir="ltr">Grohe</span> | جروهي</span><span><span lang="en" dir="ltr">Apollo</span> | أبولو</span><span><span lang="en" dir="ltr">Samteco</span> | سامتيكو</span><span><span lang="en" dir="ltr">Gromix</span> | جرومكس</span><span><span lang="en" dir="ltr">Sophia</span> | صوفيا</span><span aria-hidden="true"><span lang="en" dir="ltr">Grohe</span> | جروهي</span><span aria-hidden="true"><span lang="en" dir="ltr">Apollo</span> | أبولو</span><span aria-hidden="true"><span lang="en" dir="ltr">Samteco</span> | سامتيكو</span><span aria-hidden="true"><span lang="en" dir="ltr">Gromix</span> | جرومكس</span><span aria-hidden="true"><span lang="en" dir="ltr">Sophia</span> | صوفيا</span></div></div>
 </div></section>
 
 <section id="why"><div class="wrap">
@@ -310,7 +310,7 @@ var nav=document.getElementById('nav'),bar=document.getElementById('bar'),tb=doc
 function sc(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(h>0?y/h*100:0)+'%';nav.classList.toggle('sm',y>40);tb.classList.toggle('on',y>600)}
 addEventListener('scroll',sc,{passive:true});sc();tb.onclick=function(){scrollTo({top:0,behavior:'smooth'})};
 /* counters */
-var co=new IntersectionObserver(function(e){e.forEach(function(x){if(!x.isIntersecting)return;co.unobserve(x.target);var el=x.target,to=+el.dataset.to,t0=null;function f(t){if(t0===null)t0=t;var p=Math.min((t-t0)/1400,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}reduce?el.textContent=to:requestAnimationFrame(f)})},{threshold:.5});
+var co=new IntersectionObserver(function(e){e.forEach(function(x){if(!x.isIntersecting)return;co.unobserve(x.target);var el=x.target,to=+el.dataset.to;if(!(to>0))return;if(reduce){el.textContent=to;return}var from=Math.max(1,to-4),t0=null;function f(t){if(t0===null)t0=t;var p=Math.min((t-t0)/1200,1);el.textContent=Math.round(from+(to-from)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f);else el.textContent=to}requestAnimationFrame(f)})},{threshold:.5});
 document.querySelectorAll('.cnt').forEach(function(el){co.observe(el)});
 /* card tilt */
 if(!small&&!reduce)document.querySelectorAll('.tilt').forEach(function(c){c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(700px) rotateY('+x*10+'deg) rotateX('+(-y*10)+'deg) translateY(-8px)'});c.addEventListener('mouseleave',function(){c.style.transform=''})});

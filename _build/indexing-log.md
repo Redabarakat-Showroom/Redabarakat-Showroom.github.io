@@ -278,3 +278,12 @@ Rank, Google ar/SY from the cloud browser (not Aleppo), 08:10, ~8 organic result
 /mahallat-jaranit-halab.html · أدوات صحية حلب #3 /adawat-sihhiya.html · خلاطات حلب #2 /khallatat-wa-saybat-dush.html.
 Against 24 Dec: أدوات صحية and خلاطات came back onto page 1 (they were off it, أدوات at #11 on page 2), everything else
 moved one place at most. Same volatility as before; nothing to fix.
+
+## 2026-12-25 09:15 — the 72-hour sitemap test is over: still «Couldn't fetch»
+Read the Sitemaps report again (09:15): /sitemap.xml — Submitted Dec 24, Last read empty, Status «Couldn't fetch»,
+0 discovered pages, 0 videos. That is 72 hours after the 22 Dec consolidation and resubmission, with the file itself
+clean: 200, application/xml, valid XML, one sitemap, no redirect, and a live URL test that returns «URL is available to
+Google». Pages report unchanged: 26 indexed, 2 crawled-not-indexed, last update 12/21/26, so no new /articles/ page has
+been counted as discovered since. Conclusion: nothing left on our side to fix. The remaining route is Search Console
+feedback / the Google Search Central help community — that is the user's call, not an edit we can make. Stop re-checking
+the row daily; it is Google's queue.

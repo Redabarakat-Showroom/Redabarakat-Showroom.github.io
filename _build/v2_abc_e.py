@@ -119,15 +119,17 @@ def phase_a():
     if m:
         ld = json.loads(m.group(2))
         ld.pop('hasOfferCatalog', None)
+        ld.pop('inLanguage', None)  # not a LocalBusiness property; the page declares lang
         ld['logo'] = BASE + '/logo-emblem-transparent.png'
+        # department's range is Organization; there is no schema.org Department type
         ld['department'] = [
-            {'@type': 'Department', 'name': 'سيراميك وبورسلان وجرانيت', 'url': BASE + '/siramik-wa-ghranit.html'},
-            {'@type': 'Department', 'name': 'مواد لاصقة وعازلة', 'url': BASE + '/lawasiq-wa-robat.html'},
-            {'@type': 'Department', 'name': 'كراسي التواليت', 'url': BASE + '/adawat-sihhiya.html'},
-            {'@type': 'Department', 'name': 'المغاسل وخزن الحمام', 'url': BASE + '/khazan-wa-maghasil-alhammam.html'},
-            {'@type': 'Department', 'name': 'الدوش والجاكوزي', 'url': BASE + '/bikadush.html'},
-            {'@type': 'Department', 'name': 'خلاطات المياه', 'url': BASE + '/khallatat-wa-saybat-dush.html'},
-            {'@type': 'Department', 'name': 'أحواض المطبخ', 'url': BASE + '/ahwad-almatabikh.html'},
+            {'@type': 'Organization', 'name': 'سيراميك وبورسلان وجرانيت', 'url': BASE + '/siramik-wa-ghranit.html'},
+            {'@type': 'Organization', 'name': 'مواد لاصقة وعازلة', 'url': BASE + '/lawasiq-wa-robat.html'},
+            {'@type': 'Organization', 'name': 'كراسي التواليت', 'url': BASE + '/adawat-sihhiya.html'},
+            {'@type': 'Organization', 'name': 'المغاسل وخزن الحمام', 'url': BASE + '/khazan-wa-maghasil-alhammam.html'},
+            {'@type': 'Organization', 'name': 'الدوش والجاكوزي', 'url': BASE + '/bikadush.html'},
+            {'@type': 'Organization', 'name': 'خلاطات المياه', 'url': BASE + '/khallatat-wa-saybat-dush.html'},
+            {'@type': 'Organization', 'name': 'أحواض المطبخ', 'url': BASE + '/ahwad-almatabikh.html'},
         ]
         h = h.replace(m.group(2), json.dumps(ld, ensure_ascii=False, separators=(', ', ': ')), 1)
     if h != orig:

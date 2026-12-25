@@ -305,3 +305,18 @@ line or a manual submission to be seen. Ask him first.
 Rating 4.9 from 15 reviews (24 Dec 08:13: 4.9 from 17 — two fewer, under the report threshold of three, rating unchanged,
 so nothing was sent). Name, address «55W2+RFG، باب أنطاكية، حلب», website redabarakat-showroom.github.io and the hours line
 «Closed · Opens 9 AM Sat» all read correctly: Friday closed, opening 9:00 Saturday. Card untouched.
+
+## 2026-12-25 10:22 — batch 7 published, five URLs
+Five articles live at 10:18 (commit 9b709e0, sitemap 117 -> 122), verified on the live pages at 10:20-10:22:
+titles correct, 1,119-1,181 words each, one labelled illustrative figure each, hero images 200 in .jpg and .webp.
+Content batch, not the search lane: no Search Console request made from here, and the day's quota is unknown from this side.
+- /articles/tartib-aamal-alhammam.html
+- /articles/balat-aldaraj-walsalalim.html
+- /articles/bursalan-fi-almatbakh.html
+- /articles/kursi-ardi-shama-wa-qada.html
+- /articles/azl-hammam-ghisha-sail-aw-roll.html
+Ten section questions also went live with them (siramik-wa-ghranit 2, adawat-sihhiya 2, awazil 2, lawasiq-wa-robat 1,
+bikadush 1, afran-wa-butughaz-wa-filtar 1, khazan-wa-maghasil-alhammam 1), visible on the page and in that page's
+FAQPage markup; all ten confirmed present on the live pages.
+IndexNow: the five submitted 10:23, HTTP 200.
+Action for the search lane: add these five to today's Search Console requests if quota remains.

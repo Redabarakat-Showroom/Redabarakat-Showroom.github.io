@@ -393,3 +393,20 @@ Commit 8fce140.
 Side note for whoever reviews the content: talab-min-alkhurba («من وين أشتري… وأنا في الغربة») and sual-tajhiz-min-alkhurba
 («كيف أجهّز بيتي في سوريا وأنا في الغربة») cover close ground. Both are indexed and neither was touched; worth Moataz's
 word on whether they should merge.
+
+## 2026-12-26 09:54 — daily pass: one dead link fixed, quota spent after one request
+FIXED AND LIVE: /articles/azl-hammam-ghisha-sail-aw-roll.html carried a «related» link to
+/articles/waterproofing-membrane-corner-tape-band.html — an image filename, not a page, so a 404 for every reader. The rel
+list comes from _build/new15.json (the body file has no rel block), so the entry was replaced there with
+/articles/sakrud-fawq-alazl-alsath.html («السكريد فوق العزل»), rebuilt, pushed (88b9c30) and verified on the live page with a
+cache-busting fetch: old slug 0, new link 1. Tech check after: 132 pages, 125 sitemap URLs, all 200, 0 broken internal
+links, 0 duplicate descriptions.
+Sitemaps report now lists three entries, all submitted Dec 26, all «Couldn't fetch», 0 discovered, no last read:
+/sitemap.xml, /sitemap-index.xml, /sitemap-test50.xml (the last two are the indexing lane's temporary test files).
+Pages: Indexed 26, Not indexed 0 (table: 2 crawled-not-indexed), Last update still 12/21/26 — fifth day unchanged while the
+sitemap grew to 125 URLs. That is the stall the standing instruction says to report.
+Indexing requests: /articles/sakrud-fawq-alazl-alsath.html → «Indexing requested»; the next one
+(/articles/mil-ardiyat-alhammam-ilal-sarf.html) returned «Quota Exceeded», so today's allowance is spent. Still unrequested:
+mil-ardiyat-alhammam-ilal-sarf, khallat-jidar-ashkal-wa-tashtibat, talab-min-alkhurba.
+IndexNow: 125 URLs, HTTP 200.
+Maps (09:35, read only): 4.9 from 15 reviews, unchanged — no report.

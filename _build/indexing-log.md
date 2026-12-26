@@ -417,3 +417,9 @@ no requests from now on — it reads the numbers, fixes links and pages, and rep
 /sitemap-test50.xml are that agent's temporary test files: not ours to touch or delete. The daily wake prompt was rewritten
 with the split, so future runs cannot fall back into requesting. Requests still outstanding for the indexing agent:
 mil-ardiyat-alhammam-ilal-sarf, khallat-jidar-ashkal-wa-tashtibat, talab-min-alkhurba (today's quota was spent).
+
+## 2026-12-26 09:57 — IndexNow split (coordination note for the indexing agent)
+Rule agreed through the parent: the indexing agent sends IndexNow for NEW URLs at publish time; this lane sends ONE full
+batch a week for the older pages, on Sundays, and skips it when a full batch already went out within the last three days.
+Last full batch: 26 Dec 09:53, 125 URLs, HTTP 200 — so the next scheduled full batch is Sunday 3 Jan unless the gap rule
+says otherwise. Nobody sends a full batch for pages that were just published; those are the indexing agent's.

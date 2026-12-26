@@ -410,3 +410,10 @@ Indexing requests: /articles/sakrud-fawq-alazl-alsath.html → «Indexing reques
 mil-ardiyat-alhammam-ilal-sarf, khallat-jidar-ashkal-wa-tashtibat, talab-min-alkhurba.
 IndexNow: 125 URLs, HTTP 200.
 Maps (09:35, read only): 4.9 from 15 reviews, unchanged — no report.
+
+## 2026-12-26 09:56 — lanes split: no more indexing requests from this lane
+The parent set the split at 09:56: Search Console «Request indexing» belongs to the indexing agent alone, so this lane makes
+no requests from now on — it reads the numbers, fixes links and pages, and reports. /sitemap-index.xml and
+/sitemap-test50.xml are that agent's temporary test files: not ours to touch or delete. The daily wake prompt was rewritten
+with the split, so future runs cannot fall back into requesting. Requests still outstanding for the indexing agent:
+mil-ardiyat-alhammam-ilal-sarf, khallat-jidar-ashkal-wa-tashtibat, talab-min-alkhurba (today's quota was spent).

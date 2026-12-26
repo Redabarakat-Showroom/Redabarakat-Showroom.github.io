@@ -356,3 +356,20 @@ maarad-muhammad-rida-barakat.
 Content batch, not the search lane: no Search Console request made from here.
 IndexNow: the two submitted 09:32, HTTP 200.
 Action for the search lane: add these two to today's Search Console requests if quota remains.
+
+## 2026-12-26 09:37 — live status pass (ranks, Maps, directories, international)
+Ranks (Google ar/SY, cloud browser, outside Syria, 09:35): brand #1 home (+#7 maghasil-alteb) · سيراميك حلب #3 home ·
+بورسلان حلب #2 home (an AI overview now names the showroom and its phone) · جرانيت حلب #2 mahallat-jaranit-halab ·
+أدوات صحية حلب #3 adawat-sihhiya · خلاطات حلب #2 khallatat-wa-saybat-dush · بلاط حلب #13 (page 2, third result)
+aleppo-ceramic-sanitary-ware.
+Maps (09:35, read only): 4.9 from 15 reviews · category متجر بلاط · no visible description (About tab holds only
+«Planning: Quick visit») · no duplicate card (searching «معرض بركات حلب» returns ours plus unrelated بركات businesses) ·
++963 951 473 569 · open, closes 9:00 PM.
+Directories verified live today by direct fetch (200 + name/phone on the page): syriadir · ebla (found through ebla.sy's own
+search; Google's site: does not surface it) · dalelo · bazarhalab · taswiiq · souqhere · iksaa · arabnet (ad 28).
+Present in today's Google results but 403 to our fetch: dalsyria (#2 for the brand), shofey (#9).
+Broken or gone: kaufkauf.at — no ad found today (it was republished 22 Dec). dalilsyria — the page ranking for بورسلان حلب
+belongs to «شركة الهيثم», not us, so we have no listing there.
+International: live and verified — Germany (arabnet 28), USA (souqhere), Lebanon (taswiiq). Missing: Austria (kaufkauf).
+Not checked this pass: Netherlands (netweerk), Gulf (mourjangold), Turkey (ceptesat, ilanmerkezi).
+Improvement since the last check: SyriaDir back live with the corrected hours, and خلاطات/أدوات صحية back on page 1.

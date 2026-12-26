@@ -18,5 +18,28 @@
    "mahallat-siramik-halab.html",
    "tawrid-balat-lilmuhandisin-walmuqawilin.html"
   ]
+ },
+ {
+  "target": "/articles/talab-min-alkhurba.html",
+  "title": "من وين أشتري سيراميك وأدوات صحية لبيتي في سوريا وأنا في الغربة؟",
+  "sub": "قناة الشراء والتوصيل",
+  "sources": [
+   "articles/sual-tajhiz-min-alkhurba.html"
+  ]
+ },
+ {
+  "target": "/articles/sual-tajhiz-min-alkhurba.html",
+  "title": "كيف أجهّز بيتي في سوريا وأنا في الغربة؟",
+  "sub": "التحضير والترتيب الزمني",
+  "sources": [
+   "articles/talab-min-alkhurba.html"
+  ]
+ },
+ {
+  "target": "/articles/sual-tajhiz-min-alkhurba.html",
+  "line": "إذا كان سؤالك عن التحضير والترتيب الزمني قبل الشراء، اقرأ: <a href=\"/articles/sual-tajhiz-min-alkhurba.html\">كيف أجهّز بيتي في سوريا وأنا في الغربة؟</a>",
+  "sources": [
+   "articles/talab-min-alkhurba.html"
+  ]
  }
 ]

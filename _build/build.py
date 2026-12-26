@@ -466,10 +466,27 @@ def cross_links_all():
         if 'data-xref="auto"' not in h:
             continue
         h2 = re.sub(r'<div class="rel rv" data-xref="auto">.*?</div>', '', h, flags=re.S)
+        h2 = re.sub(r'<p class="xref" data-xref="auto">.*?</p>', '', h2, flags=re.S)
         if h2 != h:
             open(f, 'w', encoding='utf-8').write(h2)
     n = 0
     for it in items:
+        if it.get('line'):
+            block = '<p class="xref" data-xref="auto">%s</p>' % it['line']
+            for src in it['sources']:
+                if not os.path.exists(src):
+                    print('crosslink: missing source', src)
+                    continue
+                h = open(src, encoding='utf-8').read()
+                if block in h:
+                    continue
+                if '</main>' in h:
+                    h = h.replace('</main>', block + '</main>', 1)
+                else:
+                    continue
+                open(src, 'w', encoding='utf-8').write(h)
+                n += 1
+            continue
         block = ('<div class="rel rv" data-xref="auto"><a href="%s">%s<span class="k">%s</span></a></div>'
                  % (it['target'], it['title'], it['sub']))
         for src in it['sources']:

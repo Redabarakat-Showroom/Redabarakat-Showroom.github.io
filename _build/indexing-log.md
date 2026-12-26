@@ -423,3 +423,11 @@ Rule agreed through the parent: the indexing agent sends IndexNow for NEW URLs a
 batch a week for the older pages, on Sundays, and skips it when a full batch already went out within the last three days.
 Last full batch: 26 Dec 09:53, 125 URLs, HTTP 200 — so the next scheduled full batch is Sunday 3 Jan unless the gap rule
 says otherwise. Nobody sends a full batch for pages that were just published; those are the indexing agent's.
+
+## 2026-12-26 10:00 — daily snapshot numbers
+Site 132 pages, sitemap 125 URLs. Search Console Pages: 26 indexed, tile says 0 not indexed, table lists 2 crawled-not-indexed,
+last update 12/21/26 (fifth day unchanged). site:redabarakat-showroom.github.io first page returns 10 results, all section
+pages (home, bikadush, ghranit, masabih, articles, maraya, awazil, iksaswarat, hanafiyat, adawat-sihhiya) and no article.
+Ranks at 09:35 (Google ar/SY, outside Syria): brand 1 · سيراميك حلب 3 · أدوات صحية حلب 3 · خلاطات حلب 2 · بورسلان حلب 2 ·
+جرانيت حلب 2 — unchanged from 25 Dec. Technical: 125/125 URLs 200, 0 broken internal links (one fixed today), 0 duplicate
+descriptions. Sitemaps: three rows, all Couldn't fetch, 0 discovered.

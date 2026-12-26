@@ -373,3 +373,11 @@ belongs to «شركة الهيثم», not us, so we have no listing there.
 International: live and verified — Germany (arabnet 28), USA (souqhere), Lebanon (taswiiq). Missing: Austria (kaufkauf).
 Not checked this pass: Netherlands (netweerk), Gulf (mourjangold), Turkey (ceptesat, ilanmerkezi).
 Improvement since the last check: SyriaDir back live with the corrected hours, and خلاطات/أدوات صحية back on page 1.
+
+## 2026-12-26 09:45 — two sitemap test files published at the root (for the indexing lane's test)
+Published on request of the indexing lane, to separate path from size from content in Google's «Couldn't fetch»:
+- /sitemap-index.xml — sitemapindex with one <sitemap><loc> pointing at /sitemap.xml. 200, application/xml.
+- /sitemap-test50.xml — urlset with the first 50 <loc> of the current sitemap, loc only (no lastmod, changefreq or
+  priority). 200, application/xml.
+/sitemap.xml itself is untouched: still 125 URLs, same structure, and it does not reference either test file.
+Both are temporary: they get deleted once the test answers.

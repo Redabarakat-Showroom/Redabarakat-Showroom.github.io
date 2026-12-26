@@ -381,3 +381,15 @@ Published on request of the indexing lane, to separate path from size from conte
   priority). 200, application/xml.
 /sitemap.xml itself is untouched: still 125 URLs, same structure, and it does not reference either test file.
 Both are temporary: they get deleted once the test answers.
+
+## 2026-12-26 09:49 — the two orphan article pages are now linked from /articles.html
+The indexing lane reported /articles/khallat-jidar-ashkal-wa-tashtibat.html and /articles/talab-min-alkhurba.html as
+unreachable from /articles.html: both pages are live (200) and in the sitemap, but they were never in the hub data, so
+the listing skipped them. Fixed in the build, not by hand: render_articles_page now collects every article file in the
+sitemap that no hub lists and prints it under «مقالات أخرى», and gate.py fails with article-not-listed if any sitemap
+article is missing from /articles.html. So no future article can be published as an orphan.
+Checked live at 09:48: both links present on /articles.html, 98 article URLs in the sitemap, 0 unlinked, both pages 200.
+Commit 8fce140.
+Side note for whoever reviews the content: talab-min-alkhurba («من وين أشتري… وأنا في الغربة») and sual-tajhiz-min-alkhurba
+(«كيف أجهّز بيتي في سوريا وأنا في الغربة») cover close ground. Both are indexed and neither was touched; worth Moataz's
+word on whether they should merge.

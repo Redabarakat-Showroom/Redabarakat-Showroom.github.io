@@ -340,3 +340,19 @@ images — removing it is off the table.
 8 Calculator: does not exist anywhere. New work, and it must not output prices (his no-prices rule).
 9 SKU on product cards: does not apply — no product cards with codes, no SKU data anywhere; inventing them would be fake
 identifiers.
+
+## 2026-12-26 09:32 — batch 8 published, two URLs (owner's new daily rate: 2 + 5)
+Two articles live at 09:30 (commit 524e56c, sitemap 123 -> 125), verified on the live pages at 09:32: titles correct,
+1,201 and 1,208 words of page text, one labelled illustrative figure each, canonical self-referencing, both in the
+live sitemap.
+- /articles/sakrud-fawq-alazl-alsath.html
+- /articles/mil-ardiyat-alhammam-ilal-sarf.html
+Five section questions went with them (awazil 2, adawat-sihhiya 1, siramik-wa-ghranit 1, lawasiq-wa-robat 1), visible
+on the live pages and in their FAQPage markup.
+New from today, on Moataz's decision of 26 Dec: every new article is also linked from pages that already exist and are
+indexed, not only from its section page. Built into the build (_build/crosslinks.json, cross_links_all), so it repeats
+every batch. This batch's links: awazil, adawat-sihhiya, mahallat-siramik-halab, tawrid-balat-lilmuhandisin-walmuqawilin,
+maarad-muhammad-rida-barakat.
+Content batch, not the search lane: no Search Console request made from here.
+IndexNow: the two submitted 09:32, HTTP 200.
+Action for the search lane: add these two to today's Search Console requests if quota remains.

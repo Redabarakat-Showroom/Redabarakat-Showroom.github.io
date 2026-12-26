@@ -73,6 +73,17 @@ for f, s in pages():
         if c and not any(k in c for k in LABELS):
             warns.append((f, 'figure-unlabelled', c[:60]))
 
+# Every article in the sitemap must be reachable from /articles.html (owner's rule, 26 Dec 2026).
+try:
+    _sm = io.open('sitemap.xml', encoding='utf-8').read()
+    _art = io.open('articles.html', encoding='utf-8').read()
+    for _u in re.findall(r'<loc>([^<]+)</loc>', _sm):
+        _path = _u.split('redabarakat-showroom.github.io', 1)[-1]
+        if '/articles/' in _path and 'href="%s"' % _path not in _art:
+            errors.append(('articles.html', 'article-not-listed', _path))
+except IOError:
+    pass
+
 n = len(list(pages()))
 print('GATE — pages checked:', n)
 print('errors:', len(errors))

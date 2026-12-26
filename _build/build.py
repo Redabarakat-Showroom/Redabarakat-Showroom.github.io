@@ -296,6 +296,29 @@ def render_articles_page():
         lists.append('<h3 class="rv"><a href="/articles/%s.html">%s</a></h3><ul>%s</ul>' % (
             key, hub['section_label'],
             ''.join('<li><a href="%s">%s</a></li>' % (x['href'], x['title']) for x in arts)))
+    # Every article file in the sitemap must be listed here, or Google never finds it.
+    # Pages that live outside the hub data (older strays) get their own group rather than being orphaned.
+    listed = set()
+    for key, _ in SECTIONS:
+        for x in section_articles(key):
+            listed.add(x['href'])
+    extra = []
+    for f in sorted(glob.glob('articles/*.html')):
+        name = os.path.basename(f)
+        if name.startswith('hub-') or f in SKIP_SITEMAP:
+            continue
+        href = '/articles/' + name
+        if href in listed:
+            continue
+        h = open(f, encoding='utf-8').read()
+        m = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
+        title = re.sub(r'<[^>]+>', '', m.group(1)).strip() if m else name
+        extra.append((href, title))
+    if extra:
+        lists.append('<h3 class="rv">مقالات أخرى</h3><ul>%s</ul>'
+                     % ''.join('<li><a href="%s">%s</a></li>' % e for e in extra))
+        print('articles.html: %d article file(s) in the sitemap are listed under «مقالات أخرى»' % len(extra))
+
     desc = ('%d مقالاً عربياً عملياً عن السيراميك والبورسلان والجرانيت والأدوات الصحية والخلاطات والدش والمسابح والعوازل، '
             'من معرض محمد رضا بركات في باب أنطاكية، حلب.' % total)
     url = BASE + '/articles.html'

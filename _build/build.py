@@ -429,6 +429,43 @@ def apply_aliases_all():
         n += 1
     return n
 
+def cross_links_all():
+    """Owner's rule, 26 Dec 2026: every new article must be reachable by internal links
+    from pages that already exist and are indexed, not only from its section page.
+    Blocks are rebuilt from _build/crosslinks.json on every build, so the step is idempotent."""
+    import glob as _g, json as _j
+    p = '_build/crosslinks.json'
+    if not os.path.exists(p):
+        return 0
+    items = _j.load(open(p, encoding='utf-8'))
+    for f in sorted(_g.glob('*.html')) + sorted(_g.glob('articles/*.html')):
+        h = open(f, encoding='utf-8').read()
+        if 'data-xref="auto"' not in h:
+            continue
+        h2 = re.sub(r'<div class="rel rv" data-xref="auto">.*?</div>', '', h, flags=re.S)
+        if h2 != h:
+            open(f, 'w', encoding='utf-8').write(h2)
+    n = 0
+    for it in items:
+        block = ('<div class="rel rv" data-xref="auto"><a href="%s">%s<span class="k">%s</span></a></div>'
+                 % (it['target'], it['title'], it['sub']))
+        for src in it['sources']:
+            if not os.path.exists(src):
+                print('crosslink: missing source', src)
+                continue
+            h = open(src, encoding='utf-8').read()
+            if it['target'] in h:
+                continue
+            if '</main>' in h:
+                h = h.replace('</main>', block + '</main>', 1)
+            elif '<footer' in h:
+                i = h.find('<footer'); h = h[:i] + block + h[i:]
+            else:
+                continue
+            open(src, 'w', encoding='utf-8').write(h)
+            n += 1
+    return n
+
 def validate():
     """Fail loudly if any article points at an image that is not a real file."""
     import os as _os, re as _re
@@ -469,4 +506,5 @@ if __name__ == '__main__':
     n = render_sitemaps()
     print('alias lines added on:', apply_aliases_all(), 'pages')
     print('phone numbers isolated on:', isolate_phones_all(), 'pages')
+    print('cross links added on:', cross_links_all(), 'pages')
     print('articles:', len(NEW), 'hubs:', len(SECTIONS), 'sitemap urls:', n)

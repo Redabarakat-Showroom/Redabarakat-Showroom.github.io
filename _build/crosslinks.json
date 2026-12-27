@@ -41,5 +41,25 @@
   "sources": [
    "articles/talab-min-alkhurba.html"
   ]
+ },
+ {
+  "target": "/articles/tasnif-allawasiq-c1-c2-s1.html",
+  "title": "تصنيف اللواصق: C1 وC2 وS1 — ماذا يعني الحرف على الكيس",
+  "sub": "C1 وC2 وS1",
+  "sources": [
+   "lawasiq-wa-robat.html",
+   "mahallat-siramik-halab.html",
+   "tawrid-balat-lilmuhandisin-walmuqawilin.html"
+  ]
+ },
+ {
+  "target": "/articles/balat-jidar-muqabil-balat-ardiya.html",
+  "title": "بلاط الجدار مقابل بلاط الأرضية: الفرق في المواصفة لا في الشكل",
+  "sub": "المواصفة والفرق",
+  "sources": [
+   "siramik-wa-ghranit.html",
+   "mahallat-siramik-halab.html",
+   "tawrid-balat-lilmuhandisin-walmuqawilin.html"
+  ]
  }
 ]

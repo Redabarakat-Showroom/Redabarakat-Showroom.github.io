@@ -473,3 +473,13 @@ issue type and the site: yes/no are all it takes, so the evidence cannot travel 
 verbatim (1,423 characters), no screenshot attached, «Opt in for updates» left unticked. Send accepted; the dialog answered
 «Thanks for your feedback! Google uses feedback like yours to help fix issues and improve our services.» No reference number.
 Nothing else was touched: no ownership or permission setting, no second ticket.
+
+## 2026-12-27 16:56 — Google answered the report (auto-reply, case 9-9295000041780)
+Email from noreply-support@google.com at 27 Dec 10:54 Damascus, subject «[9-9295000041780] Thank you for your report»:
+«Thank you for your report. This escalation path only supports Indexing errors as flagged in the Search Console URL
+Inspection Tool. If you'd like more specific advice for your site, consider posting in our Search Central Help Forum, where
+a community of site owners may be able to help you. You can post to the forum here:
+https://support.google.com/webmasters/community»
+So the case number exists (9-9295000041780) and the form was triaged as out of scope: no URL Inspection error was attached,
+which is true — our sitemap URL passes the live test. The route Google names is the Help Forum. The forum's own pinned note
+says «Couldn't fetch» usually just means the sitemap is still in the backlog, so expectations should stay low.

@@ -23,8 +23,11 @@
   .note{font-size:.85rem;color:#6b6055;margin:14px 0 0}
   .tag{display:inline-block;font-size:.78rem;background:#f0e6d3;border:1px solid #e0d2b8;color:#7a6a4e;border-radius:999px;padding:3px 10px;margin-inline-start:8px;vertical-align:middle}
   .hint{font-size:.8rem;color:#8a7d6c;padding:0 14px 12px}
+  .status{display:none;margin:12px 14px 0;padding:11px 14px;border-radius:12px;font-size:.9rem;line-height:1.65}
+  .status.err{display:block;background:#fdecea;border:1px solid #efb5ae;color:#8a2b21}
+  .status.info{display:block;background:#f7f1e3;border:1px solid #e3d8c6;color:#6b6055}
 </style>
-<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+<script type="module" src="model-viewer.min.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -46,6 +49,7 @@
       <button class="btn" slot="ar-button">شوفها بغرفتك</button>
       <div slot="poster" style="padding:24px;text-align:center;color:#7a6a4e">جاري تحميل النموذج…</div>
     </model-viewer>
+    <div id="status" class="status" role="status" aria-live="polite"></div>
     <div class="bar">
       <button class="btn ghost" id="spin">تشغيل/إيقاف الدوران</button>
       <button class="btn ghost" id="reset">إعادة الزاوية</button>
@@ -55,23 +59,69 @@
     <div class="hint">اسحب بإصبعك أو بالماوس للتدوير، وقرّب بإصبعين أو بعجلة الماوس للتكبير.</div>
   </div>
 
-  <p class="note">ملاحظات تقنية: العارض مكتبة <code>&lt;model-viewer&gt;</code> مجانية برخصة Apache-2.0 وتعمل من ملف واحد بلا سيرفر. زر الواقع المعزّز يفتح على أندرويد عبر Scene Viewer، وعلى iPhone عبر AR Quick Look (العارض يولّد ملف USDZ تلقائياً من نفس الـGLB).</p>
+  <p class="note">ملاحظات تقنية: العارض مكتبة <code>&lt;model-viewer&gt;</code> مجانية برخصة Apache-2.0، وملفها محفوظ على نفس الموقع (test/model-viewer.min.js) فما في اعتماد على أي سيرفر خارجي. زر الواقع المعزّز يفتح على أندرويد عبر Scene Viewer، وعلى iPhone عبر AR Quick Look (العارض يولّد ملف USDZ تلقائياً من نفس الـGLB).</p>
 </div>
 
 <script>
-  const mv = document.getElementById('mv');
-  const q = new URLSearchParams(location.search);
+(function () {
+  var mv = document.getElementById('mv');
+  var box = document.getElementById('status');
+  var failed = false;
+
+  function say(msg, kind) { box.className = 'status ' + kind; box.textContent = msg; }
+  function clear() { box.className = 'status'; box.textContent = ''; }
+  function fail(msg) {
+    if (failed) return;
+    failed = true;
+    say(msg, 'err');
+    document.title = 'ERROR — عارض ثلاثي الأبعاد';
+    var bar = document.querySelector('.bar');
+    if (bar) bar.style.opacity = '.45';
+  }
+
+  // 1) ملف العارض نفسه: إذا ما حمّل ما بيصير في عنصر model-viewer أصلاً
+  if (!window.customElements || !customElements.get('model-viewer')) {
+    var waited = 0;
+    var t = setInterval(function () {
+      waited += 500;
+      if (customElements.get('model-viewer')) { clearInterval(t); return; }
+      if (waited >= 12000) { clearInterval(t); fail('العارض ما حمّل — جرّب تحديث الصفحة.'); }
+    }, 500);
+  }
+
+  // 2) الموديل: خطأ صريح أو تحميل طويل
+  mv.addEventListener('load', function () { clear(); document.title = 'READY — عارض ثلاثي الأبعاد'; });
+  mv.addEventListener('error', function () { fail('تعذّر تحميل الموديل — جرّب تحديث الصفحة.'); });
+
+  setTimeout(function () {
+    if (!failed && !mv.loaded) say('التحميل عم يمشي على شبكة بطيئة… خلّيك بالصفحة، الموديل عم ينزل.', 'info');
+  }, 15000);
+
+  setTimeout(function () {
+    if (!failed && !mv.loaded) fail('الموديل ما نزل — جرّب تحديث الصفحة أو جرّب شبكة أسرع.');
+  }, 60000);
+
+  // 3) الأزرار: ما تعمل شي قبل ما يجهز الموديل
+  function bind(id, fn) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.onclick = function () {
+      if (!mv.loaded) { say('استنّى شوي لحتى يخلص تحميل الموديل.', 'info'); return; }
+      fn();
+    };
+  }
+  bind('spin', function () {
+    if (mv.hasAttribute('auto-rotate')) mv.removeAttribute('auto-rotate');
+    else mv.setAttribute('auto-rotate', '');
+  });
+  bind('reset', function () { mv.setAttribute('camera-orbit', '35deg 72deg auto'); });
+  bind('front', function () { mv.setAttribute('camera-orbit', '0deg 85deg auto'); });
+  bind('side', function () { mv.setAttribute('camera-orbit', '95deg 78deg auto'); });
+
+  var q = new URLSearchParams(location.search);
   if (q.get('orbit')) mv.setAttribute('camera-orbit', q.get('orbit'));
   if (q.get('norotate') === '1') mv.removeAttribute('auto-rotate');
-  document.getElementById('spin').onclick = () => {
-    if (mv.hasAttribute('auto-rotate')) mv.removeAttribute('auto-rotate');
-    else mv.setAttribute('auto-rotate','');
-  };
-  document.getElementById('reset').onclick = () => mv.setAttribute('camera-orbit','35deg 72deg auto');
-  document.getElementById('front').onclick = () => mv.setAttribute('camera-orbit','0deg 85deg auto');
-  document.getElementById('side').onclick = () => mv.setAttribute('camera-orbit','95deg 78deg auto');
-  mv.addEventListener('load', () => { document.title = 'READY — عارض ثلاثي الأبعاد'; });
-  mv.addEventListener('error', (e) => { document.title = 'ERROR ' + (e.detail && e.detail.type); });
+})();
 </script>
 </body>
 </html>

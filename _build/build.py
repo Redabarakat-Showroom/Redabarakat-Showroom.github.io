@@ -470,7 +470,19 @@ def cross_links_all():
         if h2 != h:
             open(f, 'w', encoding='utf-8').write(h2)
     n = 0
+    # keep the newest few per page: two new articles a day would otherwise bury a page in link cards
+    MAX_XREF = 6
+    _seen = {}
     for it in items:
+        for _src in it['sources']:
+            _seen.setdefault(_src, []).append(it)
+    _keep_ids = set()
+    for _src, _its in _seen.items():
+        for _x in _its[-MAX_XREF:]:
+            _keep_ids.add(id(_x))
+    for it in items:
+        if id(it) not in _keep_ids and not it.get('line'):
+            continue
         if it.get('line'):
             block = '<p class="xref" data-xref="auto">%s</p>' % it['line']
             for src in it['sources']:

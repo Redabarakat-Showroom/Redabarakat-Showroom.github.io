@@ -446,3 +446,17 @@ Weekly (21–27 Dec): indexed 8 → 26 on 24 Dec, then flat at 26 for six days; 
 from #9 to #1 and held; سيراميك 6 → 3; جرانيت 3 → 2; أدوات صحية 6 → 4; خلاطات 2 → out of the first two pages; بلاط 13 → 11.
 Landed this week: single sitemap consolidation, brand page indexed, five new articles plus section questions, SyriaDir listing
 restored with corrected hours, one dead related link fixed. Reviews fell 33 → 15 (Google removing them), rating 5.0 → 4.9.
+
+## 2026-12-27 09:37 — batch 9 published, two URLs
+Two articles live at 09:36 (commit 082aeae, sitemap 125 -> 127), verified on the live pages at 09:37: titles correct,
+1,173 and 1,133 words of page text, one labelled illustrative figure each, canonical self-referencing, both in the live
+sitemap.
+- /articles/tasnif-allawasiq-c1-c2-s1.html
+- /articles/balat-jidar-muqabil-balat-ardiya.html
+Five section questions with them (lawasiq-wa-robat 2, siramik-wa-ghranit 1, awazil 1, adawat-sihhiya 1), visible on the
+live pages and in their FAQPage markup.
+Cross links from existing indexed pages: lawasiq-wa-robat, siramik-wa-ghranit, mahallat-siramik-halab,
+tawrid-balat-lilmuhandisin-walmuqawilin. New today: cross_links_all now keeps at most 6 such links per page, newest
+first, so two articles a day cannot bury a page in link cards.
+Content batch, not the search lane: no Search Console request made from here.
+IndexNow: the two submitted 09:38, HTTP 200.

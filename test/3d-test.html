@@ -27,6 +27,11 @@
   .status.err{display:block;background:#fdecea;border:1px solid #efb5ae;color:#8a2b21}
   .status.info{display:block;background:#f7f1e3;border:1px solid #e3d8c6;color:#6b6055}
 </style>
+<script>
+  // model-viewer does not enable the meshopt decoder by default; set it before the first element is created.
+  self.ModelViewerElement = self.ModelViewerElement || {};
+  self.ModelViewerElement.meshoptDecoderLocation = 'meshopt_decoder.js';
+</script>
 <script type="module" src="model-viewer.min.js"></script>
 </head>
 <body>

@@ -460,3 +460,16 @@ tawrid-balat-lilmuhandisin-walmuqawilin. New today: cross_links_all now keeps at
 first, so two articles a day cannot bury a page in link cards.
 Content batch, not the search lane: no Search Console request made from here.
 IndexNow: the two submitted 09:38, HTTP 200.
+
+## 2026-12-27 10:54 — reported to Google, both channels, on his approval
+He approved sending both (10:53). Done from the saved session on mo3taaaz6@gmail.com.
+1) Report an Indexing Issue form (support.google.com/webmasters/contact/indexing_issue_form) — acknowledged the statement,
+Name Motaz Srhil (prefilled), Website https://redabarakat-showroom.github.io/, issue «My website or web pages are not
+indexed in Google Search», site: search «Yes». Submitted 10:54; the page answered «Your email has been sent. Thanks for
+contacting us. We'll follow up with you only if we need more information or have additional information to share.» No
+reference number was shown. Worth knowing for next time: this form has NO free-text field in our branch — Name, Website,
+issue type and the site: yes/no are all it takes, so the evidence cannot travel with it.
+2) Search Console → Submit feedback, same session, textarea «Describe your feedback (required)» — the approved text pasted
+verbatim (1,423 characters), no screenshot attached, «Opt in for updates» left unticked. Send accepted; the dialog answered
+«Thanks for your feedback! Google uses feedback like yours to help fix issues and improve our services.» No reference number.
+Nothing else was touched: no ownership or permission setting, no second ticket.

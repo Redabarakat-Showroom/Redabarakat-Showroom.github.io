@@ -431,3 +431,18 @@ pages (home, bikadush, ghranit, masabih, articles, maraya, awazil, iksaswarat, h
 Ranks at 09:35 (Google ar/SY, outside Syria): brand 1 · سيراميك حلب 3 · أدوات صحية حلب 3 · خلاطات حلب 2 · بورسلان حلب 2 ·
 جرانيت حلب 2 — unchanged from 25 Dec. Technical: 125/125 URLs 200, 0 broken internal links (one fixed today), 0 duplicate
 descriptions. Sitemaps: three rows, all Couldn't fetch, 0 discovered.
+
+## 2026-12-27 08:45 — daily check and the weekly summary
+Sitemaps: three rows, all «Couldn't fetch», 0 discovered, no last read, all submitted Dec 26 — unchanged. Pages: 26 indexed,
+0 not indexed in the tile, report last update still 12/21/26 (sixth day). Site: 132 pages, sitemap 125 URLs, all 125 answer
+200, no broken internal links, no duplicate descriptions. IndexNow: skipped today under the weekly rule (full batch went out
+26 Dec 09:53). Maps (read only): 4.9 from 15 reviews, category متجر بلاط — unchanged, no report.
+Ranks (Google ar/SY, outside Syria, 08:45): brand #1 home (+#6 maghasil-alteb) · سيراميك حلب #3 home · بورسلان حلب #2 home ·
+جرانيت حلب #2 mahallat-jaranit-halab · أدوات صحية حلب #4 adawat-sihhiya (was 3) · بلاط حلب #11 aleppo-ceramic-sanitary-ware
+(was 13) · خلاطات حلب: absent from the first 19 results, re-read after 8 s and still absent. /khallatat-wa-saybat-dush.html
+checked at source: 200, title «خلاطات وحنفيات حمام ومغاسل في حلب», 495 words, in the sitemap — so the page is healthy and the
+disappearance is the same SERP volatility seen on 24 Dec, not a fault. Record it as a reading; re-measure before acting.
+Weekly (21–27 Dec): indexed 8 → 26 on 24 Dec, then flat at 26 for six days; sitemap 106 → 125 URLs; the brand query went
+from #9 to #1 and held; سيراميك 6 → 3; جرانيت 3 → 2; أدوات صحية 6 → 4; خلاطات 2 → out of the first two pages; بلاط 13 → 11.
+Landed this week: single sitemap consolidation, brand page indexed, five new articles plus section questions, SyriaDir listing
+restored with corrected hours, one dead related link fixed. Reviews fell 33 → 15 (Google removing them), rating 5.0 → 4.9.

@@ -531,3 +531,11 @@ Open question for Moataz, raised in the report: the new text says the showroom c
 المعرض اليوم», while the existing brands page /marakat-siramik-wa-adawat-sihhiya-halab.html says «لدش خمس ماركات نتعامل
 بها في الخلاطات» (جرومكس، جروهي، أبولو، سامتيكو، صوفيا). Six names on the new page appear nowhere else on the site:
 تشيفال (Chival)، الإمبراطور، بيس (peace)، تشارم (Charm)، فيون، كيوب. Nothing was edited; it waits on his word.
+
+## 2026-12-28 09:36 — the brands page now matches the mixers page on eleven brands
+Owner's word: unify on eleven. /marakat-siramik-wa-adawat-sihhiya-halab.html section 4 changed from «خمس ماركات نتعامل
+بها في الخلاطات» to «إحدى عشرة ماركة نتعامل بها في الخلاطات، وكلها متوفرة في المعرض اليوم» with the same names as the
+mixers page, and a short practical paragraph for each of the six added brands in the page's own voice.
+Kept on purpose: section 3 still says «خمس ماركات نتعامل بها في الأدوات الصحية» (جلاسي، بايسس، ايطاليانو، استاتيس،
+جولف) — a different category with its own list, not an oversight. Repo-wide grep finds no other mixer brand count.
+Checked live at 09:36: page 200, the eleven names all present, the old mixer sentence gone.

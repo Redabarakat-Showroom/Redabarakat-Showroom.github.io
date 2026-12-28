@@ -521,3 +521,13 @@ IndexNow: the two submitted 09:13, HTTP 200.
 is recorded (the fault is in Google's fetcher, not in the file). Checked before deleting: nothing linked to either file —
 robots.txt points only at /sitemap.xml, and no page, build file or data file referenced them. /sitemap.xml itself is
 untouched at 129 URLs.
+
+## 2026-12-28 09:30 — the mixers page is replaced in place (same URL)
+The mixers section page /khallatat-wa-saybat-dush.html was rewritten by another agent and published here from its patch
+(commit 629ff25 applied, rebuild a3cec59). Same URL, so no new page: 2,510 words, 12 FAQPage questions, 8 images — four
+of them real showroom photos (jpg + webp), no logos, no prices. Checked live at 09:30: page 200, all 9 images load in the
+browser (naturalWidth non-zero after scroll), /hanafiyat.html and /maared-khallatat.html each link to it twice.
+Open question for Moataz, raised in the report: the new text says the showroom carries eleven brands «كلها متوفرة في
+المعرض اليوم», while the existing brands page /marakat-siramik-wa-adawat-sihhiya-halab.html says «لدش خمس ماركات نتعامل
+بها في الخلاطات» (جرومكس، جروهي، أبولو، سامتيكو، صوفيا). Six names on the new page appear nowhere else on the site:
+تشيفال (Chival)، الإمبراطور، بيس (peace)، تشارم (Charm)، فيون، كيوب. Nothing was edited; it waits on his word.

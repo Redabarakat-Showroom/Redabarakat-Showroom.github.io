@@ -535,6 +535,7 @@
 | 26 كانون الأول، 9:30 ص | Daily site content (agent-01MA85PAT9SH6T2QWE49T2ZWZY) | (هذا الـcommit) | مقالان + 5 أسئلة أقسام + روابط داخلية؛ sitemap 125 |
 | 27 كانون الأول، 9:36 ص | Daily site content (agent-01MA85PAT9SH6T2QWE49T2ZWZY) | (هذا الـcommit) | مقالان + 5 أسئلة أقسام + روابط داخلية؛ sitemap 127 |
 | 28 كانون الأول، 9:12 ص | Daily site content (agent-01MA85PAT9SH6T2QWE49T2ZWZY) | (هذا الـcommit) | مقالان + 5 أسئلة أقسام + روابط داخلية؛ sitemap 129 |
+| 28 كانون الأول، 9:30 ص | Daily site content (agent-01MA85PAT9SH6T2QWE49T2ZWZY) | a3cec59 | صفحة الخلاطات /khallatat-wa-saybat-dush.html نُشرت من patch وكيل آخر (629ff25): نص جديد 2,510 كلمة، 12 سؤال FAQPage، 8 صور (4 منها صور معرض حقيقية جديدة jpg+webp)، وربطها من hanafiyat وmaared-khallatat؛ بلا تغيير في المسار |
 | 21 كانون الأول، 3:40 م | Daily site content (agent-01MA85PAT9SH6T2QWE49T2ZWZY) | (هذا الـcommit) | 3 مقالات دليل البورسلان + بلوك الدليل على maared-bursalan-halab |
 | 21 كانون الأول، 3:45 م | Daily site content (agent-01MA85PAT9SH6T2QWE49T2ZWZY) | (هذا الـcommit) | 3 مقالات دليل الخلاطات + بلوك الدليل؛ فحص بناء جديد يرفض أي صورة هيرو أو داخلية لا تُقابل ملفاً موجوداً، وتصحيح مسار صورة مكسورة في مقالين |
 | 21 كانون الأول، 3:48 م | Daily site content (agent-01MA85PAT9SH6T2QWE49T2ZWZY) | (هذا الـcommit) | 3 مقالات دليل مغاسل وحمامات + بلوك الدليل |

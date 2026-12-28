@@ -518,6 +518,26 @@ def cross_links_all():
             n += 1
     return n
 
+def noindex_test_pages():
+    """Preview pages under test/ stay reachable by link but must never be indexed.
+    The owner keeps the 3D preview live; this makes sure a rebuild cannot drop its noindex."""
+    import glob as _g
+    n = 0
+    for f in sorted(_g.glob('test/*.html')):
+        h = open(f, encoding='utf-8').read()
+        if 'name="robots"' in h and 'noindex' in h:
+            continue
+        tag = '<meta name="robots" content="noindex, nofollow">'
+        if '</head>' in h:
+            h = h.replace('</head>', tag + '</head>', 1)
+        elif '<body' in h:
+            h = h.replace('<body', tag + '<body', 1)
+        else:
+            continue
+        open(f, 'w', encoding='utf-8').write(h)
+        n += 1
+    return n
+
 def validate():
     """Fail loudly if any article points at an image that is not a real file."""
     import os as _os, re as _re
@@ -557,6 +577,7 @@ if __name__ == '__main__':
     render_articles_page()
     n = render_sitemaps()
     print('cross links added on:', cross_links_all(), 'pages')
+    print('noindex added on:', noindex_test_pages(), 'test page(s)')
     print('alias lines added on:', apply_aliases_all(), 'pages')
     print('phone numbers isolated on:', isolate_phones_all(), 'pages')
     print('articles:', len(NEW), 'hubs:', len(SECTIONS), 'sitemap urls:', n)

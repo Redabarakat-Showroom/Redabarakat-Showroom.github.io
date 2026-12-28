@@ -556,7 +556,7 @@ if __name__ == '__main__':
         render_hub(key)
     render_articles_page()
     n = render_sitemaps()
+    print('cross links added on:', cross_links_all(), 'pages')
     print('alias lines added on:', apply_aliases_all(), 'pages')
     print('phone numbers isolated on:', isolate_phones_all(), 'pages')
-    print('cross links added on:', cross_links_all(), 'pages')
     print('articles:', len(NEW), 'hubs:', len(SECTIONS), 'sitemap urls:', n)

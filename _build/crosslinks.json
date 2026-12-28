@@ -61,5 +61,25 @@
    "mahallat-siramik-halab.html",
    "tawrid-balat-lilmuhandisin-walmuqawilin.html"
   ]
+ },
+ {
+  "target": "/articles/tablit-ala-aljibs-burd.html",
+  "title": "التبليط على الجبس بورد: الوزن والتثبيت والعزل",
+  "sub": "الوزن واللاصق",
+  "sources": [
+   "siramik-wa-ghranit.html",
+   "mahallat-siramik-halab.html",
+   "tawrid-balat-lilmuhandisin-walmuqawilin.html"
+  ]
+ },
+ {
+  "target": "/articles/ghranit-masqul-aw-mutfi.html",
+  "title": "الجرانيت المصقول أم المطفي: أين يُستعمل كل تشطيب",
+  "sub": "التشطيبات",
+  "sources": [
+   "ghranit.html",
+   "mahallat-jaranit-halab.html",
+   "tawrid-balat-lilmuhandisin-walmuqawilin.html"
+  ]
  }
 ]

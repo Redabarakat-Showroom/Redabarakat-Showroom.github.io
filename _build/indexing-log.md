@@ -500,3 +500,18 @@ on that page is the fix, not a technical one.
 International: netweerk.com returns no results for بركات and the domain does not answer (000) — the Netherlands listing looks
 gone. mourjangold.com has 10 بركات listings and ceptesat.com one matching listing, but neither page rendered our name to a
 direct fetch, so they stay unconfirmed.
+
+## 2026-12-28 09:13 — batch 10 published, two URLs
+Two articles live at 09:12 (commit 41c611e, sitemap 127 -> 129), verified on the live pages at 09:12: titles correct,
+1,145 and 1,062 words of page text, one labelled illustrative figure each, canonical self-referencing, both in the live
+sitemap.
+- /articles/tablit-ala-aljibs-burd.html
+- /articles/ghranit-masqul-aw-mutfi.html
+Five section questions with them (siramik-wa-ghranit 1, ghranit 2, lawasiq-wa-robat 1, adawat-sihhiya 1), visible live and
+in their FAQPage markup.
+Cross links from existing pages: siramik-wa-ghranit, ghranit, mahallat-siramik-halab, mahallat-jaranit-halab,
+tawrid-balat-lilmuhandisin-walmuqawilin.
+Build fix today: the alias pass now runs after the cross-link step. A link title that carried «الجبس بورد» put the word
+«جبس» on a page with no «جبص», and the gate failed with missing-variant; the order was wrong, not the page.
+Content batch, not the search lane: no Search Console request made from here.
+IndexNow: the two submitted 09:13, HTTP 200.

@@ -90,7 +90,7 @@
     var t = setInterval(function () {
       waited += 500;
       if (customElements.get('model-viewer')) { clearInterval(t); return; }
-      if (waited >= 12000) { clearInterval(t); fail('العارض ما حمّل — جرّب تحديث الصفحة.'); }
+      if (waited >= 45000) { clearInterval(t); fail('العارض ما حمّل — جرّب تحديث الصفحة.'); }
     }, 500);
   }
 
@@ -104,7 +104,7 @@
 
   setTimeout(function () {
     if (!failed && !mv.loaded) fail('الموديل ما نزل — جرّب تحديث الصفحة أو جرّب شبكة أسرع.');
-  }, 60000);
+  }, 120000);
 
   // 3) الأزرار: ما تعمل شي قبل ما يجهز الموديل
   function bind(id, fn) {

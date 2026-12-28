@@ -539,3 +539,19 @@ mixers page, and a short practical paragraph for each of the six added brands in
 Kept on purpose: section 3 still says «خمس ماركات نتعامل بها في الأدوات الصحية» (جلاسي، بايسس، ايطاليانو، استاتيس،
 جولف) — a different category with its own list, not an oversight. Repo-wide grep finds no other mixer brand count.
 Checked live at 09:36: page 200, the eleven names all present, the old mixer sentence gone.
+
+## 2026-12-28 10:22 — four product photos on the adhesive page
+Owner sent 16 photos (10 adhesive, 6 grout) and asked for the shop ones to be cleaned of supplier names, logos, phone
+numbers, prices and promo stickers; then corrected mid-way that the Lotti/Lottifix packs are product shots and must be
+used as they are. Result on /lawasiq-wa-robat.html:
+- lasiq-lottifix-super-lot102, lasiq-lottifix-power-lot202 — used untouched, by his word.
+- lasiq-kis-lasiq-alsiyramik-1 — cropped from a shop photo of a yellow bag: brand box, model letters, the «100 PUAN»
+  sticker, the neighbouring bag and the top band are all out of frame; what remains is the product-type text and the
+  blue base.
+- lasiq-kis-lasiq-alsiyramik-2 — cropped from another shop bag: model letters, the maker's mark, the promo badge and the
+  neighbouring bag are out of frame; what remains is the product-type line and the CE/TSE/ISO marks.
+Twelve of the sixteen were not used: ready company posters (modex with a 0850 number, nova twice, Kalekim, and two more),
+MAPEI product cut-outs with the brand across the bag, a phone screenshot of a bag, a Facebook-watermarked composite, and
+a Sika bag carrying another page's watermark. No grout photo was usable, so the grout part of the page has no new photo.
+Checked live at 10:21 with the page open in the browser: page 200, all four images load, widths capped so the cropped
+details are not upscaled, and the two cropped images carry no brand.

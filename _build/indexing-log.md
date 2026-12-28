@@ -483,3 +483,20 @@ https://support.google.com/webmasters/community»
 So the case number exists (9-9295000041780) and the form was triaged as out of scope: no URL Inspection error was attached,
 which is true — our sitemap URL passes the live test. The route Google names is the Help Forum. The forum's own pinned note
 says «Couldn't fetch» usually just means the sitemap is still in the backlog, so expectations should stay low.
+
+## 2026-12-28 08:05 — daily check: indexing jumped 26 → 41
+Pages report (read 08:03): Indexed 41 (was 26), Not indexed 11 — all «Crawled - currently not indexed», validation Not
+Started — and the report's own last update moved to 12/25/26. First movement since 21 Dec. Site 134 pages, sitemap 127 URLs,
+all 127 answer 200, no broken internal links, no duplicate descriptions. Sitemaps: the same three rows, all «Couldn't fetch»,
+0 discovered. IndexNow: not sent (Monday; weekly rule, last full batch 26 Dec).
+Maps (read only, 08:04): rating dropped 4.9 → 4.8, reviews 16 (was 15) — a rating change, so it goes to the parent.
+Ranks (Google ar/SY, outside Syria, 08:04): brand #1 home (+#6 maghasil-alteb, #10 an article hub) · سيراميك حلب #3 home ·
+بورسلان حلب #2 home · جرانيت حلب #2 mahallat-jaranit-halab · أدوات صحية حلب #4 adawat-sihhiya · بلاط حلب #12
+aleppo-ceramic-sanitary-ware (page 2) · خلاطات حلب absent from the first 19 for the second day running.
+Diagnosed خلاطات: URL inspection says «Page is indexed», and a site: query for «خلاطات حلب» inside the domain returns home,
+maghasil-alteb, ikhtiyar-maghsala and hub-bikadush but not /khallatat-wa-saybat-dush.html. So it is a ranking drop, not an
+indexing fault; the page is thin (495 words) and the results above it are Facebook pages and marketplace ads. Content work
+on that page is the fix, not a technical one.
+International: netweerk.com returns no results for بركات and the domain does not answer (000) — the Netherlands listing looks
+gone. mourjangold.com has 10 بركات listings and ceptesat.com one matching listing, but neither page rendered our name to a
+direct fetch, so they stay unconfirmed.

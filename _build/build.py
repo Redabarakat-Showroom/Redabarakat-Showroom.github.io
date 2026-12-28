@@ -1,4 +1,4 @@
-import re, json, os, glob, datetime, html as H
+import re, json, os, glob, datetime, zlib, html as H
 
 BASE = 'https://redabarakat-showroom.github.io'
 TODAY = '2026-12-20'
@@ -59,9 +59,11 @@ CTA = ('<div class="cta"><strong>تحب تشوف العينات على الطب�
        '<a href="https://wa.me/963951473569"><span dir="ltr" style="unicode-bidi:isolate">0951 473 569</span></a> — '
        '<a href="https://maps.app.goo.gl/6Z2VJ7e5rSLnW3YTA">الموقع على الخريطة</a></div>')
 
-# --- spelling variants: the owner wants every common spelling searchable (21 Dec 2026).
-# Primary form stays in body copy; each page that discusses a term also carries its other
-# spellings once, in the description, the hero alt or one plain line, never sprinkled.
+# --- spelling variants: the owner's rule (28 Dec 2026). The reader must never see a note
+# about spelling. Each spelling is written in turn, inside the page's own headings, paragraphs,
+# FAQs and image text, with no announcement anywhere. The choice is counted per page, so a page
+# that names a term three times shows it three ways, and one that names it once puts the other
+# spelling beside it in brackets. Pure function of the page and its salt: a rebuild never drifts.
 VARIANTS = {
     'جرانيت': ['غرانيت', 'كرانيت'],
     'بورسلان': ['بورسلين'],
@@ -70,6 +72,13 @@ VARIANTS = {
     'كوبينغ': ['كوبنج'],
     'جبس': ['جبص'],
 }
+_AR = '\u0621-\u064A'
+PREFIX = 'وال|بال|كال|فال|ولل|لل|ال|و|ف|ب|ل|ك'
+SUFFIX = 'يات|ية|ياً|ين|ات|ها|هم|هن|نا|كم|ك|ه|ي'
+TASHKEEL = '[\u064B-\u0652]*'
+MARK = '<!--sv2-->'
+SKIP = ('h1', 'title', 'nav', 'script', 'style')
+VOID = ('img', 'br', 'hr', 'meta', 'link', 'source', 'input', 'area', 'col')
 
 def _plain(h):
     h = re.sub(r'<script.*?</script>', ' ', h, flags=re.S)
@@ -78,32 +87,169 @@ def _plain(h):
     h = re.sub(r'<nav.*?</nav>', ' ', h, flags=re.S)
     return re.sub(r'<[^>]+>', ' ', h)
 
-def alias_line(items):
-    """items: list of (primary, variants) -> one short paragraph, not one per term."""
-    parts = []
-    for primary, vs in items:
-        forms = ' و'.join('«%s»' % v for v in vs)
-        parts.append('%s (%s)' % (forms, primary))
-    return ('<p class="aliases">يُكتب ويُلفظ أيضاً: ' + '، '.join(parts) +
-            '. الصيغ كلها تعني الشيء نفسه، ونكتب هنا بالصيغة الأشيع.</p>')
+def _bare(pre):
+    """Drop a conjunction from the prefix: والجرانيت (الغرانيت), not (والغرانيت)."""
+    return pre[1:] if pre[:1] in ('و', 'ف') else pre
 
-def add_aliases(body):
-    text = _plain(body)
-    items = [(primary, vs) for primary, vs in VARIANTS.items()
-             if primary in text and not any(v in text for v in vs)]
-    if not items:
-        return body
-    block = alias_line(items)
-    if '<div class="note">' in body:
-        return body.replace('<div class="note">', block + '<div class="note">', 1)
-    return body.rstrip() + block
+def _word_re(w):
+    """A term with any Arabic prefix and any common suffix: الجرانيت، والجرانيتي، بالبورسلان."""
+    return re.compile(r'(?<![' + _AR + r'])((?:' + PREFIX + r')?)' + re.escape(w)
+                      + r'((?:' + SUFFIX + r')?)' + TASHKEEL + r'(?![' + _AR + r'])')
+
+_PLAN = {}
+
+def _pick(primary, vs, occ, salt):
+    """occ: [(node, start, end, pre, suf)] in reading order -> [(node, start, end, replacement)].
+    The page plan decides: a term the page names once gets the other spelling in brackets beside
+    it, a term it names twice gets the second in the other spelling, a term it names three times
+    or more is written in turns."""
+    out, n = [], len(occ)
+    mode = _PLAN.get(primary, 'cycle')
+    for j, (node, a, b, pre, suf) in enumerate(occ):
+        rep = None
+        if mode == 'bracket':
+            if j == 0:
+                rep = pre + primary + suf + ' (' + _bare(pre) + vs[0] + suf + ')'
+        elif mode == 'second':
+            if j == 1:
+                rep = pre + vs[0] + suf
+        else:
+            k = (j + salt) % 3
+            if k == 0:
+                rep = pre + vs[0] + suf
+            elif k == 2 and len(vs) > 1:
+                rep = pre + vs[(1 + j // 3) % len(vs)] + suf
+        if rep is not None:
+            out.append((node, a, b, rep))
+    return out
+
+def _apply(nodes, edits):
+    for node, a, b, rep in sorted(edits, key=lambda x: (x[0], -x[1])):
+        t = nodes[node]
+        nodes[node] = t[:a] + rep + t[b:]
+
+def vary_string(text, salt=0):
+    """A standalone string (an alt text, a FAQ sentence): same rule, counted within the string."""
+    nodes = [text]
+    for primary, vs in VARIANTS.items():
+        occ = [(0, m.start(), m.end(), m.group(1) or '', m.group(2) or '')
+               for m in _word_re(primary).finditer(nodes[0])]
+        if occ:
+            _apply(nodes, _pick(primary, vs, occ, salt))
+    return nodes[0]
+
+def _split(region):
+    """Return (parts, text-node indexes) for an HTML fragment, honouring the skip list."""
+    parts = re.split(r'(<[^>]*>)', region)
+    stack, nodes = [], []
+    for i, piece in enumerate(parts):
+        if piece.startswith('<'):
+            m = re.match(r'</?\s*([a-zA-Z0-9]+)', piece)
+            if m:
+                tag = m.group(1).lower()
+                if piece.startswith('</'):
+                    if tag in stack:
+                        stack.reverse(); stack.remove(tag); stack.reverse()
+                elif tag not in VOID and not piece.rstrip().endswith('/>'):
+                    stack.append(tag)
+                if tag == 'img':
+                    am = re.search(r'alt="([^"]*)"', piece)
+                    if am and not any(t in stack for t in SKIP):
+                        new = vary_string(am.group(1), _SALT[0])
+                        if new != am.group(1):
+                            parts[i] = piece[:am.start(1)] + new + piece[am.end(1):]
+            continue
+        if piece.strip() and not any(t in stack for t in SKIP):
+            nodes.append(i)
+    return parts, nodes
+
+def _vary_text(region):
+    """Count each term across the whole fragment, then write the spellings in turn."""
+    parts, nodes = _split(region)
+    for primary, vs in VARIANTS.items():
+        occ = []
+        for i in nodes:
+            for m in _word_re(primary).finditer(parts[i]):
+                occ.append((i, m.start(), m.end(), m.group(1) or '', m.group(2) or ''))
+        if occ:
+            edits = _pick(primary, vs, occ, _SALT[0])
+            for node, a, b, rep in sorted(edits, key=lambda x: (x[0], -x[1])):
+                parts[node] = parts[node][:a] + rep + parts[node][b:]
+    return ''.join(parts)
+
+def _faq_span(h):
+    m = re.search(r'<h2[^>]*>\s*أسئلة شائعة\s*</h2>', h)
+    if not m:
+        return None
+    start = m.end()
+    nxt = re.search(r'<h2[^>]*>', h[start:])
+    return start, (start + nxt.start() if nxt else len(h))
+
+def _vary_faq(h):
+    """FAQ text is mirrored in the FAQPage JSON-LD, so the visible sentence and every copy of
+    the same sentence (the structured data included) change together."""
+    sp = _faq_span(h)
+    if not sp:
+        return h
+    start, end = sp
+    seg = h[start:end]
+    pairs = []
+    def rep(mm):
+        inner = mm.group(2)
+        if '<' in inner:
+            return mm.group(0)
+        new = vary_string(inner, _SALT[0])
+        if new == inner:
+            return mm.group(0)
+        pairs.append((inner, new))
+        return mm.group(1) + new + mm.group(3)
+    seg = re.sub(r'(<(?:h3|p|li)[^>]*>)([^<]*)(</(?:h3|p|li)>)', rep, seg)
+    h = h[:start] + seg + h[end:]
+    for old, new in pairs:
+        h = h.replace(old, new)
+    return h
+
+def _main_span(h):
+    m = re.search(r'<main[^>]*>', h)
+    if not m:
+        return None
+    a = m.end()
+    b = h.find('</main>', a)
+    return a, (b if b > 0 else len(h))
+
+_SALT = [0]
+
+def _ensure_variant(h):
+    """Safety net: if the visible text still shows one spelling only, put the other one beside
+    it, in place, in the first plain sentence that carries the term."""
+    for primary, vs in VARIANTS.items():
+        sp = _main_span(h)
+        if not sp:
+            return h
+        a, b = sp
+        region = h[a:b]
+        if not _word_re(primary).search(re.sub(r'<[^>]+>', ' ', region)):
+            continue
+        if any(v in region for v in vs):
+            continue
+        parts, nodes = _split(region)
+        for i in nodes:
+            m = _word_re(primary).search(parts[i])
+            if m:
+                pre, suf = m.group(1) or '', m.group(2) or ''
+                parts[i] = (parts[i][:m.start()] + pre + primary + suf
+                            + ' (' + _bare(pre) + vs[0] + suf + ')' + parts[i][m.end():])
+                break
+        h = h[:a] + ''.join(parts) + h[b:]
+    return h
 
 def desc_variants(desc, scope):
+    """Meta description carries the other spelling in place, never a note about spelling."""
     for primary, vs in VARIANTS.items():
-        if primary in scope and not any(v in desc for v in vs):
-            suffix = ' يُكتب أيضاً ' + ' و'.join(vs) + '.'
-            if len(desc) + len(suffix) <= 160:
-                desc += suffix
+        if primary in desc and not any(v in desc for v in vs):
+            new = desc.replace(primary, vs[0], 1)
+            if len(new) <= 168:
+                desc = new
     return desc
 
 def alt_variant(alt):
@@ -421,35 +567,53 @@ def isolate_phones_all():
             n += 1
     return n
 
-def apply_aliases_all():
-    """Every page that discusses a term carries its other spellings once."""
-    import glob as _g
+def apply_variants_all():
+    """Drop the old spelling note and write the variants into the pages themselves."""
     n = 0
-    for f in sorted(_g.glob('*.html')) + sorted(_g.glob('articles/*.html')):
+    for f in sorted(glob.glob('*.html')) + sorted(glob.glob('articles/*.html')):
         if f == '404.html' or f.startswith('google'):
             continue
         h = open(f, encoding='utf-8').read()
         if 'http-equiv="refresh"' in h:
             continue
-        h = re.sub(r'(?:<p class="aliases">.*?</p>\s*)+', '', h, flags=re.S)
-        text = _plain(h)
-        head = ' '.join(re.findall(r'<title>[^<]*</title>|<h1[^>]*>.*?</h1>', h, flags=re.S))
-        items = []
-        for primary, vs in VARIANTS.items():
-            subject = primary in head
-            if primary in text and (subject or not any(v in h for v in vs)):
-                items.append((primary, vs))
-        if not items:
-            continue
-        block = alias_line(items)
-        if '</main>' in h:
-            h = h.replace('</main>', block + '</main>', 1)
-        elif '<footer' in h:
-            i = h.find('<footer'); h = h[:i] + block + h[i:]
-        else:
-            h = h.rstrip() + block
-        open(f, 'w', encoding='utf-8').write(h)
-        n += 1
+        before = h
+        _SALT[0] = zlib.crc32(f.encode('utf-8')) % 3
+        h = re.sub(r'<p class="aliases">.*?</p>\s*', '', h, flags=re.S)
+        if MARK not in h:
+            _PLAN.clear()
+            sp0 = _main_span(h)
+            body0 = _plain(h[sp0[0]:sp0[1]]) if sp0 else _plain(h)
+            for primary, vs in VARIANTS.items():
+                c = len(_word_re(primary).findall(body0))
+                if c == 1:
+                    _PLAN[primary] = 'bracket'
+                elif c == 2:
+                    _PLAN[primary] = 'second'
+                elif c > 2:
+                    _PLAN[primary] = 'cycle'
+            h = _vary_faq(h)
+            sp = _main_span(h)
+            if sp:
+                a, b = sp
+                region = h[a:b]
+                fs = _faq_span(h)
+                if fs and a <= fs[0] < b:
+                    fa, fb = fs
+                    region = _vary_text(h[a:fa]) + h[fa:fb] + _vary_text(h[fb:b])
+                else:
+                    region = _vary_text(region)
+                h = h[:a] + region + h[b:]
+            else:
+                h = _vary_text(h)
+            h = _ensure_variant(h)
+            m = re.search(r'<main[^>]*>', h)
+            if m:
+                h = h[:m.end()] + MARK + h[m.end():]
+            else:
+                h = MARK + h
+        if h != before:
+            open(f, 'w', encoding='utf-8').write(h)
+            n += 1
     return n
 
 def cross_links_all():
@@ -578,6 +742,6 @@ if __name__ == '__main__':
     n = render_sitemaps()
     print('cross links added on:', cross_links_all(), 'pages')
     print('noindex added on:', noindex_test_pages(), 'test page(s)')
-    print('alias lines added on:', apply_aliases_all(), 'pages')
+    print('variant spellings written in on:', apply_variants_all(), 'pages')
     print('phone numbers isolated on:', isolate_phones_all(), 'pages')
     print('articles:', len(NEW), 'hubs:', len(SECTIONS), 'sitemap urls:', n)

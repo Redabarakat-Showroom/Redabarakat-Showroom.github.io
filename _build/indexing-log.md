@@ -515,3 +515,9 @@ Build fix today: the alias pass now runs after the cross-link step. A link title
 «جبس» on a page with no «جبص», and the gate failed with missing-variant; the order was wrong, not the page.
 Content batch, not the search lane: no Search Console request made from here.
 IndexNow: the two submitted 09:13, HTTP 200.
+
+## 2026-12-28 09:17 — the two sitemap test files are removed
+/sitemap-index.xml and /sitemap-test50.xml deleted from the repo on the owner's word: the test is finished and its result
+is recorded (the fault is in Google's fetcher, not in the file). Checked before deleting: nothing linked to either file —
+robots.txt points only at /sitemap.xml, and no page, build file or data file referenced them. /sitemap.xml itself is
+untouched at 129 URLs.

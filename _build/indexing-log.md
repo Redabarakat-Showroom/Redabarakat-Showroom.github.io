@@ -581,3 +581,11 @@ LOT202 وGLR من قسم الروبة إلى قسم اللاصق لأن مكان
 في الستة، وأربع صفحات بلا دوام — أُضيف بلوك الدعوة القياسي بالدوام 9:00 إلى 9:00 السبت-الخميس. لا أسعار ولا أرقام هواتف
 غير الرسمي في أي صفحة. الفحص: 135 صفحة بالبوابة بصفر أخطاء، وستة صفحات 200، و64 رابط صورة 200، و24 رابطاً داخلياً 200،
 وكل صورة تحمّلت فعلياً في المتصفح على عرض 390.
+
+## 2026-12-28 18:05 — evening reading (bulletin for the parent)
+Pages (Search Console, read 18:05): Indexed 41, Not indexed 11 («Crawled - currently not indexed»), report last update
+12/25/26 — unchanged since the morning. Site 142 pages, sitemap 135 URLs, all 135 answer 200, 0 broken internal links,
+0 duplicate descriptions (the one duplicate-title group is the known khallat-makhfi stubs).
+Ranks (Google ar/SY, outside Syria, 18:05): brand #1 home (+#6 maghasil-alteb, #10 articles hub) · بورسلان حلب #3 (was 2
+this morning) · جرانيت حلب #2 · سيراميك حلب #3 · أدوات صحية حلب #4 · لاصق بلاط حلب #3 lawasiq-wa-robat (first reading for
+this phrase) · روبة حلب #17 lawasiq-wa-robat (page 2, first reading) · خلاطات حلب absent from the first 19 for the third day.

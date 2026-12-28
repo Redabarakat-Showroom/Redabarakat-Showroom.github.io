@@ -555,3 +555,9 @@ MAPEI product cut-outs with the brand across the bag, a phone screenshot of a ba
 a Sika bag carrying another page's watermark. No grout photo was usable, so the grout part of the page has no new photo.
 Checked live at 10:21 with the page open in the browser: page 200, all four images load, widths capped so the cropped
 details are not upscaled, and the two cropped images carry no brand.
+
+**استبدال صورتَي كيس اللاصق (28 كانون الأول، بعد قرار المالك):** الصورتان المنشورتان على /lawasiq-wa-robat.html
+كانتا مقصوصتين بنزع ماركة المنتج. المالك قرّر أن ماركة المنتج تبقى ظاهرة وأن يُزال فقط دعاية الشركات الأخرى،
+فاستُبدلتا بنسختين: كيس GLR كامل بلا قصّ (639×1098) وكيس TA مقصوص من إطار فيه كيس مجاور (408×556).
+الصورتان القديمتان بنفس اسمَي الملف، فلا روابط مكسورة ولا تغيير في الـsitemap. لا أسعار ولا أرقام هواتف في الصورتين،
+والدوام والاسم الرسمي لم يُمسّا. بقيّة الصور الملتقطة (16 صورة) ما زالت بانتظار موافقة معتز ولم يُنشر منها شيء.

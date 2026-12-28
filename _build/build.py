@@ -132,6 +132,8 @@ def vary_string(text, salt=0):
     """A standalone string (an alt text, a FAQ sentence): same rule, counted within the string."""
     nodes = [text]
     for primary, vs in VARIANTS.items():
+        if primary not in _PLAN:
+            continue
         occ = [(0, m.start(), m.end(), m.group(1) or '', m.group(2) or '')
                for m in _word_re(primary).finditer(nodes[0])]
         if occ:
@@ -167,6 +169,8 @@ def _vary_text(region):
     """Count each term across the whole fragment, then write the spellings in turn."""
     parts, nodes = _split(region)
     for primary, vs in VARIANTS.items():
+        if primary not in _PLAN:
+            continue
         occ = []
         for i in nodes:
             for m in _word_re(primary).finditer(parts[i]):
@@ -568,7 +572,9 @@ def isolate_phones_all():
     return n
 
 def apply_variants_all():
-    """Drop the old spelling note and write the variants into the pages themselves."""
+    """Drop the old spelling note and write the variants into the pages themselves.
+    A family is touched only while the page carries one spelling of it, so a rebuild changes
+    nothing, and a page that gains new text later still gets its other spelling."""
     n = 0
     for f in sorted(glob.glob('*.html')) + sorted(glob.glob('articles/*.html')):
         if f == '404.html' or f.startswith('google'):
@@ -578,39 +584,36 @@ def apply_variants_all():
             continue
         before = h
         _SALT[0] = zlib.crc32(f.encode('utf-8')) % 3
+        h = h.replace(MARK, '')
         h = re.sub(r'<p class="aliases">.*?</p>\s*', '', h, flags=re.S)
-        if MARK not in h:
-            _PLAN.clear()
-            sp0 = _main_span(h)
-            body0 = _plain(h[sp0[0]:sp0[1]]) if sp0 else _plain(h)
-            for primary, vs in VARIANTS.items():
-                c = len(_word_re(primary).findall(body0))
-                if c == 1:
-                    _PLAN[primary] = 'bracket'
-                elif c == 2:
-                    _PLAN[primary] = 'second'
-                elif c > 2:
-                    _PLAN[primary] = 'cycle'
+        _PLAN.clear()
+        sp0 = _main_span(h)
+        body0 = _plain(h[sp0[0]:sp0[1]]) if sp0 else _plain(h)
+        for primary, vs in VARIANTS.items():
+            c = len(_word_re(primary).findall(body0))
+            if not c or any(v in body0 for v in vs):
+                continue
+            if c == 1:
+                _PLAN[primary] = 'bracket'
+            elif c == 2:
+                _PLAN[primary] = 'second'
+            else:
+                _PLAN[primary] = 'cycle'
+        if _PLAN:
             h = _vary_faq(h)
             sp = _main_span(h)
             if sp:
                 a, b = sp
-                region = h[a:b]
                 fs = _faq_span(h)
                 if fs and a <= fs[0] < b:
                     fa, fb = fs
                     region = _vary_text(h[a:fa]) + h[fa:fb] + _vary_text(h[fb:b])
                 else:
-                    region = _vary_text(region)
+                    region = _vary_text(h[a:b])
                 h = h[:a] + region + h[b:]
             else:
                 h = _vary_text(h)
             h = _ensure_variant(h)
-            m = re.search(r'<main[^>]*>', h)
-            if m:
-                h = h[:m.end()] + MARK + h[m.end():]
-            else:
-                h = MARK + h
         if h != before:
             open(f, 'w', encoding='utf-8').write(h)
             n += 1

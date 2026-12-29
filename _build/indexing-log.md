@@ -621,3 +621,23 @@ recrawl and re-rank take days, not minutes.
 «صورة توضيحية»، وروابط داخلية من صفحة القسم وثلاثة مقالات قريبة. وأُضيفت 5 أسئلة جديدة على /iksaswarat.html
 (صارت 13 سؤالاً) بالنص المرئي وبالـJSON-LD معاً. الأرقام كلها غربية، ولا أسعار، ولا ذكر لبناء مسابح أو مضخات أو فلاتر.
 الـsitemap 135 → 137، والبوابة 0 أخطاء على 137 صفحة.
+
+## 2026-12-29 10:41 — midday: indexing, brand, and what the AI assistants answer
+Pages (Search Console, read 10:38): 41 indexed, 11 not indexed, report last update 12/25/26. Sitemap 137 URLs, site 142
+pages. The two newest articles, both published today — /articles/stanless-304-fi-alhammam.html and
+/articles/azl-harari-taht-albalat.html — are «URL is unknown to Google» in URL inspection, i.e. not indexed yet.
+Brand on Google (ar/SY, outside Syria, 10:39): still no showroom in the top ten. dalsyria #1 · bazarhalab #2 · dalelo #3 ·
+syriadir #4 · syria-jobs #5 · souqhere #6 · kasioon #7 · dalelo/tr #8 · soqina #9 · dalelo's copy of our account page #10.
+The three fixes went live at 08:35 the same morning, so this reading is too early to show anything.
+AI assistants, asked today 10:39–10:41 in Arabic:
+- Gemini, «أفضل معرض سيراميك وأدوات صحية في حلب؟» — the showroom is first, with 4.9 stars, «متجر بلاط», the 9-9 hours and
+  two Google review quotes; then معرض مروان حيدر للأدوات الصحية, متجر الدهبي, معرض الفاتح للسيراميك.
+- Perplexity, same question — the showroom is first and the answer cites redabarakat-showroom.github.io first (+2 sources),
+  then شركة حمادة and زنوبيا للسيراميك.
+- Perplexity, «معرض محمد رضا بركات» — correct summary of what the showroom sells, the address 55W2+RFG, the phone, the
+  Sat-Thu 9-9 hours with Friday closed, citing our site first and dalelo second.
+- ChatGPT, same question — the showroom is first (4.9/5, 15 reviews, phone, باب أنطاكية), then شركة حمادة التجارية.
+- ChatGPT, the brand name — correct details and a link to our site; its hours line says «daily 9-9», which is wrong on
+  Friday (the site says Sat-Thu).
+Maps: the readings I take come from the cloud browser outside Syria (4.9 from 16 reviews at 08:30), so they are a global
+read — not a Syria-local one.

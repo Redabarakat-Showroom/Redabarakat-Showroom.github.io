@@ -614,3 +614,10 @@ taswiiq (10/0), souqhere (2/0), dalsyria (8/0), soqina (9/0). Those five are the
 while not passing a link. Fixing each needs its own account and, on dalelo at least, there is no website field at all.
 Brand re-measure at 08:37, two minutes after the push: still out of the top 10, same ten directory results. Expected —
 recrawl and re-rank take days, not minutes.
+
+**الدفعة الحادية عشرة (29 كانون الأول):** مقالان جديدان — «الستانلس 304 في الحمام: كيف تميّز الجودة قبل أن تصدأ»
+(/articles/stanless-304-fi-alhammam.html، 1221 كلمة) و«العزل الحراري تحت البلاط: XPS وEPS والسمك الصحيح»
+(/articles/azl-harari-taht-albalat.html، 1167 كلمة). كل مقال: 6 أسئلة FAQPage، و4 صور من بنك الصور موسومة
+«صورة توضيحية»، وروابط داخلية من صفحة القسم وثلاثة مقالات قريبة. وأُضيفت 5 أسئلة جديدة على /iksaswarat.html
+(صارت 13 سؤالاً) بالنص المرئي وبالـJSON-LD معاً. الأرقام كلها غربية، ولا أسعار، ولا ذكر لبناء مسابح أو مضخات أو فلاتر.
+الـsitemap 135 → 137، والبوابة 0 أخطاء على 137 صفحة.

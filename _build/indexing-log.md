@@ -589,3 +589,15 @@ Pages (Search Console, read 18:05): Indexed 41, Not indexed 11 («Crawled - curr
 Ranks (Google ar/SY, outside Syria, 18:05): brand #1 home (+#6 maghasil-alteb, #10 articles hub) · بورسلان حلب #3 (was 2
 this morning) · جرانيت حلب #2 · سيراميك حلب #3 · أدوات صحية حلب #4 · لاصق بلاط حلب #3 lawasiq-wa-robat (first reading for
 this phrase) · روبة حلب #17 lawasiq-wa-robat (page 2, first reading) · خلاطات حلب absent from the first 19 for the third day.
+
+## 2026-12-29 08:31 — the brand query lost the top 10
+Read twice, six seconds apart, same result: for «معرض محمد رضا بركات» the showroom site is nowhere in the first 19
+results. The top ten are now dalsyria #1, bazarhalab #2, dalelo #3, syriadir #4, syria-jobs #5, souqhere #6, kasioon #7,
+dalelo/tr #8, soqina #9, and even dalelo's copy of our own account page #10. It was #1 every day from 24 to 28 Dec.
+Checked so it is not a site fault: home page live 200, title still «معرض محمد رضا بركات | سيراميك وأدوات صحية في حلب»,
+15 mentions of the name on the page, and URL inspection says «Page is indexed / URL is on Google». So Google is choosing
+directory listings over the site for its own brand query — the same directories we built for citations.
+Other phrases (08:30): سيراميك حلب #3 · بورسلان حلب #3 · جرانيت حلب #3 · أدوات صحية حلب #4 · بلاط حلب #7 (was 12, better) ·
+خلاطات حلب absent from the first 19 for the fourth day (the mixers page was rewritten overnight; give it time).
+Pages: 41 indexed, 11 not indexed, report last update 12/25 — unchanged. Sitemaps: three rows, all Couldn't fetch.
+Maps: 4.9 from 16 reviews (yesterday's 4.8 was a one-review wobble). Technical: 135/135 URLs 200, 0 broken, 0 dup desc.

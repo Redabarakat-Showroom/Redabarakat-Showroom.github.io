@@ -601,3 +601,16 @@ Other phrases (08:30): سيراميك حلب #3 · بورسلان حلب #3 · �
 خلاطات حلب absent from the first 19 for the fourth day (the mixers page was rewritten overnight; give it time).
 Pages: 41 indexed, 11 not indexed, report last update 12/25 — unchanged. Sitemaps: three rows, all Couldn't fetch.
 Maps: 4.9 from 16 reviews (yesterday's 4.8 was a one-review wobble). Technical: 135/135 URLs 200, 0 broken, 0 dup desc.
+
+## 2026-12-29 08:36 — brand fixes shipped, directory link audit
+Shipped (cadd304, live and verified with a cache-busting fetch): a nav item «عن المعرض» plus a visible line in the contact
+section pointing at /maarad-muhammad-rida-barakat.html (three links to that page on the home page now: nav, body, footer),
+and a third JSON-LD block — Organization with @id #organization, name, alternateName [معرض رضا بركات، معرض محمد رضا بركات
+لمواد البناء، Reda Barakat Showroom، Mohammad Reda Barakat Showroom], url, logo, telephone, address and sameAs (Facebook,
+Maps). Home now carries HomeGoodsStore/LocalBusiness + WebSite + Organization.
+Directory link audit (direct fetch, 08:36) — real link to the site present: syriadir 1 · ebla 3 · bazarhalab 5 · iksaa 9 ·
+arabnet 2. Name present but NO link to the site: dalelo (14 mentions, 0 links — their edit form has no website field),
+taswiiq (10/0), souqhere (2/0), dalsyria (8/0), soqina (9/0). Those five are the gap: they rank above us for the brand query
+while not passing a link. Fixing each needs its own account and, on dalelo at least, there is no website field at all.
+Brand re-measure at 08:37, two minutes after the push: still out of the top 10, same ten directory results. Expected —
+recrawl and re-rank take days, not minutes.

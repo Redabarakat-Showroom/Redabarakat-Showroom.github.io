@@ -641,3 +641,12 @@ AI assistants, asked today 10:39–10:41 in Arabic:
   Friday (the site says Sat-Thu).
 Maps: the readings I take come from the cloud browser outside Syria (4.9 from 16 reviews at 08:30), so they are a global
 read — not a Syria-local one.
+
+## 2026-12-29 10:43 — Friday closed, in the schema and checked in the body
+Added a Friday entry to openingHoursSpecification on both index.html and maarad-muhammad-rida-barakat.html:
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday"],"opens":"00:00","closes":"00:00"} — the documented way to say
+«closed», since the block previously listed only the six open days. Pushed as 3dab148 and verified on the live pages with a
+cache-busting fetch (one Friday entry on each). Body check: the site never says «يومياً» about hours — the home page carries a
+table «السبت إلى الخميس 9:00 AM - 9:00 PM» plus a Friday row, and the word يومياً appears only in article prose about daily
+use, so nothing to correct there. ChatGPT's «daily 9-9» was its own summary, not a line from our pages.
+Next: re-measure tomorrow morning (indexed count, brand position, whether ChatGPT repeats the Friday error).

@@ -662,3 +662,10 @@ temporary loss there. Wait for approval; do not touch it again.
 arabnet: there is no edit function for an ad at all — my-ads only offers the ad link, a status toggle and delete. Correcting
 it needs an email to info@arabnet.de (delete-and-repost would lose the ad's age and views, so not without his word).
 souqhere and soqina: not touched yet, waiting on the parent, because the same edit may push them back into review.
+
+## 2026-12-30 08:56 — daily check (the rest of it)
+Sitemaps: the same three rows, all «Couldn't fetch», 0 discovered, no last read — unchanged. Pages: 41 indexed, 11 not
+indexed, report last update 12/25/26 (read 08:39). Site 144 pages, sitemap 137 URLs, all 137 answer 200, no broken internal
+links, no duplicate descriptions. Maps (read only, 08:56): 4.9 from 16 reviews — same as yesterday, nothing to report.
+Ranks measured at 08:40 and already sent to the parent: brand out of the top 10, nine directory results above us, dalelo down
+to #4 and syriadir up to #3. IndexNow skipped (weekly rule; next full batch Sunday 3 Jan).

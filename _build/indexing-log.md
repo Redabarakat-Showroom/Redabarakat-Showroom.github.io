@@ -669,3 +669,9 @@ indexed, report last update 12/25/26 (read 08:39). Site 144 pages, sitemap 137 U
 links, no duplicate descriptions. Maps (read only, 08:56): 4.9 from 16 reviews — same as yesterday, nothing to report.
 Ranks measured at 08:40 and already sent to the parent: brand out of the top 10, nine directory results above us, dalelo down
 to #4 and syriadir up to #3. IndexNow skipped (weekly rule; next full batch Sunday 3 Jan).
+
+**الدفعة الثانية عشرة (30 كانون الأول):** «حوض المطبخ المزدوج أم المفرد: القرار بأربعة أرقام» (/articles/hawd-muzdawaj-aw-mufrad.html،
+1213 كلمة) و«البلاط الصغير 10×10 و20×20: أين ينفع في الحمام وأين يضرّ» (/articles/balat-saghir-10x10-fi-alhammam.html، 1182 كلمة).
+كل مقال: 6 أسئلة FAQPage و4 صور موسومة «صورة توضيحية» و4 روابط داخلية إلى مقالات قائمة. وأُضيفت 5 أسئلة على /ahwad-almatabikh.html
+(صارت 20) بالنص المرئي وبالـJSON-LD. صفر سعر، صفر ذكر لبناء مسبح أو مضخة أو فلتر، والأرقام كلها غربية.
+البوابة (بقاعدة الروابط المكسورة الجديدة) 0 أخطاء على 139 صفحة، والـsitemap 137 → 139.

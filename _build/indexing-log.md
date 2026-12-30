@@ -650,3 +650,15 @@ cache-busting fetch (one Friday entry on each). Body check: the site never says 
 table «السبت إلى الخميس 9:00 AM - 9:00 PM» plus a Friday row, and the word يومياً appears only in article prose about daily
 use, so nothing to correct there. ChatGPT's «daily 9-9» was its own summary, not a line from our pages.
 Next: re-measure tomorrow morning (indexed count, brand position, whether ChatGPT repeats the Friday error).
+
+## 2026-12-30 08:44 — where the 8:30 closing time lives, and what editing cost
+Scanned the live listings for «8:30»: four carry it, all in the same sentence «الدوام من السبت إلى الخميس 9:00 صباحاً حتى
+8:30 مساءً» — souqhere, arabnet (ad 28), dalsyria (ad 33717) and soqina (item 4244). syriadir, ebla, dalelo, taswiiq, iksaa,
+bazarhalab, kaufkauf and the rest are clean.
+dalsyria: edited 33717 through the dashboard's own edit form (desc field, 8:30 → 9:00, one occurrence) and saved. The platform
+answered «تم ارسال إعلانك للتقييم من قبل الإدارة … سيتم نشره خلال 24 ساعة» and the public URL now 302s to the homepage, i.e.
+the ad is hidden until they approve. Same pattern as SyriaDir on 22 Dec — and this ad was #1 for the brand query, so expect a
+temporary loss there. Wait for approval; do not touch it again.
+arabnet: there is no edit function for an ad at all — my-ads only offers the ad link, a status toggle and delete. Correcting
+it needs an email to info@arabnet.de (delete-and-repost would lose the ad's age and views, so not without his word).
+souqhere and soqina: not touched yet, waiting on the parent, because the same edit may push them back into review.

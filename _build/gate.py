@@ -2,7 +2,7 @@
 """Pre-publish gate: the standing 12-point list (Moataz, 21 Dec 2026).
 Run before every push:  python3 _build/gate.py   (exit 1 on any error)
 """
-import io, glob, re, sys
+import io, glob, os, re, sys
 from collections import Counter
 
 NAME = 'معرض محمد رضا بركات'
@@ -47,6 +47,14 @@ for f, s in pages():
     for pat in PRICE:
         if re.search(pat, text):
             errors.append((f, 'price', pat))
+    # every internal link must resolve to a file in the repo: a 404 inside the site is the
+    # cheapest defect to miss and the most embarrassing to publish (30 Dec 2026).
+    for m in re.finditer(r'(?:href|src)="(/[^"#?]+)"', s):
+        u = m.group(1)
+        if u.endswith('/'):
+            u += 'index.html'
+        if not os.path.exists(u.lstrip('/')):
+            errors.append((f, 'broken-link', u))
     for primary, vs in VARIANTS.items():
         if primary in text and not any(v in s for v in vs):
             errors.append((f, 'missing-variant', primary))

@@ -690,3 +690,10 @@ Search Console Pages, read 08:14: Indexed 71 (was 41 on 30 Dec), Not indexed 9 (
 own last update moved to 12/28/26. Site 146 pages, sitemap 139 URLs, all 139 answer 200, no broken internal links, no
 duplicate descriptions. Sitemaps: the same three rows, all «Couldn't fetch», 0 discovered, no last read. Maps (read only):
 4.9 from 17 reviews — one more than yesterday, rating unchanged, so no report per the rule.
+
+## 2026-12-31 09:09 — dalsyria is published again, with the corrected hours
+https://dalsyria.com/advertisementsInfo/33717 returns the ad itself again (200, no redirect), the description now reads
+«9:00 مساءً» and the «8:30» is gone. So the review took about 24 hours and the listing came back with the corrected text —
+the opposite of what happened with SyriaDir. Brand query measured right after (Google ar/SY, outside Syria, 09:09): still
+out of the top ten, dalsyria back at #1, then syriadir, bazarhalab, dalelo, syria-jobs, kasioon, souqhere, dalelo/tr, soqina,
+dalelo account. No site page in the ten yet.

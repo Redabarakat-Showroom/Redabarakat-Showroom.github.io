@@ -565,3 +565,11 @@
 - **المصادر:** LATICRETE (ANSI A118.10/A108.13، ASTM D5957)، MAPEI (وجهان 2 مم، KERAFLEX S1، KERAPOXY)، ISPSC/MAHC، EN 14411، DIN 51097، ومراجع خليجية (RBS دبي، High Designs، Gulf Constructs).
 - **الصور:** من بنك الصور الموجود (pool-* وnew-pool-*)، بلا صور جديدة. المطلوب من المالك: صور أنواع المسابح (أوفرفلو، سكمير، حافة فائضة، نيتش عدسة، حوض موزاييك منفذ) لاستبدال الصور التوضيحية.
 - **التحقق:** build ناجح، gate بصفر أخطاء، sitemap 161 رابطاً، 161 صفحة مفحوصة.
+
+### إعادة هيكلة دليل المسابح (31 كانون الأول 2026، طلب المالك 13:06)
+
+- الصفحة الرئيسية /masabih.html صارت صفحة أقسام: مقدمة قصيرة + ملاحظة الدور + شبكة 13 قسماً + روابط صفحة الأسئلة وصفحة مقالات القسم. بلا الشرح الطويل داخلها.
+- **13 صفحة قسم مستقلة:** masabih-marahil-al-amal، masabih-tasrif، masabih-azl، masabih-balat-wa-lasiq، masabih-ruba-wa-fasil، masabih-kobbing، masabih-idaa، masabih-maadin، masabih-mantaqa، masabih-mustawayat، masabih-siyana، masabih-suq، masabih-masadir. كل صفحة: هيرو وصورة، وصف، محتوى القسم كاملاً (بلا فقدان أي فقرة من الصفحة الأصلية)، وروابط «اقرأ أيضاً» + رابط الأسئلة + رابط الصفحة الرئيسية.
+- **صفحة أسئلة وأجوبة مستقلة:** /masabih-asila.html — الـ18 سؤالاً بفئات (العزل والمواد، التنفيذ والتأسيس والفواصل، الحواف والإنارة، التصريف، التشغيل والصيانة والترميم).
+- سكربت التقسيم محفوظ في _build/masabih_split.py، وقالب الصفحة الرئيسية في _build/masabih_hub.html.
+- sitemap 175 رابطاً، gate صفر أخطاء.

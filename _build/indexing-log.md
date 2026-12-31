@@ -684,3 +684,9 @@ Google even though its ad page redirects visitors to the homepage while it sits 
 AI assistants (last full scan 30 Dec): ChatGPT ar + en → showroom first; Gemini ar + en → first; Perplexity ar → first and
 cites redabarakat-showroom.github.io, Perplexity en → second behind Hammada. Copilot redirected to its marketing landing page
 and wants a Microsoft sign-in (the vault has the account) — batch two (Copilot, DeepSeek, Grok) still to run.
+
+## 2026-12-31 08:14 — indexing jumped to 71
+Search Console Pages, read 08:14: Indexed 71 (was 41 on 30 Dec), Not indexed 9 (was 11, same single reason), and the report's
+own last update moved to 12/28/26. Site 146 pages, sitemap 139 URLs, all 139 answer 200, no broken internal links, no
+duplicate descriptions. Sitemaps: the same three rows, all «Couldn't fetch», 0 discovered, no last read. Maps (read only):
+4.9 from 17 reviews — one more than yesterday, rating unchanged, so no report per the rule.

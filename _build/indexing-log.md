@@ -697,3 +697,9 @@ https://dalsyria.com/advertisementsInfo/33717 returns the ad itself again (200, 
 the opposite of what happened with SyriaDir. Brand query measured right after (Google ar/SY, outside Syria, 09:09): still
 out of the top ten, dalsyria back at #1, then syriadir, bazarhalab, dalelo, syria-jobs, kasioon, souqhere, dalelo/tr, soqina,
 dalelo account. No site page in the ten yet.
+
+**الدفعة الثالثة عشرة (31 كانون الأول):** «تخطيط الحمام قبل التأسيس: المسافات والمسارات والميل» (/articles/takhtit-alhammam-qabl-altasis.html،
+1160 كلمة) و«رقم IP في الحمام: معنى الرقمين وأين يلزم» (/articles/ip-fi-alhammam.html، 1029 كلمة). كل مقال: 6 أسئلة FAQPage،
+و4 صور موسومة «صورة توضيحية»، و4 روابط داخلية إلى مقالات قائمة (كلها موجودة — البوابة تفشل الآن على أي رابط مكسور).
+وأُضيفت 5 أسئلة على /adawat-sihhiya.html (صارت 33) بالنص المرئي وبالـJSON-LD. صفر سعر، صفر ذكر لبناء مسبح أو مضخة أو فلتر،
+أرقام غربية. البوابة 0 أخطاء على 141 صفحة، والـsitemap 139 → 141.

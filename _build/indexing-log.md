@@ -675,3 +675,12 @@ to #4 and syriadir up to #3. IndexNow skipped (weekly rule; next full batch Sund
 كل مقال: 6 أسئلة FAQPage و4 صور موسومة «صورة توضيحية» و4 روابط داخلية إلى مقالات قائمة. وأُضيفت 5 أسئلة على /ahwad-almatabikh.html
 (صارت 20) بالنص المرئي وبالـJSON-LD. صفر سعر، صفر ذكر لبناء مسبح أو مضخة أو فلتر، والأرقام كلها غربية.
 البوابة (بقاعدة الروابط المكسورة الجديدة) 0 أخطاء على 139 صفحة، والـsitemap 137 → 139.
+
+## 2026-12-31 08:05 — daily ranks and AI scan status
+Google ar/SY, outside Syria, 08:04–08:05: brand out of the top ten — dalsyria #1, syriadir #2, bazarhalab #3, dalelo #4,
+syria-jobs #5, kasioon #6, souqhere #7, dalelo/tr #8, soqina #9, dalelo account page #10. Note dalsyria is still #1 in
+Google even though its ad page redirects visitors to the homepage while it sits in review. Other phrases: بورسلان حلب #3 ·
+جرانيت حلب #2 · سيراميك حلب #3 · أدوات صحية حلب #4 · خلاطات حلب #2 (back on page 1 after the mixers rewrite) · بلاط حلب #11.
+AI assistants (last full scan 30 Dec): ChatGPT ar + en → showroom first; Gemini ar + en → first; Perplexity ar → first and
+cites redabarakat-showroom.github.io, Perplexity en → second behind Hammada. Copilot redirected to its marketing landing page
+and wants a Microsoft sign-in (the vault has the account) — batch two (Copilot, DeepSeek, Grok) still to run.

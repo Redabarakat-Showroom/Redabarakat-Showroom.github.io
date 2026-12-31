@@ -24,6 +24,7 @@ SECTIONS = [
  ('hub-afran-wa-butughaz-wa-filtar', 'afran'),
  ('hub-lawasiq-wa-robat', 'lawasiq'),
  ('hub-awazil', 'awazil'),
+ ('hub-masabih', 'masabih'),
 ]
 
 NEW_HUBS = {

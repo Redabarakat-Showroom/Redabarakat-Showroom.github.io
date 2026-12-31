@@ -81,5 +81,26 @@
    "mahallat-jaranit-halab.html",
    "tawrid-balat-lilmuhandisin-walmuqawilin.html"
   ]
+ },
+ {
+  "target": "/masabih.html",
+  "title": "مسابح: كيف يُبنى المسبح صح وأي مواد تنجح فيه",
+  "sub": "العزل والبلاط والكوبينغ",
+  "sources": [
+   "lawasiq-wa-robat.html",
+   "awazil.html",
+   "siramik-wa-ghranit.html",
+   "articles/balat-almasbih-wa-kobbing.html",
+   "articles/aman-hawl-almasbih-walhammam.html"
+  ]
+ },
+ {
+  "target": "/articles/masabih-azl-taht-albalat.html",
+  "title": "العزل تحت بلاط المسبح: أي نوع وكم وجه؟",
+  "sub": "العزل والغمر",
+  "sources": [
+   "awazil.html",
+   "articles/azl-almai-lilhammam.html"
+  ]
  }
 ]

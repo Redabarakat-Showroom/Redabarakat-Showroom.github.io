@@ -7,11 +7,11 @@ from collections import Counter
 
 NAME = 'معرض محمد رضا بركات'
 PHONE = '0951473569'
-# Pool adhesive, pool tile and pool waterproofing ARE in his range (confirmed 21 Dec 2026).
-# Only pool building, servicing and pool equipment are out of range.
-POOL = ['بناء المسبح', 'بناء مسابح', 'تنفيذ المسبح', 'تنفيذ مسابح', 'نركّب المسابح', 'نبيع المسابح',
-        'صيانة المسبح', 'صيانة مسابح', 'غسيل عكسي', 'مضخة مسبح', 'مضخات المسابح', 'مولتيبورت',
-        'فلتر مسبح', 'فلاتر المسابح', 'فيترة', 'خدمة المسابح', 'تصميم المسابح']
+# Pools are fully in range: on 31 Dec 2026 the owner asked for a complete pool section covering
+# excavation, drainage, waterproofing, lighting, tile, adhesive and insulation for engineers,
+# contractors and technicians. The earlier materials-only rule is withdrawn, so the gate no
+# longer rejects pool building or servicing words.
+POOL = []
 PRICE = [r'\d+\s*(ل\.?س|ليرة|دولار|\$)', r'سعر\s*[:=]']
 PRACTICE = ['نقيس معك', 'نعرض الألواح على حامل', 'نكتب الدرجة على بطاقة', 'نعرض عليك عينات',
             'نساعدك في ترتيب', 'نرشّح لك', 'نعرض عينات']

@@ -125,6 +125,11 @@
      "href": "/articles/kayfa-taqees-alhammam.html",
      "title": "كيف تقيس حمامك قبل الشراء؟",
      "sub": "قياس كل جدار ومواقع التأسيس"
+    },
+    {
+     "href": "/articles/khallat-jidar-ashkal-wa-tashtibat.html",
+     "title": "خلاط الجدار الظاهر: الأشكال والتشطيبات",
+     "sub": "الأنواع والتشطيبات"
     }
    ]
   },
@@ -285,6 +290,11 @@
      "href": "/articles/kayfa-taqees-alhammam.html",
      "title": "كيف تقيس حمامك قبل الشراء؟",
      "sub": "قياس كل جدار ومواقع التأسيس"
+    },
+    {
+     "href": "/articles/talab-min-alkhurba.html",
+     "title": "من وين أشتري سيراميك وأدوات صحية لبيتي في سوريا",
+     "sub": "الشراء من الغربة"
     }
    ]
   },
@@ -297,7 +307,98 @@
    "lead": "أسئلة المسابح التي تُسأل فعلاً، كل سؤال بصفحة: من العزل تحت البلاط إلى الكوبينغ والعدسات والتصريف.",
    "section_page": "/masabih.html",
    "section_label": "المسابح",
-   "articles": []
+   "articles": [
+    {
+     "href": "/articles/masabih-azl-taht-albalat.html",
+     "title": "العزل تحت بلاط المسبح: أي نوع وكم وجه؟",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-bursalan-aw-mozayik.html",
+     "title": "بورسلان أم موزاييك داخل حوض المسبح؟",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-daraj-wa-manhadar.html",
+     "title": "درج المسبح والمنحدر: الانزلاق والحرف والإحكام",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-fasil-tamadud-masbih.html",
+     "title": "فواصل التمدد في المسبح: وين بتكون وبماذا تُملأ",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-ghranit-fi-almasbih.html",
+     "title": "الجرانيت في المسابح: وين ينفع ووين لا",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-hafr-wa-tasis-masbih.html",
+     "title": "الحفر والتأسيس: ما يُفحص قبل صب جسم المسبح",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-idaa-masbih-niche.html",
+     "title": "العدسة والنيتش: العزل حول إنارة المسبح",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-kobbing-hafat.html",
+     "title": "الكوبينغ: العرض والميل والبروز والفاصل",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-lasiq-balat-masbih.html",
+     "title": "لاصق بلاط المسبح: C2TE S1 لا خلطة إسمنت",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-maleh-aw-klor.html",
+     "title": "مسبح مالح أم كلور: أثر الماء على البلاط والفواصل",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-masabih-mughatta.html",
+     "title": "المسبح المغطى: البخار والتكاثف واختيار المواد",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-mawasfat-balat-masbih.html",
+     "title": "مواصفات بلاط المسبح: الامتصاص والانزلاق والملح",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-ruba-epoxy-lilmasabih.html",
+     "title": "روبة إيبوكسي أم سمنتية لمسبح؟",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-sakmir-aw-overflow.html",
+     "title": "سكمير أم أوفرفلو؟ منسوب الماء وخزان التوازن",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-tabia-awwal-marrah.html",
+     "title": "التعبئة الأولى للمسبح: كم يوم ننتظر؟",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-tanshif-wa-siyana-balat.html",
+     "title": "صيانة بلاط المسبح والفواصل: جدول عملي",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-tarmim-masbih-qadim.html",
+     "title": "ترميم مسبح قديم: متى تُعاد التكسية ومتى تكفي المعالجة",
+     "sub": "المسابح"
+    },
+    {
+     "href": "/articles/masabih-tasrib-masbih-qaim.html",
+     "title": "تسريب مسبح قائم: كيف تُشخّصه بلا تكسير",
+     "sub": "المسابح"
+    }
+   ]
   }
  },
  "cards": [

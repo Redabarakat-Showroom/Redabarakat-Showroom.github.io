@@ -712,3 +712,9 @@ Maps (read only, Friday): 4.9 from 18 reviews — one more than yesterday, ratin
 Ranks (Google ar/SY, outside Syria, 08:47): brand still out of the top ten — syriadir #1 now (dalsyria slipped to #2),
 then bazarhalab, dalelo, syria-jobs, kasioon, souqhere, dalelo/tr, soqina, dalelo account. سيراميك حلب #3 · بورسلان حلب #3 ·
 جرانيت حلب #2 · أدوات صحية حلب #4 · خلاطات حلب #2 · بلاط حلب #11. Nothing broke.
+
+**الدفعة الرابعة عشرة (1 كانون الثاني):** «مصرف أرضية الحمام: العمق والميل ومنع الرائحة» (/articles/masraf-ardiya-alhammam.html،
+952 كلمة) و«مواسير PPR: اللحام والضغط والتمدد قبل إغلاق الجدار» (/articles/mawasir-ppr-lahm-wa-fahs.html، 942 كلمة).
+كل مقال: 6 أسئلة FAQPage و4 صور موسومة «صورة توضيحية» و4 روابط داخلية (كلها موجودة — البوابة تفشل على أي رابط مكسور؛
+التقطت أثناء البناء ثلاثة slugs مكتوبة من الذاكرة وصحّحتها قبل الدفع). وأُضيفت 5 أسئلة على /adawat-sihhiya.html (صارت 38).
+صفر سعر، صفر ذكر لبناء مسبح أو مضخة أو فلتر، أرقام غربية. البوابة 0 أخطاء على 177 صفحة.

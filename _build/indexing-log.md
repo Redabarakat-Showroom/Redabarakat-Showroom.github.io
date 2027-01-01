@@ -703,3 +703,12 @@ dalelo account. No site page in the ten yet.
 و4 صور موسومة «صورة توضيحية»، و4 روابط داخلية إلى مقالات قائمة (كلها موجودة — البوابة تفشل الآن على أي رابط مكسور).
 وأُضيفت 5 أسئلة على /adawat-sihhiya.html (صارت 33) بالنص المرئي وبالـJSON-LD. صفر سعر، صفر ذكر لبناء مسبح أو مضخة أو فلتر،
 أرقام غربية. البوابة 0 أخطاء على 141 صفحة، والـsitemap 139 → 141.
+
+## 2027-01-01 08:47 — daily check, New Year's Day
+Site grew to 182 pages and 175 sitemap URLs overnight (the pools guide was rebuilt into 13 sections), all 175 answer 200, no
+broken internal links, no duplicate descriptions. Search Console Pages: 71 indexed, 9 not indexed, report last update still
+12/28/26 — unchanged, so the 36 new pages are not counted yet. Sitemaps: the same three rows, all «Couldn't fetch».
+Maps (read only, Friday): 4.9 from 18 reviews — one more than yesterday, rating unchanged, so no report.
+Ranks (Google ar/SY, outside Syria, 08:47): brand still out of the top ten — syriadir #1 now (dalsyria slipped to #2),
+then bazarhalab, dalelo, syria-jobs, kasioon, souqhere, dalelo/tr, soqina, dalelo account. سيراميك حلب #3 · بورسلان حلب #3 ·
+جرانيت حلب #2 · أدوات صحية حلب #4 · خلاطات حلب #2 · بلاط حلب #11. Nothing broke.

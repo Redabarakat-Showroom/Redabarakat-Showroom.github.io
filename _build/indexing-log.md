@@ -768,3 +768,12 @@ config-h so the cookie is kept, or this stays out of the scan.
 
 Batch two summary: ChatGPT, Gemini, Perplexity and DeepSeek all put the showroom first in Arabic; DeepSeek also first in English.
 Copilot and Grok remain the two gaps, both for the same reason — no usable account.
+
+## 2027-01-02 10:56 — snapshot addendum: the site: query
+site:redabarakat-showroom.github.io (Google ar/SY, signed out, outside Syria) returns «حوالى ١٥٣ نتيجة»; the first page is the
+homepage then /bikadush, /ghranit, /masabih, /articles, /maraya, /awazil, /iksaswarat, /hanafiyat, /khallatat-makhfiya. The
+estimate sits between Search Console's 71 and the site's 190 pages, which is what a frozen report plus partial crawling looks
+like. Internal linking is not the gap: 171 pages already link to /maarad-muhammad-rida-barakat.html and the brand name appears
+26 times in the homepage text, yet the brand query is still outside the top 20 — so the lever is crawl and index coverage, not
+another on-site link. The six commercial keyword pages that landed today (adawat-sihhiya-halab, balat-halab, bursalan-halab,
+ghranit-halab, …) target exactly the phrases where the site already sits at #4–#5, and none of them is indexed yet.

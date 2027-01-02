@@ -750,3 +750,21 @@ dalsyria: ad 33717 still published with the corrected wording (Sat–Thu, Friday
 1027 كلمة) و«محبس الماء: الأنواع وأين يلزم قبل إغلاق الجدران» (/articles/mahbas-almai-anwa-wa-amakin.html، 953 كلمة).
 كل مقال: 6 أسئلة FAQPage و4 صور موسومة «صورة توضيحية» و4 روابط داخلية موجودة. وأُضيفت 5 أسئلة على /lawasiq-wa-robat.html
 (صارت 31) بالنص المرئي وبالـJSON-LD. صفر سعر، أرقام غربية، والبحركة لا تُشترط. البوابة 0 أخطاء على 185 صفحة.
+
+## 2027-01-02 09:13 — AI scan, batch two (Copilot, DeepSeek, Grok)
+**Copilot — blocked.** copilot.com/login goes to login.microsoftonline.com, and the vault's Microsoft entry (mo3taaaz6@gmail.com)
+is refused there: «We couldn't find an account with that username». The only other door is «Continue with Google», which would
+create a Microsoft account for the user — not something to do unasked. Needs either the correct Microsoft address or the
+user's yes to the Google-SSO account creation.
+
+**DeepSeek — done, and it treats us as the lead answer.** Signed in with the vault login (email verification code read from the
+Proton inbox), asked the same question as batch one in Arabic and English, both with Search on. In both answers معرض محمد رضا بركات
+is the first shop listed, with باب أنطاكية, the full product list and Friday closed — but its hours line reads «9:00–20:30», the
+8:30 wording that lives on souqhere, arabnet, dalsyria and soqina, not our own 9:00–21:00. So the 8:30 spread is now teaching
+a fourth assistant the wrong closing time. DeepSeek also declines to rank, saying the results carry no ratings.
+
+**Grok — not tested.** The vault has no Grok or X login, and grok.com sits behind an X account. Either the user signs in once on
+config-h so the cookie is kept, or this stays out of the scan.
+
+Batch two summary: ChatGPT, Gemini, Perplexity and DeepSeek all put the showroom first in Arabic; DeepSeek also first in English.
+Copilot and Grok remain the two gaps, both for the same reason — no usable account.

@@ -745,3 +745,8 @@ opened with the user from this lane. Other phrases: جرانيت حلب #2 · خ
 re-measure tomorrow before calling either a drop.
 
 dalsyria: ad 33717 still published with the corrected wording (Sat–Thu, Friday closed). No change to report.
+
+**الدفعة الخامسة عشرة (2 كانون الثاني):** «غبار الروبة (الهايز): كيف يُزال عن البلاط بلا أثر» (/articles/ghubar-alruba-alhaze.html،
+1027 كلمة) و«محبس الماء: الأنواع وأين يلزم قبل إغلاق الجدران» (/articles/mahbas-almai-anwa-wa-amakin.html، 953 كلمة).
+كل مقال: 6 أسئلة FAQPage و4 صور موسومة «صورة توضيحية» و4 روابط داخلية موجودة. وأُضيفت 5 أسئلة على /lawasiq-wa-robat.html
+(صارت 31) بالنص المرئي وبالـJSON-LD. صفر سعر، أرقام غربية، والبحركة لا تُشترط. البوابة 0 أخطاء على 185 صفحة.

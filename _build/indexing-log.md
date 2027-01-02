@@ -718,3 +718,30 @@ then bazarhalab, dalelo, syria-jobs, kasioon, souqhere, dalelo/tr, soqina, dalel
 كل مقال: 6 أسئلة FAQPage و4 صور موسومة «صورة توضيحية» و4 روابط داخلية (كلها موجودة — البوابة تفشل على أي رابط مكسور؛
 التقطت أثناء البناء ثلاثة slugs مكتوبة من الذاكرة وصحّحتها قبل الدفع). وأُضيفت 5 أسئلة على /adawat-sihhiya.html (صارت 38).
 صفر سعر، صفر ذكر لبناء مسبح أو مضخة أو فلتر، أرقام غربية. البوابة 0 أخطاء على 177 صفحة.
+
+## 2027-01-02 08:22 — daily check, and a lease lesson
+Site 190 pages, 183 sitemap URLs, all 183 answer 200, no broken internal links, no duplicate descriptions. The six commercial
+keyword pages (adawat-sihhiya-halab, balat-halab, bursalan-halab, ghranit-halab, …) and the homepage WebP compression landed
+from another agent as 0d2d8a3 and are already inside the sitemap. tech_check's orphans / wrong-canonical / missing-from-sitemap
+lists are the known redirect stubs (they canonical to the real article and are kept out of the sitemap on purpose) — not faults.
+
+**Lease:** config-h's saving browser was held by another agent's video task from ~08:15, so the signed-in Search Console read
+was blocked for 40 minutes (14 refusals, then the 08:55 retry got it). Lesson: while the saving browser is busy, a lease
+acquired with --no-save-cookies still covers every public read — ranks, the Maps card, dalsyria — so do those first and leave
+only Search Console for the signed-in window. The ranks below were read signed out.
+
+Search Console (read 08:59): Indexed 71, Not indexed 9, single reason «Crawled - currently not indexed», report last update
+still 12/28/26 — the fifth day with no refresh, so the 47 pages added since 28 Dec are still uncounted. Sitemaps: the same
+three rows (/sitemap-index.xml, /sitemap-test50.xml, /sitemap.xml), all «Couldn't fetch», 0 discovered, last read Dec 26.
+
+Maps (read only): 4.9 from 18 reviews, unchanged — no report per the rule.
+
+Ranks (Google ar/SY, outside Syria, 08:24): brand «رضا بركات معرض» is absent from both page one and page two — checked 1–20.
+Page one is now iksaa.app #1, facebook, dalelo/tr, dalsyria #4 (was #2), syriadir #5 (was #1), bazarhalab, syria-jobs,
+kasioon, facebook. Two new aggregators (iksaa.app, souqhere) have pushed the directories down, and the showroom's own brand
+page has not entered the twenty since the 29 Dec fixes. Logged for the Sunday weekly report; the parent asked that it not be
+opened with the user from this lane. Other phrases: جرانيت حلب #2 · خلاطات حلب #2 · بورسلان حلب #4 (was #3) · أدوات صحية حلب #4 ·
+سيراميك حلب #5 (was #3) · بلاط حلب #11 (page two, first result). The two three-place slips are inside the usual reading swing;
+re-measure tomorrow before calling either a drop.
+
+dalsyria: ad 33717 still published with the corrected wording (Sat–Thu, Friday closed). No change to report.
